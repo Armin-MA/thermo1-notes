@@ -159,26 +159,111 @@ import Default from '@astrojs/starlight/components/Head.astro';
       };
     }
 
+    function getPreferredTableMode() {
+      try {
+        const saved = localStorage.getItem('jh-table-mode');
+        if (saved === 'digital' || saved === 'image') return saved;
+      } catch (_) {}
+      return 'image';
+    }
+
+    function applyTableHeadMode(headEl, mode) {
+      if (!headEl) return;
+      headEl.querySelectorAll('[data-table-mode]').forEach((btn) => {
+        const active = btn.getAttribute('data-table-mode') === mode;
+        btn.classList.toggle('is-active', active);
+        btn.setAttribute('aria-selected', String(active));
+      });
+      let sib = headEl.nextElementSibling;
+      while (sib && !sib.classList.contains('jh-table-head')) {
+        const panelMode = sib.getAttribute('data-view-panel');
+        if (panelMode) {
+          sib.hidden = panelMode !== mode;
+        }
+        sib = sib.nextElementSibling;
+      }
+    }
+
+    function bindTableViewSwitchers() {
+      const globalBar = document.querySelector('.jh-table-global-bar');
+      const heads = document.querySelectorAll('.jh-table-head');
+      if (!heads.length) return;
+
+      const applyAll = (mode) => {
+        if (globalBar) {
+          globalBar.querySelectorAll('[data-global-table-mode]').forEach((btn) => {
+            const active = btn.getAttribute('data-global-table-mode') === mode;
+            btn.classList.toggle('is-active', active);
+            btn.setAttribute('aria-pressed', String(active));
+          });
+        }
+        heads.forEach((h) => applyTableHeadMode(h, mode));
+      };
+
+      applyAll(getPreferredTableMode());
+
+      if (globalBar && !globalBar.dataset.jhBound) {
+        globalBar.dataset.jhBound = '1';
+        globalBar.querySelectorAll('[data-global-table-mode]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const mode = btn.getAttribute('data-global-table-mode') === 'digital' ? 'digital' : 'image';
+            try { localStorage.setItem('jh-table-mode', mode); } catch (_) {}
+            applyAll(mode);
+          });
+        });
+      }
+
+      heads.forEach((headEl) => {
+        if (headEl.dataset.jhBound) return;
+        headEl.dataset.jhBound = '1';
+        headEl.querySelectorAll('[data-table-mode]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const mode = btn.getAttribute('data-table-mode') === 'digital' ? 'digital' : 'image';
+            applyTableHeadMode(headEl, mode);
+          });
+        });
+      });
+    }
+
     function buildTablePreview(target, href, showActions) {
       const code = target.querySelector('.jh-table-head__code')?.textContent?.trim() || 'جدول سنجل';
       const title = target.querySelector('.jh-table-head__title')?.textContent?.trim() || '';
       const metaHtml = target.querySelector('.jh-table-head__meta')?.innerHTML || '';
 
-      const bodyParts = [];
+      const origParts = [];
+      const digitalParts = [];
       let sib = target.nextElementSibling;
       while (sib && !sib.classList.contains('jh-table-head')) {
-        if (sib.classList.contains('jh-thermo-table-wrap') || sib.classList.contains('jh-figure')) {
+        const panelMode = sib.getAttribute('data-view-panel');
+        if (panelMode === 'image' || sib.classList.contains('jh-figure')) {
           const clone = sib.cloneNode(true);
+          clone.removeAttribute('hidden');
           clone.querySelectorAll('[id]').forEach((el) => el.removeAttribute('id'));
           clone.querySelectorAll('img').forEach((img) => img.setAttribute('loading', 'eager'));
-          bodyParts.push(clone.outerHTML);
+          origParts.push(clone.outerHTML);
+        } else if (panelMode === 'digital' || sib.classList.contains('jh-thermo-table-wrap')) {
+          const clone = sib.cloneNode(true);
+          clone.removeAttribute('hidden');
+          clone.querySelectorAll('[id]').forEach((el) => el.removeAttribute('id'));
+          digitalParts.push(clone.outerHTML);
         }
         sib = sib.nextElementSibling;
       }
 
+      const hasBoth = origParts.length > 0 && digitalParts.length > 0;
+      const activeMode =
+        hasBoth ? getPreferredTableMode() : origParts.length > 0 ? 'image' : 'digital';
+
+      const switchHtml = hasBoth
+        ? `<span class="jh-popover-mode-tabs">
+             <button type="button" class="jh-popover-mode-btn${activeMode === 'image' ? ' is-active' : ''}" data-pop-mode="image">📄 تصویر اصلی</button>
+             <button type="button" class="jh-popover-mode-btn${activeMode === 'digital' ? ' is-active' : ''}" data-pop-mode="digital">🔢 جدول متنی</button>
+           </span>`
+        : '';
+
       const openLinkHtml = showActions
-        ? ''
-        : `<a class="jh-popover-newtab" href="${escapeHtml(href)}" target="_blank" rel="noopener noreferrer">باز کردن در تب جدید ↗</a>`;
+        ? switchHtml
+        : `${switchHtml}<a class="jh-popover-newtab" href="${escapeHtml(href)}" target="_blank" rel="noopener noreferrer">تب جدید ↗</a>`;
 
       return {
         badge: `📊 پیش‌نمایش ${escapeHtml(code)}`,
@@ -189,7 +274,10 @@ import Default from '@astrojs/starlight/components/Head.astro';
           <div class="jh-popover-table-preview">
             ${title ? `<div class="jh-popover-table-title">${escapeHtml(title)}</div>` : ''}
             ${metaHtml ? `<div class="jh-popover-table-meta">${metaHtml}</div>` : ''}
-            <div class="jh-popover-table-scroll">${bodyParts.join('')}</div>
+            <div class="jh-popover-table-scroll">
+              ${origParts.length ? `<div data-pop-panel="image"${activeMode === 'image' ? '' : ' hidden'}>${origParts.join('')}</div>` : ''}
+              ${digitalParts.length ? `<div data-pop-panel="digital"${activeMode === 'digital' ? '' : ' hidden'}>${digitalParts.join('')}</div>` : ''}
+            </div>
           </div>
         `,
         actionLabel: 'باز کردن جدول در تب جدید ↗',
@@ -277,6 +365,17 @@ import Default from '@astrojs/starlight/components/Head.astro';
         if (goBtn) goBtn.addEventListener('click', hidePopover);
         const newTabBtn = box.querySelector('.jh-popover-newtab');
         if (newTabBtn) newTabBtn.addEventListener('click', hidePopover);
+        box.querySelectorAll('[data-pop-mode]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const mode = btn.getAttribute('data-pop-mode') === 'digital' ? 'digital' : 'image';
+            box.querySelectorAll('[data-pop-mode]').forEach((b) => {
+              b.classList.toggle('is-active', b.getAttribute('data-pop-mode') === mode);
+            });
+            box.querySelectorAll('[data-pop-panel]').forEach((p) => {
+              p.hidden = p.getAttribute('data-pop-panel') !== mode;
+            });
+          });
+        });
         box.style.visibility = 'hidden';
         box.classList.add('is-visible');
         positionPopover(anchorEl);
@@ -575,6 +674,7 @@ import Default from '@astrojs/starlight/components/Head.astro';
     }
 
     function onReady() {
+      bindTableViewSwitchers();
       bindHoverPopovers();
       bindNavToggle();
       bindSearchShortcuts();

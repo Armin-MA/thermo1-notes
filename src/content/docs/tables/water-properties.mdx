@@ -33,15 +33,32 @@ import FigureBox from '../../../components/FigureBox.astro';
   <a href="#fig-a-10">Figure A-10</a>
 </div>
 
+<div class="jh-table-global-bar not-content">
+  <span class="jh-table-global-bar__label">نمای جداول این صفحه:</span>
+  <div class="jh-table-mode-tabs" role="group" aria-label="انتخاب نمای کل صفحه">
+    <button type="button" class="jh-table-mode-btn is-active" data-global-table-mode="image" aria-pressed="true">📄 تصویر اصلی دفترچه امتحان</button>
+    <button type="button" class="jh-table-mode-btn" data-global-table-mode="digital" aria-pressed="false">🔢 جدول متنی قابل جست‌وجو</button>
+  </div>
+</div>
+
 <div id="table-a-4" class="jh-table-head not-content">
   <div class="jh-table-head__top">
     <span class="jh-table-head__code" dir="ltr">Table A-4</span>
+    <div class="jh-table-mode-tabs" role="tablist" aria-label="تغییر نمای جدول">
+      <button type="button" class="jh-table-mode-btn is-active" data-table-mode="image" role="tab" aria-selected="true">📄 تصویر اصلی امتحان</button>
+      <button type="button" class="jh-table-mode-btn" data-table-mode="digital" role="tab" aria-selected="false">🔢 جدول متنی</button>
+    </div>
   </div>
   <div class="jh-table-head__title">آب اشباع — جدول بر حسب دما</div>
   <div class="jh-table-head__meta">ورودی: دما $T\ (^\circ\text{C})$ از نقطهٔ سه‌گانه ($0.01^\circ\text{C}$) تا نقطهٔ بحرانی ($373.95^\circ\text{C}$). هر سطر با هویت $y_{fg} = y_g - y_f$ راستی‌آزمایی شده است.</div>
 </div>
 
-<div class="jh-thermo-table-wrap not-content" dir="ltr">
+<div class="jh-orig-table-wrap not-content" data-view-panel="image" data-for-table="table-a-4">
+  <img src="/thermo1-notes/images/tables/p08-a4-1.png" alt="تصویر اصلی جدول Table A-4 صفحه ۱ از دفترچه سنجل" loading="lazy" decoding="async" />
+  <img src="/thermo1-notes/images/tables/p09-a4-2.png" alt="تصویر اصلی جدول Table A-4 صفحه ۲ از دفترچه سنجل" loading="lazy" decoding="async" />
+</div>
+
+<div class="jh-thermo-table-wrap not-content" data-view-panel="digital" dir="ltr" hidden>
   <table class="jh-thermo-table">
     <thead>
       <tr>
@@ -117,12 +134,21 @@ import FigureBox from '../../../components/FigureBox.astro';
 <div id="table-a-5" class="jh-table-head not-content">
   <div class="jh-table-head__top">
     <span class="jh-table-head__code" dir="ltr">Table A-5</span>
+    <div class="jh-table-mode-tabs" role="tablist" aria-label="تغییر نمای جدول">
+      <button type="button" class="jh-table-mode-btn is-active" data-table-mode="image" role="tab" aria-selected="true">📄 تصویر اصلی امتحان</button>
+      <button type="button" class="jh-table-mode-btn" data-table-mode="digital" role="tab" aria-selected="false">🔢 جدول متنی</button>
+    </div>
   </div>
   <div class="jh-table-head__title">آب اشباع — جدول بر حسب فشار</div>
   <div class="jh-table-head__meta">ورودی: فشار $P\ (\text{kPa})$ از $1\;\text{kPa}$ تا فشار بحرانی $22,064\;\text{kPa}$. مناسب زمانی که فشار معلوم است.</div>
 </div>
 
-<div class="jh-thermo-table-wrap not-content" dir="ltr">
+<div class="jh-orig-table-wrap not-content" data-view-panel="image" data-for-table="table-a-5">
+  <img src="/thermo1-notes/images/tables/p10-a5-1.png" alt="تصویر اصلی جدول Table A-5 صفحه ۱ از دفترچه سنجل" loading="lazy" decoding="async" />
+  <img src="/thermo1-notes/images/tables/p11-a5-2.png" alt="تصویر اصلی جدول Table A-5 صفحه ۲ از دفترچه سنجل" loading="lazy" decoding="async" />
+</div>
+
+<div class="jh-thermo-table-wrap not-content" data-view-panel="digital" dir="ltr" hidden>
   <table class="jh-thermo-table">
     <thead>
       <tr>
@@ -206,12 +232,23 @@ import FigureBox from '../../../components/FigureBox.astro';
 <div id="table-a-6" class="jh-table-head not-content">
   <div class="jh-table-head__top">
     <span class="jh-table-head__code" dir="ltr">Table A-6</span>
+    <div class="jh-table-mode-tabs" role="tablist" aria-label="تغییر نمای جدول">
+      <button type="button" class="jh-table-mode-btn is-active" data-table-mode="image" role="tab" aria-selected="true">📄 تصویر اصلی امتحان</button>
+      <button type="button" class="jh-table-mode-btn" data-table-mode="digital" role="tab" aria-selected="false">🔢 جدول متنی</button>
+    </div>
   </div>
   <div class="jh-table-head__title">بخار آب فوق‌گرم (Superheated Water)</div>
   <div class="jh-table-head__meta">ورودی: فشار ثابت $P\ (\text{MPa})$ از $0.01\;\text{MPa}$ تا $60.0\;\text{MPa}$ و دمای $T\ (^\circ\text{C})$. بلوک‌های فشار برای خواندن آسان‌تر به‌صورت پیوسته چیده شده‌اند.</div>
 </div>
 
-<div class="jh-thermo-table-wrap not-content" dir="ltr">
+<div class="jh-orig-table-wrap not-content" data-view-panel="image" data-for-table="table-a-6">
+  <img src="/thermo1-notes/images/tables/p12-a6-1.png" alt="تصویر اصلی جدول Table A-6 صفحه ۱ از دفترچه سنجل" loading="lazy" decoding="async" />
+  <img src="/thermo1-notes/images/tables/p13-a6-2.png" alt="تصویر اصلی جدول Table A-6 صفحه ۲ از دفترچه سنجل" loading="lazy" decoding="async" />
+  <img src="/thermo1-notes/images/tables/p14-a6-3.png" alt="تصویر اصلی جدول Table A-6 صفحه ۳ از دفترچه سنجل" loading="lazy" decoding="async" />
+  <img src="/thermo1-notes/images/tables/p15-a6-4.png" alt="تصویر اصلی جدول Table A-6 صفحه ۴ از دفترچه سنجل" loading="lazy" decoding="async" />
+</div>
+
+<div class="jh-thermo-table-wrap not-content" data-view-panel="digital" dir="ltr" hidden>
   <table class="jh-thermo-table">
     <thead>
       <tr>
@@ -811,12 +848,20 @@ import FigureBox from '../../../components/FigureBox.astro';
 <div id="table-a-7" class="jh-table-head not-content">
   <div class="jh-table-head__top">
     <span class="jh-table-head__code" dir="ltr">Table A-7</span>
+    <div class="jh-table-mode-tabs" role="tablist" aria-label="تغییر نمای جدول">
+      <button type="button" class="jh-table-mode-btn is-active" data-table-mode="image" role="tab" aria-selected="true">📄 تصویر اصلی امتحان</button>
+      <button type="button" class="jh-table-mode-btn" data-table-mode="digital" role="tab" aria-selected="false">🔢 جدول متنی</button>
+    </div>
   </div>
   <div class="jh-table-head__title">آب مایع متراکم (Compressed Liquid Water)</div>
   <div class="jh-table-head__meta">فشارهای بالا از $5\;\text{MPa}$ تا $50\;\text{MPa}$. اگر فشار کمتر از $5\;\text{MPa}$ بود، از تقریب مایع اشباع در همان دما در جدول A-4 استفاده کنید.</div>
 </div>
 
-<div class="jh-thermo-table-wrap not-content" dir="ltr">
+<div class="jh-orig-table-wrap not-content" data-view-panel="image" data-for-table="table-a-7">
+  <img src="/thermo1-notes/images/tables/p16-a7.png" alt="تصویر اصلی جدول Table A-7 از دفترچه سنجل" loading="lazy" decoding="async" />
+</div>
+
+<div class="jh-thermo-table-wrap not-content" data-view-panel="digital" dir="ltr" hidden>
   <table class="jh-thermo-table">
     <thead>
       <tr>
@@ -952,12 +997,20 @@ import FigureBox from '../../../components/FigureBox.astro';
 <div id="table-a-8" class="jh-table-head not-content">
   <div class="jh-table-head__top">
     <span class="jh-table-head__code" dir="ltr">Table A-8</span>
+    <div class="jh-table-mode-tabs" role="tablist" aria-label="تغییر نمای جدول">
+      <button type="button" class="jh-table-mode-btn is-active" data-table-mode="image" role="tab" aria-selected="true">📄 تصویر اصلی امتحان</button>
+      <button type="button" class="jh-table-mode-btn" data-table-mode="digital" role="tab" aria-selected="false">🔢 جدول متنی</button>
+    </div>
   </div>
   <div class="jh-table-head__title">تعادل یخ و بخار آب اشباع (Saturated Ice–Water Vapor)</div>
   <div class="jh-table-head__meta">مقادیر تصعید آب در دماهای زیر صفر از $0.01^\circ\text{C}$ تا $-40^\circ\text{C}$.</div>
 </div>
 
-<div class="jh-thermo-table-wrap not-content" dir="ltr">
+<div class="jh-orig-table-wrap not-content" data-view-panel="image" data-for-table="table-a-8">
+  <img src="/thermo1-notes/images/tables/p17-a8.png" alt="تصویر اصلی جدول Table A-8 از دفترچه سنجل" loading="lazy" decoding="async" />
+</div>
+
+<div class="jh-thermo-table-wrap not-content" data-view-panel="digital" dir="ltr" hidden>
   <table class="jh-thermo-table">
     <thead>
       <tr>

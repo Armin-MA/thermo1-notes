@@ -31,6 +31,14 @@ import FigureBox from '../../../components/FigureBox.astro';
   <a href="#fig-a-15">Figure A-15</a>
 </div>
 
+<div class="jh-table-global-bar not-content">
+  <span class="jh-table-global-bar__label">نمای جداول این صفحه:</span>
+  <div class="jh-table-mode-tabs" role="group" aria-label="انتخاب نمای کل صفحه">
+    <button type="button" class="jh-table-mode-btn is-active" data-global-table-mode="image" aria-pressed="true">📄 تصویر اصلی دفترچه امتحان</button>
+    <button type="button" class="jh-table-mode-btn" data-global-table-mode="digital" aria-pressed="false">🔢 جدول متنی قابل جست‌وجو</button>
+  </div>
+</div>
+
 :::tip[نکتهٔ مهم امتحانی برای مبرد R-134a]
 برخلاف آب، **مبرد R-134a جدول مایع متراکم ندارد**؛ هرگاه در دماهای زیر دمای اشباع یا فشارهای بالاتر از $P_{\text{sat}}$ با مایع زیرسرد روبه‌رو شدید، خواص $v, u, s$ را تقریباً برابر مقدار مایع اشباع در همان دما از جدول `A-11` بگیرید.
 :::
@@ -38,12 +46,21 @@ import FigureBox from '../../../components/FigureBox.astro';
 <div id="table-a-11" class="jh-table-head not-content">
   <div class="jh-table-head__top">
     <span class="jh-table-head__code" dir="ltr">Table A-11</span>
+    <div class="jh-table-mode-tabs" role="tablist" aria-label="تغییر نمای جدول">
+      <button type="button" class="jh-table-mode-btn is-active" data-table-mode="image" role="tab" aria-selected="true">📄 تصویر اصلی امتحان</button>
+      <button type="button" class="jh-table-mode-btn" data-table-mode="digital" role="tab" aria-selected="false">🔢 جدول متنی</button>
+    </div>
   </div>
   <div class="jh-table-head__title">مبرد R-134a اشباع — جدول بر حسب دما</div>
   <div class="jh-table-head__meta">دمای $T$ از $-40^\circ\text{C}$ تا $100^\circ\text{C}$. تمام سطرها از نظر علامت منفی و هویت $y_{fg} = y_g - y_f$ بررسی شده‌اند.</div>
 </div>
 
-<div class="jh-thermo-table-wrap not-content" dir="ltr">
+<div class="jh-orig-table-wrap not-content" data-view-panel="image" data-for-table="table-a-11">
+  <img src="/thermo1-notes/images/tables/p20-a11-1.png" alt="تصویر اصلی جدول Table A-11 صفحه ۱ از دفترچه سنجل" loading="lazy" decoding="async" />
+  <img src="/thermo1-notes/images/tables/p21-a11-2.png" alt="تصویر اصلی جدول Table A-11 صفحه ۲ از دفترچه سنجل" loading="lazy" decoding="async" />
+</div>
+
+<div class="jh-thermo-table-wrap not-content" data-view-panel="digital" dir="ltr" hidden>
   <table class="jh-thermo-table">
     <thead>
       <tr>
@@ -132,12 +149,20 @@ import FigureBox from '../../../components/FigureBox.astro';
 <div id="table-a-12" class="jh-table-head not-content">
   <div class="jh-table-head__top">
     <span class="jh-table-head__code" dir="ltr">Table A-12</span>
+    <div class="jh-table-mode-tabs" role="tablist" aria-label="تغییر نمای جدول">
+      <button type="button" class="jh-table-mode-btn is-active" data-table-mode="image" role="tab" aria-selected="true">📄 تصویر اصلی امتحان</button>
+      <button type="button" class="jh-table-mode-btn" data-table-mode="digital" role="tab" aria-selected="false">🔢 جدول متنی</button>
+    </div>
   </div>
   <div class="jh-table-head__title">مبرد R-134a اشباع — جدول بر حسب فشار</div>
   <div class="jh-table-head__meta">ورودی: فشار $P$ از $60\;\text{kPa}$ تا $3000\;\text{kPa}$.</div>
 </div>
 
-<div class="jh-thermo-table-wrap not-content" dir="ltr">
+<div class="jh-orig-table-wrap not-content" data-view-panel="image" data-for-table="table-a-12">
+  <img src="/thermo1-notes/images/tables/p22-a12.png" alt="تصویر اصلی جدول Table A-12 از دفترچه سنجل" loading="lazy" decoding="async" />
+</div>
+
+<div class="jh-thermo-table-wrap not-content" data-view-panel="digital" dir="ltr" hidden>
   <table class="jh-thermo-table">
     <thead>
       <tr>
@@ -204,12 +229,21 @@ import FigureBox from '../../../components/FigureBox.astro';
 <div id="table-a-13" class="jh-table-head not-content">
   <div class="jh-table-head__top">
     <span class="jh-table-head__code" dir="ltr">Table A-13</span>
+    <div class="jh-table-mode-tabs" role="tablist" aria-label="تغییر نمای جدول">
+      <button type="button" class="jh-table-mode-btn is-active" data-table-mode="image" role="tab" aria-selected="true">📄 تصویر اصلی امتحان</button>
+      <button type="button" class="jh-table-mode-btn" data-table-mode="digital" role="tab" aria-selected="false">🔢 جدول متنی</button>
+    </div>
   </div>
   <div class="jh-table-head__title">مبرد R-134a فوق‌گرم (Superheated Refrigerant-134a)</div>
   <div class="jh-table-head__meta">بلوک‌های فشار از $0.06\;\text{MPa}$ تا $1.60\;\text{MPa}$ برای بخار فوق‌گرم مبرد.</div>
 </div>
 
-<div class="jh-thermo-table-wrap not-content" dir="ltr">
+<div class="jh-orig-table-wrap not-content" data-view-panel="image" data-for-table="table-a-13">
+  <img src="/thermo1-notes/images/tables/p23-a13-1.png" alt="تصویر اصلی جدول Table A-13 صفحه ۱ از دفترچه سنجل" loading="lazy" decoding="async" />
+  <img src="/thermo1-notes/images/tables/p24-a13-2.png" alt="تصویر اصلی جدول Table A-13 صفحه ۲ از دفترچه سنجل" loading="lazy" decoding="async" />
+</div>
+
+<div class="jh-thermo-table-wrap not-content" data-view-panel="digital" dir="ltr" hidden>
   <table class="jh-thermo-table">
     <thead>
       <tr>

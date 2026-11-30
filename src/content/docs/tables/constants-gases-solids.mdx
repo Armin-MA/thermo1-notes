@@ -34,15 +34,31 @@ import TopicDependencyMap from '../../../components/TopicDependencyMap.astro';
   <a href="#table-a-2e">Table A-2E</a>
 </div>
 
+<div class="jh-table-global-bar not-content">
+  <span class="jh-table-global-bar__label">نمای جداول این صفحه:</span>
+  <div class="jh-table-mode-tabs" role="group" aria-label="انتخاب نمای کل صفحه">
+    <button type="button" class="jh-table-mode-btn is-active" data-global-table-mode="image" aria-pressed="true">📄 تصویر اصلی دفترچه امتحان</button>
+    <button type="button" class="jh-table-mode-btn" data-global-table-mode="digital" aria-pressed="false">🔢 جدول متنی قابل جست‌وجو</button>
+  </div>
+</div>
+
 <div id="table-a-1" class="jh-table-head not-content">
   <div class="jh-table-head__top">
     <span class="jh-table-head__code" dir="ltr">Table A-1</span>
+    <div class="jh-table-mode-tabs" role="tablist" aria-label="تغییر نمای جدول">
+      <button type="button" class="jh-table-mode-btn is-active" data-table-mode="image" role="tab" aria-selected="true">📄 تصویر اصلی امتحان</button>
+      <button type="button" class="jh-table-mode-btn" data-table-mode="digital" role="tab" aria-selected="false">🔢 جدول متنی</button>
+    </div>
   </div>
   <div class="jh-table-head__title">جرم مولی، ثابت گاز و خواص نقطهٔ بحرانی مواد (SI)</div>
   <div class="jh-table-head__meta">واحدها: $M$ بر حسب $\text{kg/kmol}$، $R = R_u / M$ بر حسب $\text{kJ/kg}\cdot\text{K}$ (با $R_u = 8.31447\;\text{kJ/kmol}\cdot\text{K}$)، $T_{\text{cr}}$ بر حسب $\text{K}$، $P_{\text{cr}}$ بر حسب $\text{MPa}$ و $v_{\text{cr}}$ بر حسب $\text{m}^3/\text{kmol}$.</div>
 </div>
 
-<div class="jh-thermo-table-wrap not-content" dir="ltr">
+<div class="jh-orig-table-wrap not-content" data-view-panel="image" data-for-table="table-a-1">
+  <img src="/thermo1-notes/images/tables/p02-a1.png" alt="تصویر اصلی جدول Table A-1 از دفترچه سنجل" loading="lazy" decoding="async" />
+</div>
+
+<div class="jh-thermo-table-wrap not-content" data-view-panel="digital" dir="ltr" hidden>
   <table class="jh-thermo-table jh-thermo-table--text">
     <thead>
       <tr>
@@ -100,12 +116,20 @@ import TopicDependencyMap from '../../../components/TopicDependencyMap.astro';
 <div id="table-a-2a" class="jh-table-head not-content">
   <div class="jh-table-head__top">
     <span class="jh-table-head__code" dir="ltr">Table A-2(a)</span>
+    <div class="jh-table-mode-tabs" role="tablist" aria-label="تغییر نمای جدول">
+      <button type="button" class="jh-table-mode-btn is-active" data-table-mode="image" role="tab" aria-selected="true">📄 تصویر اصلی امتحان</button>
+      <button type="button" class="jh-table-mode-btn" data-table-mode="digital" role="tab" aria-selected="false">🔢 جدول متنی</button>
+    </div>
   </div>
   <div class="jh-table-head__title">گرمای ویژهٔ گازهای ایده‌آل در دمای محیط ۳۰۰ کلوین (SI)</div>
   <div class="jh-table-head__meta">مقادیر $R$، $c_p$ و $c_v$ بر حسب $\text{kJ/kg}\cdot\text{K}$ (معادل $\text{kJ/kg}\cdot^\circ\text{C}$) و نسبت $k = c_p / c_v$ برای تحلیل تقریب گرمای ویژه ثابت.</div>
 </div>
 
-<div class="jh-thermo-table-wrap not-content" dir="ltr">
+<div class="jh-orig-table-wrap not-content" data-view-panel="image" data-for-table="table-a-2a">
+  <img src="/thermo1-notes/images/tables/p03-a2a.png" alt="تصویر اصلی جدول Table A-2a از دفترچه سنجل" loading="lazy" decoding="async" />
+</div>
+
+<div class="jh-thermo-table-wrap not-content" data-view-panel="digital" dir="ltr" hidden>
   <table class="jh-thermo-table jh-thermo-table--text">
     <thead>
       <tr>
@@ -141,12 +165,20 @@ import TopicDependencyMap from '../../../components/TopicDependencyMap.astro';
 <div id="table-a-2b" class="jh-table-head not-content">
   <div class="jh-table-head__top">
     <span class="jh-table-head__code" dir="ltr">Table A-2(b)</span>
+    <div class="jh-table-mode-tabs" role="tablist" aria-label="تغییر نمای جدول">
+      <button type="button" class="jh-table-mode-btn is-active" data-table-mode="image" role="tab" aria-selected="true">📄 تصویر اصلی امتحان</button>
+      <button type="button" class="jh-table-mode-btn" data-table-mode="digital" role="tab" aria-selected="false">🔢 جدول متنی</button>
+    </div>
   </div>
   <div class="jh-table-head__title">گرمای ویژهٔ گازهای ایده‌آل در دماهای مختلف (SI)</div>
   <div class="jh-table-head__meta">مقادیر $c_p$ و $c_v$ بر حسب $\text{kJ/kg}\cdot\text{K}$ در دمای میانگین $T_{\text{avg}} = (T_1 + T_2)/2$ برای محاسبهٔ دقیق‌تر $\Delta u$ و $\Delta h$.</div>
 </div>
 
-<div class="jh-thermo-table-wrap not-content" dir="ltr">
+<div class="jh-orig-table-wrap not-content" data-view-panel="image" data-for-table="table-a-2b">
+  <img src="/thermo1-notes/images/tables/p04-a2b.png" alt="تصویر اصلی جدول Table A-2b از دفترچه سنجل" loading="lazy" decoding="async" />
+</div>
+
+<div class="jh-thermo-table-wrap not-content" data-view-panel="digital" dir="ltr" hidden>
   <table class="jh-thermo-table">
     <thead>
       <tr>
@@ -186,7 +218,7 @@ import TopicDependencyMap from '../../../components/TopicDependencyMap.astro';
   </table>
 </div>
 
-<div class="jh-thermo-table-wrap not-content" dir="ltr">
+<div class="jh-thermo-table-wrap not-content" data-view-panel="digital" dir="ltr" hidden>
   <table class="jh-thermo-table">
     <thead>
       <tr>
@@ -229,12 +261,20 @@ import TopicDependencyMap from '../../../components/TopicDependencyMap.astro';
 <div id="table-a-2c" class="jh-table-head not-content">
   <div class="jh-table-head__top">
     <span class="jh-table-head__code" dir="ltr">Table A-2(c)</span>
+    <div class="jh-table-mode-tabs" role="tablist" aria-label="تغییر نمای جدول">
+      <button type="button" class="jh-table-mode-btn is-active" data-table-mode="image" role="tab" aria-selected="true">📄 تصویر اصلی امتحان</button>
+      <button type="button" class="jh-table-mode-btn" data-table-mode="digital" role="tab" aria-selected="false">🔢 جدول متنی</button>
+    </div>
   </div>
   <div class="jh-table-head__title">گرمای ویژهٔ مولی گازهای ایده‌آل به‌صورت چندجمله‌ای بر حسب دما</div>
   <div class="jh-table-head__meta">رابطهٔ چندجمله‌ای $\bar{c}_p = a + bT + cT^2 + dT^3$ با $T$ بر حسب $\text{K}$ و $\bar{c}_p$ بر حسب $\text{kJ/kmol}\cdot\text{K}$.</div>
 </div>
 
-<div class="jh-thermo-table-wrap not-content" dir="ltr">
+<div class="jh-orig-table-wrap not-content" data-view-panel="image" data-for-table="table-a-2c">
+  <img src="/thermo1-notes/images/tables/p05-a2c.png" alt="تصویر اصلی جدول Table A-2c از دفترچه سنجل" loading="lazy" decoding="async" />
+</div>
+
+<div class="jh-thermo-table-wrap not-content" data-view-panel="digital" dir="ltr" hidden>
   <table class="jh-thermo-table jh-thermo-table--text">
     <thead>
       <tr>
@@ -288,12 +328,20 @@ import TopicDependencyMap from '../../../components/TopicDependencyMap.astro';
 <div id="table-a-3a" class="jh-table-head not-content">
   <div class="jh-table-head__top">
     <span class="jh-table-head__code" dir="ltr">Table A-3(a)</span>
+    <div class="jh-table-mode-tabs" role="tablist" aria-label="تغییر نمای جدول">
+      <button type="button" class="jh-table-mode-btn is-active" data-table-mode="image" role="tab" aria-selected="true">📄 تصویر اصلی امتحان</button>
+      <button type="button" class="jh-table-mode-btn" data-table-mode="digital" role="tab" aria-selected="false">🔢 جدول متنی</button>
+    </div>
   </div>
   <div class="jh-table-head__title">خواص مایعات رایج (نقطهٔ جوش، ذوب، چگالی و گرمای ویژه)</div>
   <div class="jh-table-head__meta">داده‌های جوش در $1\;\text{atm}$ و خواص مادهٔ تراکم‌ناپذیر ($\rho$ بر حسب $\text{kg/m}^3$ و $c_p$ بر حسب $\text{kJ/kg}\cdot\text{K}$).</div>
 </div>
 
-<div class="jh-thermo-table-wrap not-content" dir="ltr">
+<div class="jh-orig-table-wrap not-content" data-view-panel="image" data-for-table="table-a-3a">
+  <img src="/thermo1-notes/images/tables/p06-a3a.png" alt="تصویر اصلی جدول Table A-3a از دفترچه سنجل" loading="lazy" decoding="async" />
+</div>
+
+<div class="jh-thermo-table-wrap not-content" data-view-panel="digital" dir="ltr" hidden>
   <table class="jh-thermo-table jh-thermo-table--text">
     <thead>
       <tr>
@@ -354,12 +402,20 @@ import TopicDependencyMap from '../../../components/TopicDependencyMap.astro';
 <div id="table-a-3b" class="jh-table-head not-content">
   <div class="jh-table-head__top">
     <span class="jh-table-head__code" dir="ltr">Table A-3(b) &amp; (c)</span>
+    <div class="jh-table-mode-tabs" role="tablist" aria-label="تغییر نمای جدول">
+      <button type="button" class="jh-table-mode-btn is-active" data-table-mode="image" role="tab" aria-selected="true">📄 تصویر اصلی امتحان</button>
+      <button type="button" class="jh-table-mode-btn" data-table-mode="digital" role="tab" aria-selected="false">🔢 جدول متنی</button>
+    </div>
   </div>
   <div class="jh-table-head__title">خواص فلزات، غیرفلزات و مواد غذایی (چگالی و گرمای ویژه)</div>
   <div class="jh-table-head__meta">برای جامدات تراکم‌ناپذیر داریم $c_p = c_v = c$. مقادیر در دمای اتاق است مگر خلاف آن ذکر شده باشد.</div>
 </div>
 
-<div class="jh-thermo-table-wrap not-content" dir="ltr">
+<div class="jh-orig-table-wrap not-content" data-view-panel="image" data-for-table="table-a-3b">
+  <img src="/thermo1-notes/images/tables/p07-a3b.png" alt="تصویر اصلی جدول Table A-3b از دفترچه سنجل" loading="lazy" decoding="async" />
+</div>
+
+<div class="jh-thermo-table-wrap not-content" data-view-panel="digital" dir="ltr" hidden>
   <table class="jh-thermo-table jh-thermo-table--text">
     <thead>
       <tr>
@@ -406,7 +462,7 @@ import TopicDependencyMap from '../../../components/TopicDependencyMap.astro';
   </table>
 </div>
 
-<div class="jh-thermo-table-wrap not-content" dir="ltr">
+<div class="jh-thermo-table-wrap not-content" data-view-panel="digital" dir="ltr" hidden>
   <table class="jh-thermo-table jh-thermo-table--text">
     <thead>
       <tr>
@@ -448,12 +504,20 @@ import TopicDependencyMap from '../../../components/TopicDependencyMap.astro';
 <div id="table-a-16" class="jh-table-head not-content">
   <div class="jh-table-head__top">
     <span class="jh-table-head__code" dir="ltr">Table A-16</span>
+    <div class="jh-table-mode-tabs" role="tablist" aria-label="تغییر نمای جدول">
+      <button type="button" class="jh-table-mode-btn is-active" data-table-mode="image" role="tab" aria-selected="true">📄 تصویر اصلی امتحان</button>
+      <button type="button" class="jh-table-mode-btn" data-table-mode="digital" role="tab" aria-selected="false">🔢 جدول متنی</button>
+    </div>
   </div>
   <div class="jh-table-head__title">خواص اتمسفر استاندارد بر حسب ارتفاع</div>
   <div class="jh-table-head__meta">تغییرات دما، فشار، شتاب گرانش، سرعت صوت، چگالی، ویسکوزیته و رسانایی گرمایی از سطح دریا ($z=0$) تا ارتفاع $18,000\;\text{m}$.</div>
 </div>
 
-<div class="jh-thermo-table-wrap not-content" dir="ltr">
+<div class="jh-orig-table-wrap not-content" data-view-panel="image" data-for-table="table-a-16">
+  <img src="/thermo1-notes/images/tables/p27-a16.png" alt="تصویر اصلی جدول Table A-16 از دفترچه سنجل" loading="lazy" decoding="async" />
+</div>
+
+<div class="jh-thermo-table-wrap not-content" data-view-panel="digital" dir="ltr" hidden>
   <table class="jh-thermo-table">
     <thead>
       <tr>
@@ -518,12 +582,20 @@ import TopicDependencyMap from '../../../components/TopicDependencyMap.astro';
 <div id="table-a-1e" class="jh-table-head not-content">
   <div class="jh-table-head__top">
     <span class="jh-table-head__code" dir="ltr">Table A-1E</span>
+    <div class="jh-table-mode-tabs" role="tablist" aria-label="تغییر نمای جدول">
+      <button type="button" class="jh-table-mode-btn is-active" data-table-mode="image" role="tab" aria-selected="true">📄 تصویر اصلی امتحان</button>
+      <button type="button" class="jh-table-mode-btn" data-table-mode="digital" role="tab" aria-selected="false">🔢 جدول متنی</button>
+    </div>
   </div>
   <div class="jh-table-head__title">جرم مولی، ثابت گاز و خواص نقطهٔ بحرانی (واحد انگلیسی)</div>
   <div class="jh-table-head__meta">ویژهٔ مسائل واحد انگلیسی مانند تمرین ۸-۳۶؛ توجه: در نسخهٔ چاپی سنجل برای $\text{SO}_2$ مقدار ستون $\text{psia}\cdot\text{ft}^3/\text{lbm}\cdot\text{R}$ به‌صورت $1.1675$ چاپ شده (مقدار محاسبه‌شده $0.1675$).</div>
 </div>
 
-<div class="jh-thermo-table-wrap not-content" dir="ltr">
+<div class="jh-orig-table-wrap not-content" data-view-panel="image" data-for-table="table-a-1e">
+  <img src="/thermo1-notes/images/tables/p52-a1e.png" alt="تصویر اصلی جدول Table A-1E از دفترچه سنجل" loading="lazy" decoding="async" />
+</div>
+
+<div class="jh-thermo-table-wrap not-content" data-view-panel="digital" dir="ltr" hidden>
   <table class="jh-thermo-table jh-thermo-table--text">
     <thead>
       <tr>
@@ -583,12 +655,22 @@ import TopicDependencyMap from '../../../components/TopicDependencyMap.astro';
 <div id="table-a-2e" class="jh-table-head not-content">
   <div class="jh-table-head__top">
     <span class="jh-table-head__code" dir="ltr">Table A-2E (a, b, c)</span>
+    <div class="jh-table-mode-tabs" role="tablist" aria-label="تغییر نمای جدول">
+      <button type="button" class="jh-table-mode-btn is-active" data-table-mode="image" role="tab" aria-selected="true">📄 تصویر اصلی امتحان</button>
+      <button type="button" class="jh-table-mode-btn" data-table-mode="digital" role="tab" aria-selected="false">🔢 جدول متنی</button>
+    </div>
   </div>
   <div class="jh-table-head__title">گرمای ویژهٔ گازهای ایده‌آل (واحد انگلیسی)</div>
   <div class="jh-table-head__meta">بخش‌های (a) در دمای $80^\circ\text{F}$، (b) در دماهای مختلف و (c) چندجمله‌ای بر حسب $T(\text{R})$؛ مورد استفاده در تمرین ۸-۳۶.</div>
 </div>
 
-<div class="jh-thermo-table-wrap not-content" dir="ltr">
+<div class="jh-orig-table-wrap not-content" data-view-panel="image" data-for-table="table-a-2e">
+  <img src="/thermo1-notes/images/tables/p53-a2ea.png" alt="تصویر اصلی جدول Table A-2E بخش a از دفترچه سنجل" loading="lazy" decoding="async" />
+  <img src="/thermo1-notes/images/tables/p54-a2eb.png" alt="تصویر اصلی جدول Table A-2E بخش b از دفترچه سنجل" loading="lazy" decoding="async" />
+  <img src="/thermo1-notes/images/tables/p55-a2ec.png" alt="تصویر اصلی جدول Table A-2E بخش c از دفترچه سنجل" loading="lazy" decoding="async" />
+</div>
+
+<div class="jh-thermo-table-wrap not-content" data-view-panel="digital" dir="ltr" hidden>
   <table class="jh-thermo-table jh-thermo-table--text">
     <thead>
       <tr>
@@ -620,7 +702,7 @@ import TopicDependencyMap from '../../../components/TopicDependencyMap.astro';
   </table>
 </div>
 
-<div class="jh-thermo-table-wrap not-content" dir="ltr">
+<div class="jh-thermo-table-wrap not-content" data-view-panel="digital" dir="ltr" hidden>
   <table class="jh-thermo-table">
     <thead>
       <tr>
@@ -659,7 +741,7 @@ import TopicDependencyMap from '../../../components/TopicDependencyMap.astro';
   </table>
 </div>
 
-<div class="jh-thermo-table-wrap not-content" dir="ltr">
+<div class="jh-thermo-table-wrap not-content" data-view-panel="digital" dir="ltr" hidden>
   <table class="jh-thermo-table">
     <thead>
       <tr>
@@ -698,7 +780,7 @@ import TopicDependencyMap from '../../../components/TopicDependencyMap.astro';
   </table>
 </div>
 
-<div class="jh-thermo-table-wrap not-content" dir="ltr">
+<div class="jh-thermo-table-wrap not-content" data-view-panel="digital" dir="ltr" hidden>
   <table class="jh-thermo-table jh-thermo-table--text">
     <thead>
       <tr>
