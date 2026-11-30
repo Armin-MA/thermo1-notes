@@ -50,7 +50,7 @@ import FigureBox from '../../../components/FigureBox.astro';
   </Fragment>
   <Fragment slot="solution">
     **الف) حالت نهایی $1.0\text{ MPa}$ و $250\ ^\circ\text{C}$:**
-    از جدول بخار فوق‌گرم (`Table A-6`) حجم مخصوص حالت اولیه و حالت نهایی قسمت (الف) را می‌خوانیم:
+    از جدول بخار فوق‌گرم ([Table A-6](/thermo1-notes/tables/water-properties/#table-a-6)) حجم مخصوص حالت اولیه و حالت نهایی قسمت (الف) را می‌خوانیم:
 
     $$
     v_1 = 0.30661\text{ m}^3/\text{kg} \ (1\text{ MPa}, 400\ ^\circ\text{C}), \qquad v_{2a} = 0.23275\text{ m}^3/\text{kg} \ (1\text{ MPa}, 250\ ^\circ\text{C})
@@ -72,7 +72,7 @@ import FigureBox from '../../../components/FigureBox.astro';
     $$
 
     **پ) دمای نهایی در قسمت (ب):**
-    در حالت نهایی داریم $P_{2b} = 0.5\text{ MPa}$ و $v_{2b} = 0.1226\text{ m}^3/\text{kg}$. از جدول `A-5` در فشار $500\text{ kPa}$ داریم $v_f = 0.001093$ و $v_g = 0.37483\text{ m}^3/\text{kg}$؛ چون $v_f \lt v_{2b} \lt v_g$ است، بخار در ناحیهٔ مخلوط اشباع است و:
+    در حالت نهایی داریم $P_{2b} = 0.5\text{ MPa}$ و $v_{2b} = 0.1226\text{ m}^3/\text{kg}$. از [جدول A-5](/thermo1-notes/tables/water-properties/#table-a-5) در فشار $500\text{ kPa}$ داریم $v_f = 0.001093$ و $v_g = 0.37483\text{ m}^3/\text{kg}$؛ چون $v_f \lt v_{2b} \lt v_g$ است، بخار در ناحیهٔ مخلوط اشباع است و:
 
     $$
     T_{2b} = T_{\text{sat}@500\text{ kPa}} = 151.8\ ^\circ\text{C}
@@ -146,13 +146,13 @@ import FigureBox from '../../../components/FigureBox.astro';
   <Fragment slot="solution">
     **نکتهٔ دکتر صفاری:** «چون فنر خطی از ابتدا در تماس با پیستون است، تغییرات فشار بر حسب حجم کاملاً خطی است؛ پس مسیر فرآیند روی نمودار $P-V$ یک خط راست است.»
 
-    * **حالت ۱ ($T_1 = 90\ ^\circ\text{C}, x_1 = 0.10$):** از جدول `A-4` داریم $P_1 = P_{\text{sat}@90^\circ\text{C}} = 70.183\text{ kPa}$، $v_f = 0.001036$ و $v_g = 2.3593\text{ m}^3/\text{kg}$؛ پس:
+    * **حالت ۱ ($T_1 = 90\ ^\circ\text{C}, x_1 = 0.10$):** از [جدول A-4](/thermo1-notes/tables/water-properties/#table-a-4) داریم $P_1 = P_{\text{sat}@90^\circ\text{C}} = 70.183\text{ kPa}$، $v_f = 0.001036$ و $v_g = 2.3593\text{ m}^3/\text{kg}$؛ پس:
 
     $$
     v_1 = v_f + x_1(v_g - v_f) = 0.001036 + 0.10(2.3593 - 0.001036) = 0.23686\text{ m}^3/\text{kg}
     $$
 
-    * **حالت ۲ ($P_2 = 800\text{ kPa}, T_2 = 250\ ^\circ\text{C}$):** بخار فوق‌گرم است؛ از جدول `A-6`:
+    * **حالت ۲ ($P_2 = 800\text{ kPa}, T_2 = 250\ ^\circ\text{C}$):** بخار فوق‌گرم است؛ از [جدول A-6](/thermo1-notes/tables/water-properties/#table-a-6):
 
     $$
     v_2 = 0.29321\text{ m}^3/\text{kg}
@@ -200,14 +200,14 @@ import FigureBox from '../../../components/FigureBox.astro';
     V_3 = V_2 + x A = 0.2 + (0.2)(0.1) = 0.22\text{ m}^3 \quad \Longrightarrow \quad v_3 = \frac{V_3}{m} = \frac{0.22}{50} = 0.0044\text{ m}^3/\text{kg}
     $$
 
-    از جدول `A-5` در فشار $450\text{ kPa}$ داریم $v_f = 0.001088$ و $v_g = 0.41392\text{ m}^3/\text{kg}$. چون $v_f \lt v_3 \lt v_g$ است، حالت نهایی **مخلوط اشباع** است و دمای نهایی برابر است با:
+    از [جدول A-5](/thermo1-notes/tables/water-properties/#table-a-5) در فشار $450\text{ kPa}$ داریم $v_f = 0.001088$ و $v_g = 0.41392\text{ m}^3/\text{kg}$. چون $v_f \lt v_3 \lt v_g$ است، حالت نهایی **مخلوط اشباع** است و دمای نهایی برابر است با:
 
     $$
     T_3 = T_{\text{sat}@450\text{ kPa}} = 147.9\ ^\circ\text{C}
     $$
 
     **ب) کار مرزی کل:**
-    در حالت ۱ (مایع متراکم در $25\ ^\circ\text{C}$)، با تقریب مایع اشباع از `A-4`: $v_1 \approx v_{f@25^\circ\text{C}} = 0.001003\text{ m}^3/\text{kg}$، پس $V_1 = m v_1 = (50)(0.001003) = 0.05\text{ m}^3$. کار کل برابر مجموع مساحت مستطیل (۱-۲) و ذوزنقه (۲-۳) زیر منحنی $P-V$ است:
+    در حالت ۱ (مایع متراکم در $25\ ^\circ\text{C}$)، با تقریب مایع اشباع از [A-4](/thermo1-notes/tables/water-properties/#table-a-4): $v_1 \approx v_{f@25^\circ\text{C}} = 0.001003\text{ m}^3/\text{kg}$، پس $V_1 = m v_1 = (50)(0.001003) = 0.05\text{ m}^3$. کار کل برابر مجموع مساحت مستطیل (۱-۲) و ذوزنقه (۲-۳) زیر منحنی $P-V$ است:
 
     $$
     W_{b,\text{out}} = P_1(V_2 - V_1) + \frac{P_2 + P_3}{2}(V_3 - V_2)
@@ -231,7 +231,7 @@ import FigureBox from '../../../components/FigureBox.astro';
   </Fragment>
   <Fragment slot="solution">
     **الف) خواص حالت ۱ و جرم مبرد:**
-    از جدول اشباع فشاری مبرد (`Table A-12`) در $P_1 = 160\text{ kPa}$ داریم:
+    از جدول اشباع فشاری مبرد ([Table A-12](/thermo1-notes/tables/refrigerant-r134a/#table-a-12)) در $P_1 = 160\text{ kPa}$ داریم:
     $v_f = 0.0007435$, $v_g = 0.12355\text{ m}^3/\text{kg}$ و $u_f = 31.06$, $u_{fg} = 190.31\text{ kJ/kg}$.
     با کیفیت $x_1 = 0.40$:
 
@@ -248,7 +248,7 @@ import FigureBox from '../../../components/FigureBox.astro';
     $$
 
     **ب) حالت ۲ و گرمای ورودی:**
-    چون مخزن صلب است، فرآیند **هم‌حجم** ($v_2 = v_1 = 0.04987\text{ m}^3/\text{kg}$) است و کار مرزی صفر است ($W_b = 0$). در جدول فوق‌گرم مبرد (`Table A-13`) در فشار $P_2 = 700\text{ kPa} = 0.70\text{ MPa}$ و $v_2 = 0.04987\text{ m}^3/\text{kg}$ (بخار فوق‌گرم) مقدار $u_2 = 377.23\text{ kJ/kg}$ به‌دست می‌آید *(در برگهٔ دست‌نویس به سهو `TABLE A-6` نوشته شده که منظور جدول فوق‌گرم مبرد `A-13` است)*. از تراز انرژی سیستم بسته:
+    چون مخزن صلب است، فرآیند **هم‌حجم** ($v_2 = v_1 = 0.04987\text{ m}^3/\text{kg}$) است و کار مرزی صفر است ($W_b = 0$). در جدول فوق‌گرم مبرد ([Table A-13](/thermo1-notes/tables/refrigerant-r134a/#table-a-13)) در فشار $P_2 = 700\text{ kPa} = 0.70\text{ MPa}$ و $v_2 = 0.04987\text{ m}^3/\text{kg}$ (بخار فوق‌گرم) مقدار $u_2 = 377.23\text{ kJ/kg}$ به‌دست می‌آید *(در برگهٔ دست‌نویس به سهو `TABLE A-6` نوشته شده که منظور جدول فوق‌گرم مبرد [A-13](/thermo1-notes/tables/refrigerant-r134a/#table-a-13) است)*. از تراز انرژی سیستم بسته:
 
     $$
     Q_{\text{in}} = \Delta U = m (u_2 - u_1) = (10.03\text{ kg})(377.23 - 107.19)\text{ kJ/kg} = 2708\text{ kJ}
@@ -282,7 +282,7 @@ import FigureBox from '../../../components/FigureBox.astro';
     W_{e,\text{in}} + W_{\text{pw},\text{in}} - W_{b,\text{out}} = \Delta U \quad \Longrightarrow \quad W_{e,\text{in}} + W_{\text{pw},\text{in}} = \Delta H = m (h_2 - h_1)
     $$
 
-    از جدول `A-5` در فشار $175\text{ kPa}$ داریم:
+    از [جدول A-5](/thermo1-notes/tables/water-properties/#table-a-5) در فشار $175\text{ kPa}$ داریم:
     * حالت ۱ (مایع اشباع): $v_1 = v_f = 0.001057\text{ m}^3/\text{kg}$ و $h_1 = h_f = 487.01\text{ kJ/kg}$.
     * جرم آب: $m = \frac{V_1}{v_1} = \frac{0.005\text{ m}^3}{0.001057\text{ m}^3/\text{kg}} = 4.731\text{ kg}$.
     * حالت ۲ ($x_2 = 0.5$): $h_2 = h_f + x_2 h_{fg} = 487.01 + (0.5)(2213.1) = 1593.6\text{ kJ/kg}$.
@@ -326,13 +326,13 @@ import FigureBox from '../../../components/FigureBox.astro';
     \Delta U = 0 \quad \Longrightarrow \quad u_2 = u_1
     $$
 
-    در حالت ۱ (مایع متراکم در $60\ ^\circ\text{C}$)، با تقریب مایع اشباع از جدول `A-4`:
+    در حالت ۱ (مایع متراکم در $60\ ^\circ\text{C}$)، با تقریب مایع اشباع از [جدول A-4](/thermo1-notes/tables/water-properties/#table-a-4):
 
     $$
     u_1 \approx u_{f@60^\circ\text{C}} = 251.16\text{ kJ/kg}
     $$
 
-    در حالت ۲ ($P_2 = 10\text{ kPa}$ و $u_2 = 251.16\text{ kJ/kg}$)، از جدول `A-5` داریم $u_f = 191.79$, $u_{fg} = 2245.4\text{ kJ/kg}$ و $v_f = 0.001010$, $v_g = 14.670\text{ m}^3/\text{kg}$. چون $u_f \lt u_2 \lt u_g$ است، آب در حالت نهایی مخلوط اشباع است و:
+    در حالت ۲ ($P_2 = 10\text{ kPa}$ و $u_2 = 251.16\text{ kJ/kg}$)، از [جدول A-5](/thermo1-notes/tables/water-properties/#table-a-5) داریم $u_f = 191.79$, $u_{fg} = 2245.4\text{ kJ/kg}$ و $v_f = 0.001010$, $v_g = 14.670\text{ m}^3/\text{kg}$. چون $u_f \lt u_2 \lt u_g$ است، آب در حالت نهایی مخلوط اشباع است و:
 
     $$
     x_2 = \frac{u_2 - u_f}{u_{fg}} = \frac{251.16 - 191.79}{2245.4} = 0.02644
@@ -364,11 +364,11 @@ import FigureBox from '../../../components/FigureBox.astro';
   tags={['گاز ایده‌آل', 'گرمای ویژه', 'سه روش']}
 >
   <Fragment slot="statement">
-    تغییر انرژی داخلی $\Delta u$ گاز هیدروژن را بر حسب $\text{kJ/kg}$ هنگام گرم شدن از $200\text{ K}$ تا $800\text{ K}$ با استفاده از الف) معادلهٔ تجربی گرمای ویژه بر حسب دما (`Table A-2c`)، ب) مقدار $c_v$ در دمای میانگین (`Table A-2b`) و پ) مقدار $c_v$ در دمای اتاق (`Table A-2a`) تعیین کنید.
+    تغییر انرژی داخلی $\Delta u$ گاز هیدروژن را بر حسب $\text{kJ/kg}$ هنگام گرم شدن از $200\text{ K}$ تا $800\text{ K}$ با استفاده از الف) معادلهٔ تجربی گرمای ویژه بر حسب دما ([Table A-2c](/thermo1-notes/tables/constants-gases-solids/#table-a-2c))، ب) مقدار $c_v$ در دمای میانگین ([Table A-2b](/thermo1-notes/tables/constants-gases-solids/#table-a-2b)) و پ) مقدار $c_v$ در دمای اتاق ([Table A-2a](/thermo1-notes/tables/constants-gases-solids/#table-a-2a)) تعیین کنید.
   </Fragment>
   <Fragment slot="solution">
-    **الف) انتگرال‌گیری از چندجمله‌ای `Table A-2c`:**
-    برای $\text{H}_2$ ($M = 2.016\text{ kg/kmol}$) ضرایب جدول `A-2c` عبارت‌اند از: $a = 29.11$, $b = -0.1916 \times 10^{-2}$, $c = 0.4003 \times 10^{-5}$ و $d = -0.8704 \times 10^{-9}$.
+    **الف) انتگرال‌گیری از چندجمله‌ای [Table A-2c](/thermo1-notes/tables/constants-gases-solids/#table-a-2c):**
+    برای $\text{H}_2$ ($M = 2.016\text{ kg/kmol}$) ضرایب [جدول A-2c](/thermo1-notes/tables/constants-gases-solids/#table-a-2c) عبارت‌اند از: $a = 29.11$, $b = -0.1916 \times 10^{-2}$, $c = 0.4003 \times 10^{-5}$ و $d = -0.8704 \times 10^{-9}$.
     از رابطهٔ مایر داریم $\bar{c}_v(T) = \bar{c}_p(T) - R_u = (a - R_u) + bT + cT^2 + dT^3$:
 
     $$
@@ -385,14 +385,14 @@ import FigureBox from '../../../components/FigureBox.astro';
 
     *(نکتهٔ تطابق با دست‌نویس: در برگهٔ دست‌نویس حل‌تمرین (TA)، روی کاغذ به سهو قلم $\bar{c}_v = \bar{c}_p + R_u$ و بدون علامت منفی برای $b$ و $d$ نوشته شده، اما عدد نهایی برگه دقیقاً $12{,}487$ و $6194\text{ kJ/kg}$ مطابق رابطهٔ صحیح $\bar{c}_p - R_u$ است.)*
 
-    **ب) گرمای ویژه در دمای میانگین $T_{\text{avg}} = \frac{200 + 800}{2} = 500\text{ K}$ (`Table A-2b`):**
+    **ب) گرمای ویژه در دمای میانگین $T_{\text{avg}} = \frac{200 + 800}{2} = 500\text{ K}$ ([Table A-2b](/thermo1-notes/tables/constants-gases-solids/#table-a-2b)):**
     در دمای $500\text{ K}$ مقدار $c_v = 10.389\text{ kJ/kg}\cdot\text{K}$ است:
 
     $$
     \Delta u = c_{v,\text{avg}}(T_2 - T_1) = (10.389)(800 - 200) = 6233\text{ kJ/kg}
     $$
 
-    **پ) گرمای ویژه در دمای اتاق $300\text{ K}$ (`Table A-2a`):**
+    **پ) گرمای ویژه در دمای اتاق $300\text{ K}$ ([Table A-2a](/thermo1-notes/tables/constants-gases-solids/#table-a-2a)):**
     در دمای اتاق مقدار $c_v = 10.183\text{ kJ/kg}\cdot\text{K}$ است:
 
     $$
@@ -459,7 +459,7 @@ import FigureBox from '../../../components/FigureBox.astro';
     />
   </Fragment>
   <Fragment slot="solution">
-    از جدول `A-2a` برای هوا: $R = 0.287\text{ kJ/kg}\cdot\text{K}$ و $c_v = 0.718\text{ kJ/kg}\cdot\text{K}$.
+    از [جدول A-2a](/thermo1-notes/tables/constants-gases-solids/#table-a-2a) برای هوا: $R = 0.287\text{ kJ/kg}\cdot\text{K}$ و $c_v = 0.718\text{ kJ/kg}\cdot\text{K}$.
     * **مرحلهٔ ۱-۲ (هم‌حجم روی استپر تا رسیدن به فشار شناوری $P_2 = 200\text{ kPa}$):**
       دمای اولیه $T_1 = 23 + 273 = 296\text{ K}$ است؛ پس دمای لحظهٔ بلند شدن پیستون برابر است با:
 
@@ -546,7 +546,7 @@ import FigureBox from '../../../components/FigureBox.astro';
     />
   </Fragment>
   <Fragment slot="solution">
-    از جدول `A-3` برای آب مایع در دمای اتاق داریم $\rho = 1\text{ kg/L}$ و $c = 4.18\text{ kJ/kg}\cdot^\circ\text{C}$. جرم کل آب برابر است با:
+    از [جدول A-3](/thermo1-notes/tables/constants-gases-solids/#table-a-3a) برای آب مایع در دمای اتاق داریم $\rho = 1\text{ kg/L}$ و $c = 4.18\text{ kJ/kg}\cdot^\circ\text{C}$. جرم کل آب برابر است با:
 
     $$
     m_w = \rho V = (1\text{ kg/L})(50 \times 20\text{ L}) = 1000\text{ kg}
@@ -597,7 +597,7 @@ import FigureBox from '../../../components/FigureBox.astro';
   <Fragment slot="solution">
     کل مجموعهٔ دو مخزن <span dir="ltr">A</span> و <span dir="ltr">B</span> را به عنوان یک سیستم بسته می‌گیریم. چون مخازن صلب هستند کار مرزی صفر است ($W = 0$).
 
-    * **مخزن <span dir="ltr">A</span> در حالت ۱ ($P_{A1} = 400\text{ kPa}, x_{A1} = 0.80$):** از جدول `A-5`:
+    * **مخزن <span dir="ltr">A</span> در حالت ۱ ($P_{A1} = 400\text{ kPa}, x_{A1} = 0.80$):** از [جدول A-5](/thermo1-notes/tables/water-properties/#table-a-5):
       $v_f = 0.001084, v_g = 0.46242\text{ m}^3/\text{kg}$ و $u_f = 604.22, u_{fg} = 1948.9\text{ kJ/kg}$.
 
     $$
@@ -608,7 +608,7 @@ import FigureBox from '../../../components/FigureBox.astro';
     u_{A1} = 604.22 + 0.80(1948.9) = 2163.3\text{ kJ/kg}
     $$
 
-    * **مخزن <span dir="ltr">B</span> در حالت ۱ ($P_{B1} = 200\text{ kPa}, T_{B1} = 250\ ^\circ\text{C}$):** بخار فوق‌گرم از جدول `A-6`:
+    * **مخزن <span dir="ltr">B</span> در حالت ۱ ($P_{B1} = 200\text{ kPa}, T_{B1} = 250\ ^\circ\text{C}$):** بخار فوق‌گرم از [جدول A-6](/thermo1-notes/tables/water-properties/#table-a-6):
 
     $$
     v_{B1} = 1.1989\text{ m}^3/\text{kg}, \qquad u_{B1} = 2731.4\text{ kJ/kg}, \qquad m_B = \frac{0.5}{1.1989} = 0.4170\text{ kg}
@@ -620,7 +620,7 @@ import FigureBox from '../../../components/FigureBox.astro';
     v_2 = \frac{V_t}{m_t} = \frac{0.7}{0.9573} = 0.73117\text{ m}^3/\text{kg}
     $$
 
-    از جدول `A-4` در دمای $25\ ^\circ\text{C}$ داریم $v_f = 0.001003, v_g = 43.340\text{ m}^3/\text{kg}$ و $u_f = 104.83, u_{fg} = 2304.3\text{ kJ/kg}$. چون $v_f \lt v_2 \lt v_g$ است، حالت نهایی مخلوط اشباع است:
+    از [جدول A-4](/thermo1-notes/tables/water-properties/#table-a-4) در دمای $25\ ^\circ\text{C}$ داریم $v_f = 0.001003, v_g = 43.340\text{ m}^3/\text{kg}$ و $u_f = 104.83, u_{fg} = 2304.3\text{ kJ/kg}$. چون $v_f \lt v_2 \lt v_g$ است، حالت نهایی مخلوط اشباع است:
 
     $$
     P_2 = P_{\text{sat}@25^\circ\text{C}} = 3.17\text{ kPa}

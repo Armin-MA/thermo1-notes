@@ -68,7 +68,7 @@ import FigureBox from '../../../components/FigureBox.astro';
 
 **📍 جایگاه در جزوه:** فرمول/نکتهٔ این مبحث در [بخش فرآیند پلی‌تروپیک فصل ۴](/thermo1-notes/chapters/ch4-boundary-work-polytropic/) و [بخش قانون اول سیستم بسته](/thermo1-notes/chapters/ch4-first-law-closed/) بیان شده، اما مثالی که در آن شاخص $n$ مجهول باشد و کار و گرمای آن هم‌زمان حساب شوند، حل نشده بود.
 
-**فرض‌ها و خواص:** هلیم یک گاز ایده‌آل با گرمای ویژهٔ ثابت است، انرژی‌های جنبشی و پتانسیل ناچیزند، ظرفیت گرمایی بدنهٔ سیلندر ناچیز است و فرآیند شبه‌تعادلی است. از جدول `A-1` برای هلیم داریم $R = 2.0769\;\text{kPa}\cdot\text{m}^3/\text{kg}\cdot\text{K}$ و از جدول `A-2` داریم $c_v = 3.1156\;\text{kJ/kg}\cdot\text{K}$.
+**فرض‌ها و خواص:** هلیم یک گاز ایده‌آل با گرمای ویژهٔ ثابت است، انرژی‌های جنبشی و پتانسیل ناچیزند، ظرفیت گرمایی بدنهٔ سیلندر ناچیز است و فرآیند شبه‌تعادلی است. از [جدول A-1](/thermo1-notes/tables/constants-gases-solids/#table-a-1) برای هلیم داریم $R = 2.0769\;\text{kPa}\cdot\text{m}^3/\text{kg}\cdot\text{K}$ و از [جدول A-2](/thermo1-notes/tables/constants-gases-solids/#table-a-2a) داریم $c_v = 3.1156\;\text{kJ/kg}\cdot\text{K}$.
 
 ابتدا دماها را به کلوین تبدیل کرده ($T_1 = 10 + 273 = 283\;\text{K}$ و $T_2 = 290 + 273 = 563\;\text{K}$) و جرم و حجم نهایی گاز را از معادلهٔ گاز ایده‌آل به‌دست می‌آوریم:
 
@@ -145,7 +145,7 @@ $$
 **فرض:** فرآیند به‌صورت شبه‌تعادلی انجام می‌شود.
 
 **الف) دماهای اولیه و نهایی:**
-در حالت ۱، سیستم یک مخلوط اشباع در فشار $P_1 = 160\;\text{kPa}$ با $m_f = 1\;\text{kg}$ و $m_g = 2\;\text{kg}$ است. از جدول اشباع فشاری آب (`Table A-5`) می‌خوانیم:
+در حالت ۱، سیستم یک مخلوط اشباع در فشار $P_1 = 160\;\text{kPa}$ با $m_f = 1\;\text{kg}$ و $m_g = 2\;\text{kg}$ است. از جدول اشباع فشاری آب ([Table A-5](/thermo1-notes/tables/water-properties/#table-a-5)) می‌خوانیم:
 
 $$
 T_1 = T_{\text{sat}@160\;\text{kPa}} = 113.3^\circ\text{C}
@@ -167,7 +167,7 @@ $$
 V_3 = 1.2\,V_1 = 1.2 \times 2.184\;\text{m}^3 = 2.621\;\text{m}^3 \quad \Longrightarrow \quad v_3 = \frac{V_3}{m} = \frac{2.621\;\text{m}^3}{3\;\text{kg}} = 0.8736\;\text{m}^3/\text{kg}
 $$
 
-با مراجعه به جدول بخار فوق‌گرم (`Table A-6`) در فشار $P_3 = 500\;\text{kPa}$ ($0.5\;\text{MPa}$) و $v_3 = 0.8736\;\text{m}^3/\text{kg}$، دمای نهایی به‌دست می‌آید:
+با مراجعه به جدول بخار فوق‌گرم ([Table A-6](/thermo1-notes/tables/water-properties/#table-a-6)) در فشار $P_3 = 500\;\text{kPa}$ ($0.5\;\text{MPa}$) و $v_3 = 0.8736\;\text{m}^3/\text{kg}$، دمای نهایی به‌دست می‌آید:
 
 $$
 T_3 = 675^\circ\text{C}
@@ -180,7 +180,7 @@ $$
 v_2 = \frac{V_2}{m} = \frac{2.184\;\text{m}^3}{3\;\text{kg}} = 0.7280\;\text{m}^3/\text{kg}
 $$
 
-از جدول `A-5` در فشار $500\;\text{kPa}$ داریم $v_g = 0.3748\;\text{m}^3/\text{kg}$. چون **$v_2 = 0.7280\;\text{m}^3/\text{kg} \gt v_g = 0.3748\;\text{m}^3/\text{kg}$** است، سیال پیش از بلند شدن پیستون از خط بخار اشباع عبور کرده و وارد ناحیهٔ فوق‌گرم شده است؛ بنابراین **هیچ آب مایعی هنگام شروع حرکت پیستون باقی نمانده است** ($m_{f,2} = 0\;\text{kg}$).
+از [جدول A-5](/thermo1-notes/tables/water-properties/#table-a-5) در فشار $500\;\text{kPa}$ داریم $v_g = 0.3748\;\text{m}^3/\text{kg}$. چون **$v_2 = 0.7280\;\text{m}^3/\text{kg} \gt v_g = 0.3748\;\text{m}^3/\text{kg}$** است، سیال پیش از بلند شدن پیستون از خط بخار اشباع عبور کرده و وارد ناحیهٔ فوق‌گرم شده است؛ بنابراین **هیچ آب مایعی هنگام شروع حرکت پیستون باقی نمانده است** ($m_{f,2} = 0\;\text{kg}$).
 
 **پ) کار انجام‌شده طی فرآیند و نمودار $P-v$:**
 در مرحلهٔ ۱–۲ حجم ثابت است ($V_1 = V_2$)، پس کار مرزی صفر است ($W_{b,12} = 0$). در مرحلهٔ ۲–۳ فشار در $P_2 = 500\;\text{kPa}$ ثابت می‌ماند و کار مرزی برابر است با:
@@ -257,7 +257,7 @@ $$
 
 **فرض‌ها:** ۱) هر دو گاز $\text{N}_2$ و $\text{He}$ گاز ایده‌آل با گرمای ویژهٔ ثابت هستند. ۲) انرژی ذخیره‌شده در بدنهٔ ظرف و پیستون ناچیز است. ۳) سیلندر کاملاً عایق است ($Q = 0$).
 
-**خواص (جداول A-1 و A-2a):**
+**خواص (جداول [A-1](/thermo1-notes/tables/constants-gases-solids/#table-a-1) و [A-2a](/thermo1-notes/tables/constants-gases-solids/#table-a-2a)):**
 - نیتروژن ($\text{N}_2$): $R = 0.2968\;\text{kPa}\cdot\text{m}^3/\text{kg}\cdot\text{K}$، $c_v = 0.743\;\text{kJ/kg}\cdot^\circ\text{C}$
 - هلیم ($\text{He}$): $R = 2.0769\;\text{kPa}\cdot\text{m}^3/\text{kg}\cdot\text{K}$، $c_v = 3.1156\;\text{kJ/kg}\cdot^\circ\text{C}$
 
@@ -330,8 +330,8 @@ $$
 **فرض‌ها:** ۱) خواص حرارتی یخ و آب ثابت است. ۲) سیلندر کاملاً عایق است ($Q = 0$). ۳) هیچ هم‌زدن مکانیکی یا کار شفت وجود ندارد.
 
 **خواص:**
-- یخ و آب مایع (جدول A-3): $c_{\text{ice}} = 2.11\;\text{kJ/kg}\cdot^\circ\text{C}$، $h_{if} = 333.7\;\text{kJ/kg}$، $c_{\text{water}} = 4.18\;\text{kJ/kg}\cdot^\circ\text{C}$.
-- آب اشباع در دمای $120^\circ\text{C}$ (جدول A-4):
+- یخ و آب مایع ([جدول A-3](/thermo1-notes/tables/constants-gases-solids/#table-a-3a)): $c_{\text{ice}} = 2.11\;\text{kJ/kg}\cdot^\circ\text{C}$، $h_{if} = 333.7\;\text{kJ/kg}$، $c_{\text{water}} = 4.18\;\text{kJ/kg}\cdot^\circ\text{C}$.
+- آب اشباع در دمای $120^\circ\text{C}$ ([جدول A-4](/thermo1-notes/tables/water-properties/#table-a-4)):
   $v_f = 0.001060\;\text{m}^3/\text{kg}$، $v_g = 0.89133\;\text{m}^3/\text{kg}$، $h_f = 503.81\;\text{kJ/kg}$، $h_{fg} = 2202.1\;\text{kJ/kg}$.
 
 **گام ۱ — استخراج معادلهٔ انرژی سیستم بستهٔ هم‌فشار و آدیاباتیک:**

@@ -105,14 +105,14 @@ $$
     W_e = \mathbf{V} I \Delta t = (120\text{ V})(0.2\text{ A})(300\text{ s})\left(\frac{1\text{ kJ/s}}{1000\text{ V}\cdot\text{A}}\right) = 7.2\text{ kJ}
     $$
 
-    برای حالت ۱ (بخار اشباع در $P_1 = 300\text{ kPa}$)، از جدول `A-5` می‌خوانیم: $h_1 = h_{g@300\text{ kPa}} = 2724.9\text{ kJ/kg}$.
+    برای حالت ۱ (بخار اشباع در $P_1 = 300\text{ kPa}$)، از [جدول A-5](/thermo1-notes/tables/water-properties/#table-a-5) می‌خوانیم: $h_1 = h_{g@300\text{ kPa}} = 2724.9\text{ kJ/kg}$.
     با جایگذاری در رابطهٔ قسمت (الف) ($W_{e,\text{in}} - Q_{\text{out}} = m(h_2 - h_1)$):
 
     $$
     7.2\text{ kJ} - 3.7\text{ kJ} = (0.025\text{ kg})(h_2 - 2724.9\text{ kJ/kg}) \quad \Longrightarrow \quad h_2 = 2864.9\text{ kJ/kg}
     $$
 
-    در حالت ۲ با داشتن $P_2 = 300\text{ kPa}$ و $h_2 = 2864.9\text{ kJ/kg}$، به جدول `A-6` (بخار فوق‌گرم) مراجعه می‌کنیم و دقیقاً به‌دست می‌آوریم:
+    در حالت ۲ با داشتن $P_2 = 300\text{ kPa}$ و $h_2 = 2864.9\text{ kJ/kg}$، به [جدول A-6](/thermo1-notes/tables/water-properties/#table-a-6) (بخار فوق‌گرم) مراجعه می‌کنیم و دقیقاً به‌دست می‌آوریم:
 
     $$
     T_2 = 200\ ^\circ\text{C}
@@ -157,7 +157,7 @@ $$
     V_1 = m v_1 = (5\text{ kg})(0.001\text{ m}^3/\text{kg}) = 0.005\text{ m}^3 \quad \Longrightarrow \quad V_{\text{tank}} = 2 V_1 = 0.01\text{ m}^3
     $$
 
-    **ب) فشار نهایی:** پس از پر شدن کل مخزن، $v_2 = V_{\text{tank}}/m = 0.01/5 = 0.002\text{ m}^3/\text{kg}$. در $T_2 = 25\ ^\circ\text{C}$ از جدول `A-4` داریم $v_f = 0.001003$ و $v_g = 43.340\text{ m}^3/\text{kg}$؛ چون $v_f \lt v_2 \lt v_g$ است، حالت نهایی **مخلوط اشباع** است و:
+    **ب) فشار نهایی:** پس از پر شدن کل مخزن، $v_2 = V_{\text{tank}}/m = 0.01/5 = 0.002\text{ m}^3/\text{kg}$. در $T_2 = 25\ ^\circ\text{C}$ از [جدول A-4](/thermo1-notes/tables/water-properties/#table-a-4) داریم $v_f = 0.001003$ و $v_g = 43.340\text{ m}^3/\text{kg}$؛ چون $v_f \lt v_2 \lt v_g$ است، حالت نهایی **مخلوط اشباع** است و:
 
     $$
     P_2 = P_{\text{sat}@25^\circ\text{C}} = 3.1698\text{ kPa} \approx 3.17\text{ kPa}
@@ -180,7 +180,7 @@ $$
     />
 
     **پ) حرارت انتقالی طی فرآیند:**
-    چون مخزن صلب است ($W_b = 0$)، از قانون اول داریم $Q_{\text{in}} = \Delta U = m(u_2 - u_1)$. از جدول `A-4` در $25\ ^\circ\text{C}$ داریم $u_1 \approx u_f = 104.83\text{ kJ/kg}$ و $u_{fg} = 2304.3\text{ kJ/kg}$. کیفیت نهایی برابر است با:
+    چون مخزن صلب است ($W_b = 0$)، از قانون اول داریم $Q_{\text{in}} = \Delta U = m(u_2 - u_1)$. از [جدول A-4](/thermo1-notes/tables/water-properties/#table-a-4) در $25\ ^\circ\text{C}$ داریم $u_1 \approx u_f = 104.83\text{ kJ/kg}$ و $u_{fg} = 2304.3\text{ kJ/kg}$. کیفیت نهایی برابر است با:
 
     $$
     x_2 = \frac{v_2 - v_f}{v_{fg}} = \frac{0.002 - 0.001}{43.34 - 0.001} = 2.3 \times 10^{-5}
@@ -266,8 +266,8 @@ $$
 
 برای محاسبهٔ تغییرات انرژی داخلی یا آنتالپی گاز ایده‌آل بین $T_1$ و $T_2$ دقیقاً سه روش وجود دارد:
 
-1. **روش اول — جداول گاز ایده‌آل (`Table A-17` برای هوا و `A-18..A-25` برای سایر گازها):** دقیق‌ترین و سریع‌ترین روش! مقادیر $u$ و $h$ مستقیماً بر حسب دما از جدول خوانده می‌شوند.
-2. **روش دوم — انتگرال‌گیری از چندجمله‌ای گرمای ویژه (`Table A-2c`):** در فشارهای پایین، رفتار تمام گازهای واقعی به گاز ایده‌آل میل می‌کند؛ ازاین‌رو گرماهای ویژهٔ آن‌ها در این شرایط را **گرماهای ویژهٔ فشار صفر (<span dir="ltr">Zero-Pressure Specific Heats</span>، $c_{p0}$ و $c_{v0}$)** می‌نامند. جدول `A-2c` ضرایب $\bar{c}_p(T) = a + bT + cT^2 + dT^3$ را بر واحد مول می‌دهد. برای به‌دست آوردن $\Delta \bar{u}$، حتماً ابتدا **$\bar{c}_v(T) = \bar{c}_p(T) - R_u$** را بنویسید، انتگرال بگیرید و در پایان بر جرم مولی $M$ تقسیم کنید.
+1. **روش اول — جداول گاز ایده‌آل (`[Table A-17](/thermo1-notes/tables/ideal-gas-tables/#table-a-17) برای هوا و [A-18](/thermo1-notes/tables/ideal-gas-tables/#table-a-18)..[A-25](/thermo1-notes/tables/ideal-gas-tables/#table-a-25) برای سایر گازها):** دقیق‌ترین و سریع‌ترین روش! مقادیر $u$ و $h$ مستقیماً بر حسب دما از جدول خوانده می‌شوند.
+2. **روش دوم — انتگرال‌گیری از چندجمله‌ای گرمای ویژه (`[Table A-2c](/thermo1-notes/tables/constants-gases-solids/#table-a-2c)):** در فشارهای پایین، رفتار تمام گازهای واقعی به گاز ایده‌آل میل می‌کند؛ ازاین‌رو گرماهای ویژهٔ آن‌ها در این شرایط را **گرماهای ویژهٔ فشار صفر (<span dir="ltr">Zero-Pressure Specific Heats</span>، $c_{p0}$ و $c_{v0}$)** می‌نامند. [جدول A-2c](/thermo1-notes/tables/constants-gases-solids/#table-a-2c) ضرایب $\bar{c}_p(T) = a + bT + cT^2 + dT^3$ را بر واحد مول می‌دهد. برای به‌دست آوردن $\Delta \bar{u}$، حتماً ابتدا **$\bar{c}_v(T) = \bar{c}_p(T) - R_u$** را بنویسید، انتگرال بگیرید و در پایان بر جرم مولی $M$ تقسیم کنید.
 
 <FigureBox
   src="images/v9/ch4_s20_fig1.png"
@@ -276,7 +276,7 @@ $$
   source="جزوه دکتر صفاری — فصل ۴، اسلاید ۲۰"
   maxWidth="580px"
 />
-3. **روش سوم — گرمای ویژهٔ ثابت در دمای میانگین (`Table A-2b`) یا دمای اتاق (`Table A-2a`):** در بازه‌های دمایی کوچک، تغییر گرمای ویژه با دما تقریباً خطی است؛ پس از $c_{v,\text{avg}}$ در دمای $T_{\text{avg}} = (T_1 + T_2)/2$ استفاده می‌کنیم:
+3. **روش سوم — گرمای ویژهٔ ثابت در دمای میانگین (`[Table A-2b](/thermo1-notes/tables/constants-gases-solids/#table-a-2b)) یا دمای اتاق (`[Table A-2a](/thermo1-notes/tables/constants-gases-solids/#table-a-2a)):** در بازه‌های دمایی کوچک، تغییر گرمای ویژه با دما تقریباً خطی است؛ پس از $c_{v,\text{avg}}$ در دمای $T_{\text{avg}} = (T_1 + T_2)/2$ استفاده می‌کنیم:
 
 <FigureBox
   src="images/v9/ch4_s21_fig1.png"
@@ -304,10 +304,10 @@ $$
 
 <ExampleBox id="ex-4-7" number="مثال ۴-۷" title="تغییر انرژی داخلی هوا با هر سه روش" slide="اسلاید ۲۳ و ۲۴">
   <Fragment slot="statement">
-    هوا در فشار ثابت $200\text{ kPa}$ و دمای $300\text{ K}$ گرم می‌شود تا دمای آن به $600\text{ K}$ برسد. مطلوب است تغییر در انرژی داخلی واحد جرم هوا ($\Delta u$) با استفاده از: الف) جدول داده‌های هوا (`Table A-17`)، ب) تابع چندجمله‌ای گرمای ویژه (`Table A-2c`)، پ) مقدار متوسط گرمای ویژه (`Table A-2b`).
+    هوا در فشار ثابت $200\text{ kPa}$ و دمای $300\text{ K}$ گرم می‌شود تا دمای آن به $600\text{ K}$ برسد. مطلوب است تغییر در انرژی داخلی واحد جرم هوا ($\Delta u$) با استفاده از: الف) جدول داده‌های هوا (`[Table A-17](/thermo1-notes/tables/ideal-gas-tables/#table-a-17))، ب) تابع چندجمله‌ای گرمای ویژه (`[Table A-2c](/thermo1-notes/tables/constants-gases-solids/#table-a-2c))، پ) مقدار متوسط گرمای ویژه (`[Table A-2b](/thermo1-notes/tables/constants-gases-solids/#table-a-2b)).
   </Fragment>
   <Fragment slot="solution">
-    **الف) روش اول — جدول داده‌های هوا (`Table A-17`):**
+    **الف) روش اول — جدول داده‌های هوا (`[Table A-17](/thermo1-notes/tables/ideal-gas-tables/#table-a-17)):**
 
     $$
     u_{1@300\text{ K}} = 214.07\text{ kJ/kg}, \qquad u_{2@600\text{ K}} = 434.78\text{ kJ/kg}
@@ -317,7 +317,7 @@ $$
     \Delta u = u_2 - u_1 = 434.78 - 214.07 = 220.71\text{ kJ/kg}
     $$
 
-    **ب) روش دوم — چندجمله‌ای گرمای ویژه (`Table A-2c`):**
+    **ب) روش دوم — چندجمله‌ای گرمای ویژه (`[Table A-2c](/thermo1-notes/tables/constants-gases-solids/#table-a-2c)):**
     برای هوا ($M = 28.97\text{ kg/kmol}$): $a = 28.11$, $b = 0.1967 \times 10^{-2}$, $c = 0.4802 \times 10^{-5}$ و $d = -1.966 \times 10^{-9}$. با استفاده از $\bar{c}_v(T) = \bar{c}_p(T) - R_u$:
 
     $$
@@ -328,7 +328,7 @@ $$
     \Delta u = \frac{\Delta \bar{u}}{M} = \frac{6447\text{ kJ/kmol}}{28.97\text{ kg/kmol}} = 222.5\text{ kJ/kg}
     $$
 
-    **پ) روش سوم — گرمای ویژهٔ متوسط (`Table A-2b` در $T_{\text{avg}} = \frac{300+600}{2} = 450\text{ K}$):**
+    **پ) روش سوم — گرمای ویژهٔ متوسط (`[Table A-2b](/thermo1-notes/tables/constants-gases-solids/#table-a-2b) در $T_{\text{avg}} = \frac{300+600}{2} = 450\text{ K}$):**
 
     $$
     c_{v,\text{avg}} = c_{v@450\text{ K}} = 0.733\text{ kJ/kg}\cdot\text{K}
@@ -338,7 +338,7 @@ $$
     \Delta u = c_{v,\text{avg}}(T_2 - T_1) = (0.733\text{ kJ/kg}\cdot\text{K})(600 - 300)\text{ K} = 220\text{ kJ/kg}
     $$
 
-    **تفسیر فیزیکی:** اگرچه فرآیند در فشار ثابت انجام شده، اما چون $u$ برای گاز ایده‌آل **فقط تابع دما** است، برای محاسبهٔ $\Delta u$ همواره از $c_v$ (یا ستون $u$ در جدول `A-17`) استفاده می‌کنیم، نه $c_p$! هر سه روش با دقت بسیار عالی به جواب $220.7\text{ kJ/kg}$ نزدیک‌اند.
+    **تفسیر فیزیکی:** اگرچه فرآیند در فشار ثابت انجام شده، اما چون $u$ برای گاز ایده‌آل **فقط تابع دما** است، برای محاسبهٔ $\Delta u$ همواره از $c_v$ (یا ستون $u$ در [جدول A-17](/thermo1-notes/tables/ideal-gas-tables/#table-a-17)) استفاده می‌کنیم، نه $c_p$! هر سه روش با دقت بسیار عالی به جواب $220.7\text{ kJ/kg}$ نزدیک‌اند.
   </Fragment>
 </ExampleBox>
 
@@ -400,7 +400,7 @@ $$
 * [تمرین ۴-۲۹](/thermo1-notes/exercises/ch4/#prob-4-29): گرمایش مخزن صلب مبرد <span dir="ltr">R-134a</span>
 * [تمرین ۴-۳۴](/thermo1-notes/exercises/ch4/#prob-4-34): تلهٔ فشار ثابت با گرم‌کن برقی و هم‌زن پره‌ای (<span dir="ltr">W_e + W_pw = ΔH</span>)
 * [تمرین ۴-۴۱](/thermo1-notes/exercises/ch4/#prob-4-41): انبساط آزاد آب مایع متراکم به محفظهٔ خلأ و افت دما
-* [تمرین ۴-۵۴](/thermo1-notes/exercises/ch4/#prob-4-54): محاسبهٔ <span dir="ltr">Δu</span> هیدروژن با سه روش جدول <span dir="ltr">A-2c</span>، <span dir="ltr">A-2b</span> و <span dir="ltr">A-2a</span>
+* [تمرین ۴-۵۴](/thermo1-notes/exercises/ch4/#prob-4-54): محاسبهٔ <span dir="ltr">Δu</span> هیدروژن با سه روش جدول <span dir="ltr">[A-2c](/thermo1-notes/tables/constants-gases-solids/#table-a-2c)</span>، <span dir="ltr">[A-2b](/thermo1-notes/tables/constants-gases-solids/#table-a-2b)</span> و <span dir="ltr">[A-2a](/thermo1-notes/tables/constants-gases-solids/#table-a-2a)</span>
 * [تمرین ۴-۶۲](/thermo1-notes/exercises/ch4/#prob-4-62): انبساط آزاد گاز ایده‌آل به محفظهٔ خلأ (<span dir="ltr">T_2 = T_1</span>)
 * [تمرین ۴-۷۶](/thermo1-notes/exercises/ch4/#prob-4-76): گرمایش هوا در سیلندر-پیستون روی استپر تا فشار شناوری و انبساط هم‌فشار
 * [تمرین ۴-۸۸](/thermo1-notes/exercises/ch4/#prob-4-88): نرخ دفع حرارت در کوئنچ کردن گوی‌های برنجی درون حمام آب

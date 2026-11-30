@@ -22,10 +22,11 @@ import InterpolationTrainer from '../../../components/InterpolationTrainer.astro
     { label: 'فصل ۴ و ۵: موازنه انرژی با خواص u و h', href: '/chapters/ch4-first-law-closed/', note: 'استخراج دقیق تغییرات انرژی و آنتالپی' },
     { label: 'فصل ۷ و ۸: استخراج آنتروپی s و حالت مرده', href: '/chapters/ch7-entropy-diagrams/', note: 'تحلیل فرآیندهای ایزنتروپیک و اگزرژی' },
     { label: 'تمارین فصل ۳ سنجل', href: '/exercises/ch3/', note: 'تمارین ۳-۲۰ و ۳-۲۶ جدول‌خوانی آب و R-134a' },
+    { label: 'جداول کامل ترمودینامیکی سنجل', href: '/tables/', note: 'جداول تعاملی A-1 تا A-25، آب، مبرد و نمودار Z' },
   ]}
 />
 
-سر جلسه امتحان، دفترچه جداول سنجل (<span dir="ltr">Appendix 1, Tables A-1 .. A-25</span>، بخش **SI** در `۵۰` صفحهٔ نخست) در اختیارتان است؛ بنابراین هدف، یادگیری **الگوریتم سریع تشخیص جدول صحیح** و **درونیابی دستی دقیق با ماشین‌حساب** است.
+سر جلسه امتحان، دفترچه [جداول سنجل](/thermo1-notes/tables/) (<span dir="ltr">Appendix 1, Tables <a href="/thermo1-notes/tables/constants-gases-solids/#table-a-1">A-1</a> .. <a href="/thermo1-notes/tables/ideal-gas-tables/#table-a-25">A-25</a></span>، بخش **SI** در `۵۰` صفحهٔ نخست) در اختیارتان است؛ بنابراین هدف، یادگیری **الگوریتم سریع تشخیص جدول صحیح** و **درونیابی دستی دقیق با ماشین‌حساب** است.
 
 ---
 
@@ -33,13 +34,13 @@ import InterpolationTrainer from '../../../components/InterpolationTrainer.astro
 
 | جدول / نمودار | کاربرد امتحانی و نکتهٔ کلیدی |
 | :--- | :--- |
-| <span dir="ltr">Table A-1</span> | جرم مولی $M$، ثابت گاز $R$ و خواص بحرانی ($T_{\text{cr}}, P_{\text{cr}}$) برای $Pv = RT$ و $Z$ |
-| <span dir="ltr">Table A-2 (a, b, c)</span> | گرمای ویژه $c_p, c_v, k$ در دمای محیط (`a`)، تابع دما (`b`) و چندجمله‌ای (`c`) |
-| <span dir="ltr">Table A-3 (a, b)</span> | چگالی و گرمای ویژه برخی مایعات و جامدات تراکم‌ناپذیر |
-| <span dir="ltr">Tables A-4 .. A-7</span> | **خواص آب**: اشباع بر حسب دما (`A-4`)، بر حسب فشار (`A-5`)، بخار فوق‌گرم (`A-6`)، مایع متراکم (`A-7`) |
-| <span dir="ltr">Tables A-11 .. A-13</span> | **مبرد R-134a**: اشباع دمایی (`A-11`)، فشاری (`A-12`)، فوق‌گرم (`A-13`) — **جدول مایع متراکم ندارد!** |
-| <span dir="ltr">Figure A-15</span> | نمودار عمومی تراکم‌پذیری $Z$ با دو کمیت از $P_R, T_R, v_R$ |
-| <span dir="ltr">Tables A-17 .. A-25</span> | خواص گاز ایده‌آل هوا (`A-17`) و سایر گازها بر واحد مول (`A-18` به بعد) برای آنتروپی و انرژی |
+| <a href="/thermo1-notes/tables/constants-gases-solids/#table-a-1" dir="ltr">Table A-1</a> | جرم مولی $M$، ثابت گاز $R$ و خواص بحرانی ($T_{\text{cr}}, P_{\text{cr}}$) برای $Pv = RT$ و $Z$ |
+| <span dir="ltr"><a href="/thermo1-notes/tables/constants-gases-solids/#table-a-2a">Table A-2</a> (<a href="/thermo1-notes/tables/constants-gases-solids/#table-a-2a">a</a>, <a href="/thermo1-notes/tables/constants-gases-solids/#table-a-2b">b</a>, <a href="/thermo1-notes/tables/constants-gases-solids/#table-a-2c">c</a>)</span> | گرمای ویژه $c_p, c_v, k$ در دمای محیط ([a](/thermo1-notes/tables/constants-gases-solids/#table-a-2a))، تابع دما ([b](/thermo1-notes/tables/constants-gases-solids/#table-a-2b)) و چندجمله‌ای ([c](/thermo1-notes/tables/constants-gases-solids/#table-a-2c)) |
+| <span dir="ltr"><a href="/thermo1-notes/tables/constants-gases-solids/#table-a-3a">Table A-3</a> (<a href="/thermo1-notes/tables/constants-gases-solids/#table-a-3a">a</a>, <a href="/thermo1-notes/tables/constants-gases-solids/#table-a-3b">b</a>)</span> | چگالی و گرمای ویژه برخی مایعات و جامدات تراکم‌ناپذیر |
+| <span dir="ltr"><a href="/thermo1-notes/tables/water-properties/#table-a-4">Tables A-4</a> .. <a href="/thermo1-notes/tables/water-properties/#table-a-7">A-7</a></span> | **خواص آب**: اشباع بر حسب دما ([A-4](/thermo1-notes/tables/water-properties/#table-a-4))، بر حسب فشار ([A-5](/thermo1-notes/tables/water-properties/#table-a-5))، بخار فوق‌گرم ([A-6](/thermo1-notes/tables/water-properties/#table-a-6))، مایع متراکم ([A-7](/thermo1-notes/tables/water-properties/#table-a-7)) |
+| <span dir="ltr"><a href="/thermo1-notes/tables/refrigerant-r134a/#table-a-11">Tables A-11</a> .. <a href="/thermo1-notes/tables/refrigerant-r134a/#table-a-13">A-13</a></span> | **مبرد R-134a**: اشباع دمایی ([A-11](/thermo1-notes/tables/refrigerant-r134a/#table-a-11))، فشاری ([A-12](/thermo1-notes/tables/refrigerant-r134a/#table-a-12))، فوق‌گرم ([A-13](/thermo1-notes/tables/refrigerant-r134a/#table-a-13)) — **جدول مایع متراکم ندارد!** |
+| <a href="/thermo1-notes/tables/refrigerant-r134a/#fig-a-15" dir="ltr">Figure A-15</a> | نمودار عمومی تراکم‌پذیری $Z$ با دو کمیت از $P_R, T_R, v_R$ |
+| <span dir="ltr"><a href="/thermo1-notes/tables/ideal-gas-tables/#table-a-17">Tables A-17</a> .. <a href="/thermo1-notes/tables/ideal-gas-tables/#table-a-25">A-25</a></span> | خواص گاز ایده‌آل هوا ([A-17](/thermo1-notes/tables/ideal-gas-tables/#table-a-17)) و سایر گازها بر واحد مول ([A-18](/thermo1-notes/tables/ideal-gas-tables/#table-a-18) به بعد) برای آنتروپی و انرژی |
 
 ---
 
@@ -48,7 +49,7 @@ import InterpolationTrainer from '../../../components/InterpolationTrainer.astro
 برای تعیین یک حالت ترمودینامیکی به **۲ خاصیت شدتی مستقل** نیاز دارید؛ دو حالت پرکاربرد امتحانی عبارت‌اند از:
 
 ### مسیر اول: <span dir="ltr">T</span> یا <span dir="ltr">P</span> به‌همراه یک خاصیت دیگر <span dir="ltr">y ∈ &#123;v, u, h, s&#125;</span>
-1. با دما به جدول `A-4` (یا با فشار به `A-5`، و برای مبرد به `A-11`/`A-12`) بروید و مقادیر $y_f$ و $y_g$ را بخوانید.
+1. با دما به [جدول A-4](/thermo1-notes/tables/water-properties/#table-a-4) (یا با فشار به [A-5](/thermo1-notes/tables/water-properties/#table-a-5)، و برای مبرد به [A-11](/thermo1-notes/tables/refrigerant-r134a/#table-a-11)/[A-12](/thermo1-notes/tables/refrigerant-r134a/#table-a-12)) بروید و مقادیر $y_f$ و $y_g$ را بخوانید.
 2. **اگر $y_f \le y \le y_g$:** سیال در **ناحیهٔ مخلوط اشباع (Saturated Mixture)** است؛ $T = T_{\text{sat}}$ و $P = P_{\text{sat}}$ به هم وابسته‌اند و کیفیت بخار از رابطهٔ زیر به‌دست می‌آید:
 
 <EquationBox id="eq-tbl-1" number="ج-۱" label="کیفیت در ناحیه دوفازی">
@@ -60,13 +61,13 @@ $$
 </EquationBox>
 
 3. **اگر $y < y_f$:** سیال در **ناحیهٔ مایع متراکم / زیرسرد (Compressed Liquid)** است:
-   - برای آب ابتدا جدول `A-7` را چک کنید.
-   - اگر فشار داده شده کمتر از کمترین ستون `A-7` ($5\text{ MPa}$) بود (یا سیال `R-134a` بود که جدول مایع متراکم ندارد)، از **تقریب مایع اشباع در همان دما** استفاده کنید: $v \approx v_{f@T}$، $u \approx u_{f@T}$، $s \approx s_{f@T}$ و برای آنتالپی در فشارهای بالا: $h \approx h_{f@T} + v_{f@T}(P - P_{\text{sat}@T})$.
-   - *(توجه راهنمای جداول: اگر $P$ و $y$ داده شده بود ولی اطلاعات در `A-7` نبود، در `A-5` دمای متناظر $T_{\text{sat}@P}$ را نمی‌گیریم؛ بلکه از روی جدول `A-7` یا در نبود آن با تقریب از `A-4` در همان دما یا با بررسی $u(T)$ از `A-4` دما را می‌یابیم.)*
-4. **اگر $y > y_g$:** سیال **بخار فوق‌گرم (Superheated Vapor)** است و باید به جدول `A-6` (یا `A-13` برای مبرد) بروید.
+   - برای آب ابتدا [جدول A-7](/thermo1-notes/tables/water-properties/#table-a-7) را چک کنید.
+   - اگر فشار داده شده کمتر از کمترین ستون [A-7](/thermo1-notes/tables/water-properties/#table-a-7) ($5\text{ MPa}$) بود (یا سیال `R-134a` بود که جدول مایع متراکم ندارد)، از **تقریب مایع اشباع در همان دما** استفاده کنید: $v \approx v_{f@T}$، $u \approx u_{f@T}$، $s \approx s_{f@T}$ و برای آنتالپی در فشارهای بالا: $h \approx h_{f@T} + v_{f@T}(P - P_{\text{sat}@T})$.
+   - *(توجه راهنمای جداول: اگر $P$ و $y$ داده شده بود ولی اطلاعات در [A-7](/thermo1-notes/tables/water-properties/#table-a-7) نبود، در [A-5](/thermo1-notes/tables/water-properties/#table-a-5) دمای متناظر $T_{\text{sat}@P}$ را نمی‌گیریم؛ بلکه از روی [جدول A-7](/thermo1-notes/tables/water-properties/#table-a-7) یا در نبود آن با تقریب از [A-4](/thermo1-notes/tables/water-properties/#table-a-4) در همان دما یا با بررسی $u(T)$ از [A-4](/thermo1-notes/tables/water-properties/#table-a-4) دما را می‌یابیم.)*
+4. **اگر $y > y_g$:** سیال **بخار فوق‌گرم (Superheated Vapor)** است و باید به [جدول A-6](/thermo1-notes/tables/water-properties/#table-a-6) (یا [A-13](/thermo1-notes/tables/refrigerant-r134a/#table-a-13) برای مبرد) بروید.
 
 ### مسیر دوم: فشار <span dir="ltr">P</span> و دما <span dir="ltr">T</span> هر دو داده شده‌اند
-به جدول `A-4` (یا `A-5`) بروید:
+به [جدول A-4](/thermo1-notes/tables/water-properties/#table-a-4) (یا [A-5](/thermo1-notes/tables/water-properties/#table-a-5)) بروید:
 * **اگر $T < T_{\text{sat}@P}$** یا معادلاً **$P > P_{\text{sat}@T}$**: در ناحیهٔ **مایع متراکم (Subcooled / Compressed)** هستید.
 * **اگر $T > T_{\text{sat}@P}$** یا معادلاً **$P < P_{\text{sat}@T}$**: در ناحیهٔ **بخار فوق‌گرم (Superheated Vapor)** هستید.
 * **اگر دقیقاً $T = T_{\text{sat}@P}$**: کیفیت $x$ برای تعیین حالت لازم است (تنها $P$ و $T$ در ناحیه دوفازی مستقل نیستند).
@@ -114,16 +115,16 @@ $$
 
 ## ۳. در چه موقعیت‌هایی نوع درونیابی فرق می‌کند؟
 
-1. **درونیابی ساده (یک‌بعدی):** فقط یکی از متغیرهای ورودی ($T$ یا $P$) بین دو سطر قرار دارد (جدول `A-4`, `A-5` یا یک ستون فشار ثابت در `A-6`).
+1. **درونیابی ساده (یک‌بعدی):** فقط یکی از متغیرهای ورودی ($T$ یا $P$) بین دو سطر قرار دارد ([جدول A-4](/thermo1-notes/tables/water-properties/#table-a-4)، [A-5](/thermo1-notes/tables/water-properties/#table-a-5) یا یک ستون فشار ثابت در [A-6](/thermo1-notes/tables/water-properties/#table-a-6)).
 2. **درونیابی معکوس:** دما یا فشار مجهول است ولی خاصیتی مثل $h$ یا $v$ معلوم است؛ در فرمول [ج-۲](#eq-4-1)، متغیرِ دانسته‌شده را در نقش $x$ و مجهول ($T$ یا $P$) را در نقش $y$ قرار دهید.
-3. **درونیابی دوبعدی / دوبل (جدول بخار فوق‌گرم <span dir="ltr">A-6</span>):** نه فشار و نه دما هیچ‌کدام در جدول نیستند؛ در دو فشار همسایه روی دما درونیابی کنید ($y_A, y_B$) و سپس بین $y_A$ و $y_B$ روی فشار درونیابی سوم را بزنید.
+3. **درونیابی دوبعدی / دوبل (جدول بخار فوق‌گرم <a href="/thermo1-notes/tables/water-properties/#table-a-6" dir="ltr">A-6</a>):** نه فشار و نه دما هیچ‌کدام در جدول نیستند؛ در دو فشار همسایه روی دما درونیابی کنید ($y_A, y_B$) و سپس بین $y_A$ و $y_B$ روی فشار درونیابی سوم را بزنید.
 
 ---
 
 ## ۴. مثال‌های حل‌شده گام‌به‌گام (با اعداد واقعی جدول سنجل)
 
 ### مثال ۱: درونیابی یک‌بعدی در جدول A-4
-**صورت سوال:** در دمای $T = 23^\circ\text{C}$، فشار اشباع $P_{\text{sat}}$ و آنتالپی مایع اشباع $h_f$ آب را بیابید.
+**صورت سوال:** در دمای $T = 23^\circ\text{C}$، فشار اشباع $P_{\text{sat}}$ و آنتالپی مایع اشباع $h_f$ آب را از [جدول A-4](/thermo1-notes/tables/water-properties/#table-a-4) بیابید.
 
 | $T\ (^\circ\text{C})$ | $P_{\text{sat}}\ (\text{kPa})$ | $h_f\ (\text{kJ/kg})$ |
 | :---: | :---: | :---: |
@@ -136,7 +137,7 @@ r = \frac{23 - 20}{25 - 20} = 0.6 \implies \begin{cases} P_{\text{sat}} = 2.3392
 $$
 
 ### مثال ۲: درونیابی دوبعدی (دوبل) در جدول بخار فوق‌گرم A-6
-**صورت سوال:** آنتالپی بخار آب را در $P = 1.15\text{ MPa}$ و $T = 220^\circ\text{C}$ بیابید.
+**صورت سوال:** آنتالپی بخار آب را در $P = 1.15\text{ MPa}$ و $T = 220^\circ\text{C}$ با استفاده از [جدول A-6](/thermo1-notes/tables/water-properties/#table-a-6) بیابید.
 
 | دما / فشار | $P_1 = 1.00\text{ MPa}$ | $P = 1.15\text{ MPa}$ | $P_2 = 1.20\text{ MPa}$ |
 | :---: | :---: | :---: | :---: |
@@ -163,6 +164,6 @@ $$
 
 ## ۵. تمرین تعاملی درونیابی و تشخیص ناحیه با ماشین‌حساب
 
-در این تمرین‌گر، دقیقاً مانند سر جلسهٔ امتحان، فقط برش دو سطر مجاور یا شبکهٔ ۲×۲ جدول سنجل در اختیارتان قرار می‌گیرد تا مهارت **تشخیص ناحیه فازی**، **درونیابی یک‌بعدی**، **درونیابی معکوس** و **درونیابی دوبعدی (`A-6`)** را با ماشین‌حساب واقعی بسنجید.
+در این تمرین‌گر، دقیقاً مانند سر جلسهٔ امتحان، فقط برش دو سطر مجاور یا شبکهٔ ۲×۲ جدول سنجل در اختیارتان قرار می‌گیرد تا مهارت **تشخیص ناحیه فازی**، **درونیابی یک‌بعدی**، **درونیابی معکوس** و **درونیابی دوبعدی ([A-6](/thermo1-notes/tables/water-properties/#table-a-6))** را با ماشین‌حساب واقعی بسنجید.
 
 <InterpolationTrainer />

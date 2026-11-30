@@ -129,9 +129,9 @@ import FigureBox from '../../../components/FigureBox.astro';
     ۳. کل مبدل عایق (آدیاباتیک) است.
 
     **خواص مواد:**
-    * برای گازهای اگزوز (هوا) در دمای میانگین $T_{\text{avg}} = (400 + 350)/2 = 375^\circ\text{C} \approx 650\text{ K}$ از جدول `A-2b`:
+    * برای گازهای اگزوز (هوا) در دمای میانگین $T_{\text{avg}} = (400 + 350)/2 = 375^\circ\text{C} \approx 650\text{ K}$ از [جدول A-2b](/thermo1-notes/tables/constants-gases-solids/#table-a-2b):
       $R = 0.287\text{ kJ/(kg}\cdot\text{K)}$ و $c_p = 1.063\text{ kJ/(kg}\cdot\text{K)}$.
-    * برای آب و بخار (`Table A-4`):
+    * برای آب و بخار (`[Table A-4](/thermo1-notes/tables/water-properties/#table-a-4)):
       - ورودی آب ($T_3 = 20^\circ\text{C}$، تقریب مایع اشباع $x_3 = 0$): $h_3 = 83.91\text{ kJ/kg}$ و $s_3 = 0.29649\text{ kJ/(kg}\cdot\text{K)}$.
       - خروجی بخار ($T_4 = 200^\circ\text{C}$ و $x_4 = 1$، بخار اشباع): $h_4 = 2792.0\text{ kJ/kg}$ و $s_4 = 6.4302\text{ kJ/(kg}\cdot\text{K)}$.
 
@@ -185,7 +185,7 @@ import FigureBox from '../../../components/FigureBox.astro';
 
     <div class="jh-trap not-content">
 
-      <strong>تلهٔ امتحانی:</strong> سه نکتهٔ کلیدی را در این مسئله کنترل کنید: (۱) گرمای ویژهٔ گاز اگزوز را به جای دمای اتاق ($1.005$) باید در دمای میانگین $650\text{ K}$ از جدول `A-2b` ($c_p = 1.063\text{ kJ/(kg}\cdot\text{K)}$) بخوانید؛ (۲) در رابطهٔ $\Delta s_a$ و $T_0 \Delta s$ حتماً دماها را به <strong>کلوین</strong> تبدیل کنید؛ (۳) اگرچه بازده قانون اول مبدل عایق $100\%$ است، به دلیل اختلاف دمای متناهی بین دو سیال، $38.6\%$ از اگزرژی منتقل‌شده ($8.98\text{ kW}$) نابود شده و بازده قانون دوم $61.4\%$ است.
+      <strong>تلهٔ امتحانی:</strong> سه نکتهٔ کلیدی را در این مسئله کنترل کنید: (۱) گرمای ویژهٔ گاز اگزوز را به جای دمای اتاق ($1.005$) باید در دمای میانگین $650\text{ K}$ از <a href="/thermo1-notes/tables/constants-gases-solids/#table-a-2b">جدول A-2b</a> ($c_p = 1.063\text{ kJ/(kg}\cdot\text{K)}$) بخوانید؛ (۲) در رابطهٔ $\Delta s_a$ و $T_0 \Delta s$ حتماً دماها را به <strong>کلوین</strong> تبدیل کنید؛ (۳) اگرچه بازده قانون اول مبدل عایق $100\%$ است، به دلیل اختلاف دمای متناهی بین دو سیال، $38.6\%$ از اگزرژی منتقل‌شده ($8.98\text{ kW}$) نابود شده و بازده قانون دوم $61.4\%$ است.
 
     </div>
 
@@ -229,7 +229,7 @@ import FigureBox from '../../../components/FigureBox.astro';
 
     **مبنای نظری در جزوه:** استفاده از رابطهٔ $X_{\text{destroyed}} = T_0 S_{\text{gen}}$ در [بخش قضیهٔ گوی-استودولا فصل ۸](/thermo1-notes/chapters/ch8-exergy-balance-efficiency/).
 
-    **۱. استخراج خواص گازهای ایده‌آل (جداول `A-1` و `A-2`) و محاسبهٔ جرم‌ها:**
+    **۱. استخراج خواص گازهای ایده‌آل (جداول [A-1](/thermo1-notes/tables/constants-gases-solids/#table-a-1) و [A-2](/thermo1-notes/tables/constants-gases-solids/#table-a-2a)) و محاسبهٔ جرم‌ها:**
     - برای $\text{N}_2$: $M = 28\text{ kg/kmol}$، $R = 0.2968\text{ kPa}\cdot\text{m}^3/\text{kg}\cdot\text{K}$، $c_p = 1.039\text{ kJ/kg}\cdot\text{K}$، $c_v = 0.743\text{ kJ/kg}\cdot\text{K}$
     - برای $\text{He}$: $M = 4\text{ kg/kmol}$، $R = 2.0769\text{ kPa}\cdot\text{m}^3/\text{kg}\cdot\text{K}$، $c_p = 5.1926\text{ kJ/kg}\cdot\text{K}$، $c_v = 3.1156\text{ kJ/kg}\cdot\text{K}$
 
@@ -361,7 +361,7 @@ import FigureBox from '../../../components/FigureBox.astro';
     $$
 
     **۳. حالت ب — شیر نیمه‌باز ($P_2 = 2\text{ MPa}, h_2 = h_1 = 3658.8\text{ kJ/kg}$):**
-    پس از اختناق هم‌آنتالپی به فشار $2\text{ MPa}$ (از جدول `A-6` یا `EES`) و سپس انبساط ایزنتروپیک در توربین تا $P_3 = 40\text{ kPa}$ ($s_3 = s_2$):
+    پس از اختناق هم‌آنتالپی به فشار $2\text{ MPa}$ (از [جدول A-6](/thermo1-notes/tables/water-properties/#table-a-6) یا `EES`) و سپس انبساط ایزنتروپیک در توربین تا $P_3 = 40\text{ kPa}$ ($s_3 = s_2$):
 
     $$
     s_2 = 7.6674\text{ kJ/kg}\cdot\text{K}, \qquad h_3 = 2635.5\text{ kJ/kg}

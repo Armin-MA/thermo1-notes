@@ -3141,3 +3141,167 @@ body[data-graph-blur='true'] .jh-graph-col-resizer {
     gap: 0.08rem;
   }
 }
+
+
+/* ══════════════════════════════════════════════════════════════════════
+   Thermodynamic Tables Section & Clickable Table Badges
+   ══════════════════════════════════════════════════════════════════════ */
+a.jh-badge--link {
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 0.16s ease, border-color 0.16s ease, transform 0.14s ease;
+}
+
+a.jh-badge--link:hover,
+a.jh-badge--link:focus-visible {
+  background: rgba(2, 132, 199, 0.14);
+  border-color: var(--sl-color-accent);
+  transform: translateY(-1px);
+  outline: none;
+}
+
+.jh-table-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin: 0.75rem 0 1.25rem;
+}
+
+.jh-table-pills a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.32rem 0.7rem;
+  border-radius: 999px;
+  font-size: 0.84rem;
+  font-weight: 600;
+  text-decoration: none;
+  color: var(--sl-color-accent);
+  background: var(--sl-color-bg-sidebar);
+  border: 1px solid rgba(2, 132, 199, 0.32);
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.jh-table-pills a:hover {
+  background: rgba(2, 132, 199, 0.13);
+  border-color: var(--sl-color-accent);
+}
+
+.jh-table-head {
+  scroll-margin-top: 5.5rem;
+  margin: 1.4rem 0 0.65rem;
+  padding: 0.75rem 1rem;
+  border-radius: 12px;
+  border: 1px solid var(--sl-color-gray-5);
+  border-inline-start: 4px solid var(--sl-color-accent);
+  background: var(--sl-color-bg-sidebar);
+}
+
+.jh-table-head__top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.jh-table-head__code {
+  display: inline-block;
+  font-size: 0.82rem;
+  font-weight: 700;
+  padding: 0.14rem 0.55rem;
+  border-radius: 999px;
+  color: var(--sl-color-accent);
+  background: rgba(2, 132, 199, 0.1);
+  border: 1px solid rgba(2, 132, 199, 0.3);
+}
+
+.jh-table-head__title {
+  margin: 0.2rem 0 0;
+  font-size: 1.04rem;
+  font-weight: 700;
+  color: var(--sl-color-white);
+}
+
+.jh-table-head__meta {
+  margin: 0.25rem 0 0;
+  font-size: 0.85rem;
+  color: var(--sl-color-gray-2);
+  line-height: 1.6;
+}
+
+.jh-thermo-table-wrap {
+  width: 100%;
+  max-width: 100%;
+  max-height: 70vh;
+  overflow: auto;
+  -webkit-overflow-scrolling: touch;
+  border-radius: 10px;
+  border: 1px solid var(--sl-color-gray-5);
+  background: var(--sl-color-bg);
+  margin-bottom: 1.25rem;
+}
+
+.jh-thermo-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.81rem;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.45;
+  text-align: right;
+}
+
+.jh-thermo-table thead th {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  background: var(--sl-color-bg-sidebar);
+  color: var(--sl-color-white);
+  font-weight: 700;
+  padding: 0.42rem 0.52rem;
+  border-bottom: 2px solid var(--sl-color-gray-4);
+  border-inline-end: 1px solid var(--sl-color-gray-5);
+  white-space: nowrap;
+  text-align: center;
+}
+
+.jh-thermo-table thead tr:nth-child(2) th {
+  top: 1.95rem;
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: var(--sl-color-gray-2);
+}
+
+.jh-thermo-table td {
+  padding: 0.3rem 0.52rem;
+  border-bottom: 1px solid var(--sl-color-gray-6);
+  border-inline-end: 1px solid var(--sl-color-gray-6);
+  white-space: nowrap;
+}
+
+.jh-thermo-table td:first-child,
+.jh-thermo-table th:first-child {
+  font-weight: 700;
+}
+
+.jh-thermo-table tbody tr:nth-child(even) {
+  background: rgba(125, 140, 160, 0.05);
+}
+
+.jh-thermo-table tbody tr:hover {
+  background: rgba(2, 132, 199, 0.09);
+}
+
+.jh-thermo-table tr.jh-thermo-subhead td,
+.jh-thermo-table tr.jh-thermo-subhead th {
+  background: rgba(2, 132, 199, 0.12);
+  color: var(--sl-color-accent);
+  font-weight: 700;
+  text-align: center;
+}
+
+.jh-thermo-table--text td {
+  text-align: left;
+  white-space: normal;
+  min-width: 5.5rem;
+}

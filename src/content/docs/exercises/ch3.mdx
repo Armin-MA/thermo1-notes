@@ -85,15 +85,15 @@ import FigureBox from '../../../components/FigureBox.astro';
     گام‌به‌گام برای هر سطر جدول را بررسی می‌کنیم:
 
     1. **سطر اول ($P = 400\text{ kPa}$ و $u = 1450\text{ kJ/kg}$):**
-       به جدول `A-5` در فشار $400\text{ kPa}$ مراجعه می‌کنیم: $u_f = 604.22\text{ kJ/kg}$ و $u_g = 2553.1\text{ kJ/kg}$. چون $u_f \lt u \lt u_g$ است، سیال در ناحیهٔ **مخلوط اشباع (Saturated mixture)** قرار دارد؛ پس $T = T_{\text{sat}@400\text{ kPa}} = 143.61\ ^\circ\text{C}$.
+       به [جدول A-5](/thermo1-notes/tables/water-properties/#table-a-5) در فشار $400\text{ kPa}$ مراجعه می‌کنیم: $u_f = 604.22\text{ kJ/kg}$ و $u_g = 2553.1\text{ kJ/kg}$. چون $u_f \lt u \lt u_g$ است، سیال در ناحیهٔ **مخلوط اشباع (Saturated mixture)** قرار دارد؛ پس $T = T_{\text{sat}@400\text{ kPa}} = 143.61\ ^\circ\text{C}$.
     2. **سطر دوم ($T = 220\ ^\circ\text{C}$ و بخار اشباع):**
-       از جدول `A-4` در دمای $220\ ^\circ\text{C}$ مستقیماً فشار اشباع و انرژی داخلی بخار اشباع را می‌خوانیم:
+       از [جدول A-4](/thermo1-notes/tables/water-properties/#table-a-4) در دمای $220\ ^\circ\text{C}$ مستقیماً فشار اشباع و انرژی داخلی بخار اشباع را می‌خوانیم:
        $P = P_{\text{sat}@220^\circ\text{C}} = 2319.6\text{ kPa}$ و $u = u_g = 2601.3\text{ kJ/kg}$.
     3. **سطر سوم ($T = 190\ ^\circ\text{C}$ و $P = 2500\text{ kPa}$):**
-       از جدول `A-4` در $190\ ^\circ\text{C}$ داریم $P_{\text{sat}} = 1255.2\text{ kPa}$. چون $P = 2500\text{ kPa} \gt P_{\text{sat}}$ است، آب در ناحیهٔ **مایع متراکم (Compressed liquid)** است. مقدار رسمی پاسخ‌نامهٔ سنجل ویرایش ۸ برابر **$u = 805.15\text{ kJ/kg}$** است.
-       *(نکتهٔ تطابق با دست‌نویس: در جدول `A-7` فشار از $5\text{ MPa}$ شروع می‌شود؛ با استفاده از تقریب مایع اشباع `A-4` در $190\ ^\circ\text{C}$ مقدار $u \approx u_{f@190^\circ\text{C}} = 806.00\text{ kJ/kg}$ به‌دست می‌آید و حل‌تمرین (TA) نیز در برگهٔ دست‌نویس خود ارجاع `A-4` و عدد تقریبی نزدیک به $805.68\text{ kJ/kg}$ را نوشته‌اند.)*
+       از [جدول A-4](/thermo1-notes/tables/water-properties/#table-a-4) در $190\ ^\circ\text{C}$ داریم $P_{\text{sat}} = 1255.2\text{ kPa}$. چون $P = 2500\text{ kPa} \gt P_{\text{sat}}$ است، آب در ناحیهٔ **مایع متراکم (Compressed liquid)** است. مقدار رسمی پاسخ‌نامهٔ سنجل ویرایش ۸ برابر **$u = 805.15\text{ kJ/kg}$** است.
+       *(نکتهٔ تطابق با دست‌نویس: در [جدول A-7](/thermo1-notes/tables/water-properties/#table-a-7) فشار از $5\text{ MPa}$ شروع می‌شود؛ با استفاده از تقریب مایع اشباع [A-4](/thermo1-notes/tables/water-properties/#table-a-4) در $190\ ^\circ\text{C}$ مقدار $u \approx u_{f@190^\circ\text{C}} = 806.00\text{ kJ/kg}$ به‌دست می‌آید و حل‌تمرین (TA) نیز در برگهٔ دست‌نویس خود ارجاع [A-4](/thermo1-notes/tables/water-properties/#table-a-4) و عدد تقریبی نزدیک به $805.68\text{ kJ/kg}$ را نوشته‌اند.)*
     4. **سطر چهارم ($P = 4000\text{ kPa} = 4\text{ MPa}$ و $u = 3040\text{ kJ/kg}$):**
-       در `A-5` در فشار $4\text{ MPa}$ مقدار $u_g = 2601.7\text{ kJ/kg}$ است؛ چون $u \gt u_g$ است، در ناحیهٔ **بخار فوق‌گرم (Superheated vapor)** هستیم. با مراجعه به جدول `A-6` در فشار $4\text{ MPa}$ و درونیابی خطی برای $u = 3040\text{ kJ/kg}$ (بین $450\ ^\circ\text{C}$ و $500\ ^\circ\text{C}$) به‌دست می‌آید: $T = 466.21\ ^\circ\text{C}$.
+       در [A-5](/thermo1-notes/tables/water-properties/#table-a-5) در فشار $4\text{ MPa}$ مقدار $u_g = 2601.7\text{ kJ/kg}$ است؛ چون $u \gt u_g$ است، در ناحیهٔ **بخار فوق‌گرم (Superheated vapor)** هستیم. با مراجعه به [جدول A-6](/thermo1-notes/tables/water-properties/#table-a-6) در فشار $4\text{ MPa}$ و درونیابی خطی برای $u = 3040\text{ kJ/kg}$ (بین $450\ ^\circ\text{C}$ و $500\ ^\circ\text{C}$) به‌دست می‌آید: $T = 466.21\ ^\circ\text{C}$.
 
     **جدول تکمیل‌شدهٔ نهایی:**
 
@@ -125,18 +125,18 @@ import FigureBox from '../../../components/FigureBox.astro';
   </Fragment>
   <Fragment slot="solution">
     1. **سطر اول ($T = -4\ ^\circ\text{C}$ و $P = 320\text{ kPa}$):**
-       از جدول `A-11` در $-4\ ^\circ\text{C}$ فشار اشباع کمتر از $320\text{ kPa}$ است ($P \gt P_{\text{sat}}$)، پس مبرد **مایع متراکم (Compressed liquid)** است. چون مبرد `R-134a` جدول مایع متراکم ندارد، از تقریب مایع اشباع در همان دما استفاده می‌کنیم: $v \approx v_{f@-4^\circ\text{C}} = 0.000764\text{ m}^3/\text{kg}$.
+       از [جدول A-11](/thermo1-notes/tables/refrigerant-r134a/#table-a-11) در $-4\ ^\circ\text{C}$ فشار اشباع کمتر از $320\text{ kPa}$ است ($P \gt P_{\text{sat}}$)، پس مبرد **مایع متراکم (Compressed liquid)** است. چون مبرد `R-134a` جدول مایع متراکم ندارد، از تقریب مایع اشباع در همان دما استفاده می‌کنیم: $v \approx v_{f@-4^\circ\text{C}} = 0.000764\text{ m}^3/\text{kg}$.
     2. **سطر دوم ($T = 10\ ^\circ\text{C}$ و $v = 0.0065\text{ m}^3/\text{kg}$):**
-       از جدول `A-11` در $10\ ^\circ\text{C}$ چون $v_f \lt v \lt v_g$ است، در ناحیهٔ **مخلوط اشباع (Saturated mixture)** هستیم و $P = P_{\text{sat}@10^\circ\text{C}} = 414.89\text{ kPa}$.
+       از [جدول A-11](/thermo1-notes/tables/refrigerant-r134a/#table-a-11) در $10\ ^\circ\text{C}$ چون $v_f \lt v \lt v_g$ است، در ناحیهٔ **مخلوط اشباع (Saturated mixture)** هستیم و $P = P_{\text{sat}@10^\circ\text{C}} = 414.89\text{ kPa}$.
     3. **سطر سوم ($P = 850\text{ kPa}$ و بخار اشباع):**
-       از جدول `A-12` در فشار $850\text{ kPa}$ می‌خوانیم: $T = T_{\text{sat}} = 33.45\ ^\circ\text{C}$ و $v = v_g = 0.02409\text{ m}^3/\text{kg}$.
+       از [جدول A-12](/thermo1-notes/tables/refrigerant-r134a/#table-a-12) در فشار $850\text{ kPa}$ می‌خوانیم: $T = T_{\text{sat}} = 33.45\ ^\circ\text{C}$ و $v = v_g = 0.02409\text{ m}^3/\text{kg}$.
     4. **سطر چهارم ($T = 90\ ^\circ\text{C}$ و $P = 600\text{ kPa} = 0.60\text{ MPa}$):**
-       در جدول `A-13` در فشار $0.60\text{ MPa}$ دمای اشباع $21.55\ ^\circ\text{C}$ است؛ پس مبرد **بخار فوق‌گرم (Superheated vapor)** است و دقیقاً در ردیف $90\ ^\circ\text{C}$ داریم: $v = 0.046318 \approx 0.04632\text{ m}^3/\text{kg}$.
+       در [جدول A-13](/thermo1-notes/tables/refrigerant-r134a/#table-a-13) در فشار $0.60\text{ MPa}$ دمای اشباع $21.55\ ^\circ\text{C}$ است؛ پس مبرد **بخار فوق‌گرم (Superheated vapor)** است و دقیقاً در ردیف $90\ ^\circ\text{C}$ داریم: $v = 0.046318 \approx 0.04632\text{ m}^3/\text{kg}$.
 
     <div class="jh-trap not-content">
       <strong>🔍 نکتهٔ تطابق کتاب درسی، دست‌نویس و پاسخ‌نامهٔ سنجل:</strong>
       <div style="margin:0.35rem 0 0">
-        در پاسخ‌نامهٔ چاپی سنجل ویرایش ۸، در ستون دمای سطر چهارم سهواً عدد <span dir="ltr">60 °C</span> چاپ شده در حالی که مقدار حجم مخصوص <span dir="ltr">0.04632 m³/kg</span> دقیقاً مربوط به دمای <strong><span dir="ltr">90 °C</span></strong> مندرج در متن کتاب درسی و جدول `A-13` است (مقدار واقعی در <span dir="ltr">60 °C</span> برابر <span dir="ltr">0.041389 m³/kg</span> است). حل‌تمرین (TA) در دست‌نویس خود به‌درستی دمای <span dir="ltr">90 °C</span> و <span dir="ltr">v = 0.04632</span> را نوشته‌اند.
+        در پاسخ‌نامهٔ چاپی سنجل ویرایش ۸، در ستون دمای سطر چهارم سهواً عدد <span dir="ltr">60 °C</span> چاپ شده در حالی که مقدار حجم مخصوص <span dir="ltr">0.04632 m³/kg</span> دقیقاً مربوط به دمای <strong><span dir="ltr">90 °C</span></strong> مندرج در متن کتاب درسی و <a href="/thermo1-notes/tables/refrigerant-r134a/#table-a-13">جدول A-13</a> است (مقدار واقعی در <span dir="ltr">60 °C</span> برابر <span dir="ltr">0.041389 m³/kg</span> است). حل‌تمرین (TA) در دست‌نویس خود به‌درستی دمای <span dir="ltr">90 °C</span> و <span dir="ltr">v = 0.04632</span> را نوشته‌اند.
       </div>
     </div>
 
@@ -170,7 +170,7 @@ import FigureBox from '../../../components/FigureBox.astro';
     />
   </Fragment>
   <Fragment slot="solution">
-    از جدول `A-4` در دمای $T = 220\ ^\circ\text{C}$ داریم: $v_f = 0.001190\text{ m}^3/\text{kg}$ و $v_g = 0.08609\text{ m}^3/\text{kg}$.
+    از [جدول A-4](/thermo1-notes/tables/water-properties/#table-a-4) در دمای $T = 220\ ^\circ\text{C}$ داریم: $v_f = 0.001190\text{ m}^3/\text{kg}$ و $v_g = 0.08609\text{ m}^3/\text{kg}$.
 
     **الف) فشار مخزن:** چون دو فاز مایع و بخار هم‌زمان در تعادل هستند، مخلوط اشباع داریم و فشار برابر فشار اشباع در دمای داده‌شده است:
 
@@ -228,19 +228,19 @@ import FigureBox from '../../../components/FigureBox.astro';
   </Fragment>
   <Fragment slot="solution">
     **تحلیل سه‌مرحله‌ای حالت‌ها:**
-    * **حالت ۱ ($P_1 = 200\text{ kPa}$ و $T_1 = 300\ ^\circ\text{C}$):** بخار فوق‌گرم است. از جدول `A-6`:
+    * **حالت ۱ ($P_1 = 200\text{ kPa}$ و $T_1 = 300\ ^\circ\text{C}$):** بخار فوق‌گرم است. از [جدول A-6](/thermo1-notes/tables/water-properties/#table-a-6):
 
     $$
     u_1 = 2808.8\text{ kJ/kg}
     $$
 
-    * **حالت ۲ (بخار اشباع در $P_2 = 200\text{ kPa}$ و $x_2 = 1$):** در این نقطه پیستون به تکیه‌گاه‌ها می‌رسد. از جدول `A-5`:
+    * **حالت ۲ (بخار اشباع در $P_2 = 200\text{ kPa}$ و $x_2 = 1$):** در این نقطه پیستون به تکیه‌گاه‌ها می‌رسد. از [جدول A-5](/thermo1-notes/tables/water-properties/#table-a-5):
 
     $$
     v_2 = v_{g@200\text{ kPa}} = 0.8858\text{ m}^3/\text{kg}, \qquad T_2 = 120.21\ ^\circ\text{C}
     $$
 
-    * **حالت ۳ ($P_3 = 100\text{ kPa}$ و $v_3 = v_2 = 0.8858\text{ m}^3/\text{kg}$):** چون پیستون روی استپر قرار گرفته، فرآیند ۲-۳ **هم‌حجم** است. در جدول `A-5` در $100\text{ kPa}$ داریم $v_f = 0.001043$ و $v_g = 1.6941\text{ m}^3/\text{kg}$؛ چون $v_f \lt v_3 \lt v_g$ است، حالت ۳ یک مخلوط اشباع با دمای $T_3 = 99.61\ ^\circ\text{C}$ است و کیفیت آن برابر $x_3 = (0.8858 - 0.001043)/(1.6941 - 0.001043) = 0.5226$ می‌شود؛ در نتیجه از جدول `A-5`:
+    * **حالت ۳ ($P_3 = 100\text{ kPa}$ و $v_3 = v_2 = 0.8858\text{ m}^3/\text{kg}$):** چون پیستون روی استپر قرار گرفته، فرآیند ۲-۳ **هم‌حجم** است. در [جدول A-5](/thermo1-notes/tables/water-properties/#table-a-5) در $100\text{ kPa}$ داریم $v_f = 0.001043$ و $v_g = 1.6941\text{ m}^3/\text{kg}$؛ چون $v_f \lt v_3 \lt v_g$ است، حالت ۳ یک مخلوط اشباع با دمای $T_3 = 99.61\ ^\circ\text{C}$ است و کیفیت آن برابر $x_3 = (0.8858 - 0.001043)/(1.6941 - 0.001043) = 0.5226$ می‌شود؛ در نتیجه از [جدول A-5](/thermo1-notes/tables/water-properties/#table-a-5):
 
     $$
     u_3 = u_f + x_3 u_{fg} = 1508.6\text{ kJ/kg}
@@ -307,7 +307,7 @@ import FigureBox from '../../../components/FigureBox.astro';
     P = 101\text{ kPa} + \frac{(4\text{ kg})(9.81\text{ m/s}^2)}{\pi (0.1\text{ m})^2} \left( \frac{1\text{ kPa}}{1000\text{ kg/m}\cdot\text{s}^2} \right) = 101 + 1.249 = 102.25\text{ kPa}
     $$
 
-    دمای جوش آب برابر دمای اشباع متناظر با این فشار است (با درونیابی در جدول `A-5`):
+    دمای جوش آب برابر دمای اشباع متناظر با این فشار است (با درونیابی در [جدول A-5](/thermo1-notes/tables/water-properties/#table-a-5)):
 
     $$
     T = T_{\text{sat}@102.25\text{ kPa}} = 100.2\ ^\circ\text{C}
@@ -334,7 +334,7 @@ import FigureBox from '../../../components/FigureBox.astro';
     />
   </Fragment>
   <Fragment slot="solution">
-    چون پیستون آزاد است، فرآیند در فشار ثابت $P_1 = P_2 = 60\text{ kPa} = 0.06\text{ MPa}$ انجام می‌شود و جرم مبرد $m = 0.100\text{ kg}$ است. از جدول بخار فوق‌گرم مبرد (`Table A-13` در فشار $0.06\text{ MPa}$):
+    چون پیستون آزاد است، فرآیند در فشار ثابت $P_1 = P_2 = 60\text{ kPa} = 0.06\text{ MPa}$ انجام می‌شود و جرم مبرد $m = 0.100\text{ kg}$ است. از جدول بخار فوق‌گرم مبرد ([Table A-13](/thermo1-notes/tables/refrigerant-r134a/#table-a-13) در فشار $0.06\text{ MPa}$):
 
     * **حالت ۱ ($P_1 = 60\text{ kPa}, T_1 = -20\ ^\circ\text{C}$):**
 
@@ -367,7 +367,7 @@ import FigureBox from '../../../components/FigureBox.astro';
     حجم مخصوص بخار آب فوق‌گرم را در فشار $15\text{ MPa}$ و دمای $350\ ^\circ\text{C}$ با استفاده از الف) معادلهٔ گاز ایده‌آل، ب) نمودار عمومی تراکم‌پذیری و پ) جداول بخار تعیین کنید. همچنین درصد خطای دو روش اول را بیابید.
   </Fragment>
   <Fragment slot="solution">
-    از جدول `A-1` برای آب داریم: $R = 0.4615\text{ kPa}\cdot\text{m}^3/\text{kg}\cdot\text{K}$، $T_{\text{cr}} = 647.1\text{ K}$ و $P_{\text{cr}} = 22.06\text{ MPa}$. دمای مطلق برابر $T = 350 + 273.15 = 623.15\text{ K}$ است.
+    از [جدول A-1](/thermo1-notes/tables/constants-gases-solids/#table-a-1) برای آب داریم: $R = 0.4615\text{ kPa}\cdot\text{m}^3/\text{kg}\cdot\text{K}$، $T_{\text{cr}} = 647.1\text{ K}$ و $P_{\text{cr}} = 22.06\text{ MPa}$. دمای مطلق برابر $T = 350 + 273.15 = 623.15\text{ K}$ است.
 
     **الف) معادلهٔ حالت گاز ایده‌آل:**
 
@@ -375,7 +375,7 @@ import FigureBox from '../../../components/FigureBox.astro';
     v_{\text{ideal}} = \frac{RT}{P} = \frac{(0.4615\text{ kPa}\cdot\text{m}^3/\text{kg}\cdot\text{K})(623.15\text{ K})}{15{,}000\text{ kPa}} = 0.01917\text{ m}^3/\text{kg}
     $$
 
-    **ب) نمودار عمومی تراکم‌پذیری (`Fig. A-15`):**
+    **ب) نمودار عمومی تراکم‌پذیری ([Fig. A-15](/thermo1-notes/tables/refrigerant-r134a/#fig-a-15)):**
     در پاسخ‌نامهٔ رسمی سنجل ویرایش ۸ (و دست‌نویس حل‌تمرین (TA))، با مقدار $Z = 0.65$ به‌دست می‌آید:
 
     $$
@@ -389,7 +389,7 @@ import FigureBox from '../../../components/FigureBox.astro';
       </div>
     </div>
 
-    **پ) جدول بخار فوق‌گرم (`Table A-6`):**
+    **پ) جدول بخار فوق‌گرم ([Table A-6](/thermo1-notes/tables/water-properties/#table-a-6)):**
     در فشار $15\text{ MPa}$ و دمای $350\ ^\circ\text{C}$ مقدار دقیق حجم مخصوص برابر است با:
 
     $$
@@ -427,13 +427,13 @@ import FigureBox from '../../../components/FigureBox.astro';
     />
   </Fragment>
   <Fragment slot="solution">
-    جرم مبرد طی فرآیند ثابت است. ابتدا جرم کل را از حالت اولیه به‌دست می‌آوریم. از جدول `A-12` در فشار $0.9\text{ MPa} = 900\text{ kPa}$ برای مایع اشباع داریم:
+    جرم مبرد طی فرآیند ثابت است. ابتدا جرم کل را از حالت اولیه به‌دست می‌آوریم. از [جدول A-12](/thermo1-notes/tables/refrigerant-r134a/#table-a-12) در فشار $0.9\text{ MPa} = 900\text{ kPa}$ برای مایع اشباع داریم:
 
     $$
     v_1 = v_{f@0.9\text{ MPa}} = 0.0008580\text{ m}^3/\text{kg} \quad \Longrightarrow \quad m = \frac{V_1}{v_1} = \frac{0.03\text{ m}^3}{0.0008580\text{ m}^3/\text{kg}} = 34.96\text{ kg}
     $$
 
-    در حالت نهایی ($P_2 = 280\text{ kPa} = 0.28\text{ MPa}$ و $T_2 = 20\ ^\circ\text{C}$)، از جدول `A-13` (فوق‌گرم) حجم مخصوص نهایی برابر است با:
+    در حالت نهایی ($P_2 = 280\text{ kPa} = 0.28\text{ MPa}$ و $T_2 = 20\ ^\circ\text{C}$)، از [جدول A-13](/thermo1-notes/tables/refrigerant-r134a/#table-a-13) (فوق‌گرم) حجم مخصوص نهایی برابر است با:
 
     $$
     v_2 = 0.07997\text{ m}^3/\text{kg}

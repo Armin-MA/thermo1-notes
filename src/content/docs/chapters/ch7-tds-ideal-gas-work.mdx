@@ -139,7 +139,7 @@ $$
 برای حل این انتگرال‌ها دقیقاً مانند فصل ۴، دو روش **تقریبی (گرمای ویژه ثابت)** و **دقیق (جداول گاز ایده‌آل)** داریم:
 
 ### روش اول: فرض گرمای ویژه ثابت (تحلیل تقریبی)
-با گرفتن $c_{v,\text{avg}}$ یا $c_{p,\text{avg}}$ در دمای میانگین $T_{\text{avg}} = (T_1 + T_2)/2$ از جدول `A-2b` (یا دمای اتاق از `A-2a`):
+با گرفتن $c_{v,\text{avg}}$ یا $c_{p,\text{avg}}$ در دمای میانگین $T_{\text{avg}} = (T_1 + T_2)/2$ از [جدول A-2b](/thermo1-notes/tables/constants-gases-solids/#table-a-2b) (یا دمای اتاق از [A-2a](/thermo1-notes/tables/constants-gases-solids/#table-a-2a)):
 
 <EquationBox id="eq-7-6" number="۷-۶" label="تغییر آنتروپی گاز ایده‌آل با گرمای ویژه ثابت">
 
@@ -164,7 +164,7 @@ $$
 *(نکته: برای شکل مولی کافی است به‌جای $c_v, c_p, R$ از $\bar{c}_v, \bar{c}_p, R_u$ با واحد $\text{kJ/kmol}\cdot\text{K}$ استفاده کنید.)*
 
 ### روش دوم: گرمای ویژه متغیر با دما (تحلیل دقیق با جدول <span dir="ltr">A-17</span>)
-وقتی بازهٔ دمایی بزرگ است، انتگرال $\int_0^T (c_p(T)/T)\,dT$ از صفر مطلق محاسبه و با نماد **$s^\circ(T)$** در جداول گاز ایده‌آل (هوا در `Table A-17` و سایر گازها بر واحد مول در `A-18` تا `A-25`) فهرست شده است. توجه کنید $s^\circ$ **فقط تابع دماست**:
+وقتی بازهٔ دمایی بزرگ است، انتگرال $\int_0^T (c_p(T)/T)\,dT$ از صفر مطلق محاسبه و با نماد **$s^\circ(T)$** در جداول گاز ایده‌آل (هوا در `[Table A-17](/thermo1-notes/tables/ideal-gas-tables/#table-a-17) و سایر گازها بر واحد مول در [A-18](/thermo1-notes/tables/ideal-gas-tables/#table-a-18) تا [A-25](/thermo1-notes/tables/ideal-gas-tables/#table-a-25)) فهرست شده است. توجه کنید $s^\circ$ **فقط تابع دماست**:
 
 <EquationBox id="eq-7-7" number="۷-۷" label="تغییر آنتروپی گاز ایده‌آل با گرمای ویژه متغیر">
 
@@ -175,7 +175,7 @@ $$
 </EquationBox>
 
 <div class="jh-trap not-content">
-  <p style="margin-bottom:0"><strong>تلهٔ امتحانی مرگبار جدول A-17:</strong> بسیاری از دانشجویان به‌اشتباه می‌نویسند $s_2 - s_1 = s^\circ_2 - s^\circ_1$ و جملهٔ $- R \ln(P_2/P_1)$ را فراموش می‌کنند! آنتروپی گاز ایده‌آل به <strong>هر دو متغیر $T$ و $P$</strong> بستگی دارد؛ $s^\circ$ فقط سهم دما را می‌دهد (ببینید: <a href="/thermo1-notes/exercises/ch7/#prob-7-80">تمرین ۷-۸۰</a>).</p>
+  <p style="margin-bottom:0"><strong>تلهٔ امتحانی مرگبار <a href="/thermo1-notes/tables/ideal-gas-tables/#table-a-17">جدول A-17</a>:</strong> بسیاری از دانشجویان به‌اشتباه می‌نویسند $s_2 - s_1 = s^\circ_2 - s^\circ_1$ و جملهٔ $- R \ln(P_2/P_1)$ را فراموش می‌کنند! آنتروپی گاز ایده‌آل به <strong>هر دو متغیر $T$ و $P$</strong> بستگی دارد؛ $s^\circ$ فقط سهم دما را می‌دهد (ببینید: <a href="/thermo1-notes/exercises/ch7/#prob-7-80">تمرین ۷-۸۰</a>).</p>
 </div>
 
 <ExampleBox
@@ -186,7 +186,7 @@ $$
 >
   <Fragment slot="statement">
 
-هوا در یک کمپرسور از فشار $P_1 = 100\text{ kPa}$ و دمای $T_1 = 290\text{ K}$ به فشار $P_2 = 600\text{ kPa}$ و دمای $T_2 = 330\text{ K}$ متراکم می‌شود. تغییر آنتروپی هوا را در طی این تحول محاسبه کنید: (الف) با مقادیر دقیق خواص از جدول `A-17` و (ب) با گرمای ویژهٔ متوسط از جدول `A-2b`.
+هوا در یک کمپرسور از فشار $P_1 = 100\text{ kPa}$ و دمای $T_1 = 290\text{ K}$ به فشار $P_2 = 600\text{ kPa}$ و دمای $T_2 = 330\text{ K}$ متراکم می‌شود. تغییر آنتروپی هوا را در طی این تحول محاسبه کنید: (الف) با مقادیر دقیق خواص از [جدول A-17](/thermo1-notes/tables/ideal-gas-tables/#table-a-17) و (ب) با گرمای ویژهٔ متوسط از [جدول A-2b](/thermo1-notes/tables/constants-gases-solids/#table-a-2b).
 
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:0.75rem;align-items:center;">
   <FigureBox
@@ -208,14 +208,14 @@ $$
   </Fragment>
   <Fragment slot="solution">
 
-**الف) روش دقیق با استفاده از جدول `A-17` (هوا):**
+**الف) روش دقیق با استفاده از [جدول A-17](/thermo1-notes/tables/ideal-gas-tables/#table-a-17) (هوا):**
 در $T_1 = 290\text{ K}$ داریم $s^\circ_1 = 1.66802\text{ kJ/kg}\cdot\text{K}$ و در $T_2 = 330\text{ K}$ داریم $s^\circ_2 = 1.79783\text{ kJ/kg}\cdot\text{K}$ (با $R = 0.287\text{ kJ/kg}\cdot\text{K}$):
 
 $$
 s_2 - s_1 = s^\circ_2 - s^\circ_1 - R \ln \frac{P_2}{P_1} = (1.79783 - 1.66802) - (0.287)\ln\left(\frac{600}{100}\right) = -0.3844\text{ kJ/kg}\cdot\text{K}
 $$
 
-**ب) روش تقریبی بر مبنای گرمای ویژهٔ متوسط از جدول `A-2b`:**
+**ب) روش تقریبی بر مبنای گرمای ویژهٔ متوسط از [جدول A-2b](/thermo1-notes/tables/constants-gases-solids/#table-a-2b):**
 در دمای میانگین $T_{\text{avg}} = (290 + 330)/2 = 310\text{ K} = 37^\circ\text{C}$ مقدار $c_{p,\text{avg}} = 1.006\text{ kJ/kg}\cdot\text{K}$ است:
 
 $$
@@ -247,7 +247,7 @@ $$
 *(خلاصه: $Tv^{k-1} = \text{const}$، $TP^{(1-k)/k} = \text{const}$ و $Pv^k = \text{const}$ — اما توجه کنید تنها زمانی مجاز است که گاز ایده‌آل + گرمای ویژه ثابت + فرآیند ایزنتروپیک داشته باشیم!)*
 
 ### ب) با فرض گرمای ویژه متغیر (فشار و حجم نسبی <span dir="ltr">P_r</span> و <span dir="ltr">v_r</span>)
-با صفر قرار دادن <a href="#eq-7-7">معادله ۷-۷</a> داریم $s^\circ_2 - s^\circ_1 = R\ln(P_2/P_1)$. با تعریف کمیت بدون‌بعد **فشار نسبی** $P_r = \exp(s^\circ/R)$ و **حجم مخصوص نسبی** $v_r = T / P_r$ (هر دو درج‌شده در `Table A-17` فقط بر حسب دما):
+با صفر قرار دادن <a href="#eq-7-7">معادله ۷-۷</a> داریم $s^\circ_2 - s^\circ_1 = R\ln(P_2/P_1)$. با تعریف کمیت بدون‌بعد **فشار نسبی** $P_r = \exp(s^\circ/R)$ و **حجم مخصوص نسبی** $v_r = T / P_r$ (هر دو درج‌شده در `[Table A-17](/thermo1-notes/tables/ideal-gas-tables/#table-a-17) فقط بر حسب دما):
 
 <EquationBox id="eq-7-9" number="۷-۹" label="روابط ایزنتروپیک دقیق با جدول A-17">
 
@@ -258,7 +258,7 @@ $$
 </EquationBox>
 
 <div class="jh-trap not-content">
-  <p style="margin-bottom:0"><strong>تلهٔ امتحانی مهم:</strong> مقادیر $P_r$ و $v_r$ در جدول `A-17` فشار و حجم واقعی سیستم نیستند و <strong>فقط برای فرآیندهای ایزنتروپیک ($s_2 = s_1$)</strong> مجاز به استفاده هستند! اگر فرآیند هم‌فشار، هم‌حجم یا غیرآیزنتروپیک باشد، هرگز حق استفاده از $P_r$ و $v_r$ را ندارید.</p>
+  <p style="margin-bottom:0"><strong>تلهٔ امتحانی مهم:</strong> مقادیر $P_r$ و $v_r$ در <a href="/thermo1-notes/tables/ideal-gas-tables/#table-a-17">جدول A-17</a> فشار و حجم واقعی سیستم نیستند و <strong>فقط برای فرآیندهای ایزنتروپیک ($s_2 = s_1$)</strong> مجاز به استفاده هستند! اگر فرآیند هم‌فشار، هم‌حجم یا غیرآیزنتروپیک باشد، هرگز حق استفاده از $P_r$ و $v_r$ را ندارید.</p>
 </div>
 
 <ExampleBox
@@ -291,14 +291,14 @@ $$
   </Fragment>
   <Fragment slot="solution">
 
-**روش اول — تحلیل دقیق با جدول `A-17` (استفاده از $v_r$):**
-در سیستم بسته، نسبت حجم مخصوص برابر نسبت حجم کل است ($v_2/v_1 = V_2/V_1 = 1/8$). از جدول `A-17` در $T_1 = 295\text{ K}$ داریم $v_{r1} = 647.9$:
+**روش اول — تحلیل دقیق با [جدول A-17](/thermo1-notes/tables/ideal-gas-tables/#table-a-17) (استفاده از $v_r$):**
+در سیستم بسته، نسبت حجم مخصوص برابر نسبت حجم کل است ($v_2/v_1 = V_2/V_1 = 1/8$). از [جدول A-17](/thermo1-notes/tables/ideal-gas-tables/#table-a-17) در $T_1 = 295\text{ K}$ داریم $v_{r1} = 647.9$:
 
 $$
 v_{r2} = v_{r1} \left(\frac{v_2}{v_1}\right) = (647.9)\left(\frac{1}{8}\right) = 80.99 \xrightarrow{\text{Table A-17}} T_2 = 662.7\text{ K}
 $$
 
-**روش دوم — فرض گرمای ویژهٔ ثابت با جدول `A-2b`:**
+**روش دوم — فرض گرمای ویژهٔ ثابت با [جدول A-2b](/thermo1-notes/tables/constants-gases-solids/#table-a-2b):**
 در دمای متوسط تقریبی، $k = 1.391$ است؛ پس از <a href="#eq-7-8">معادله ۷-۸</a> داریم:
 
 $$
@@ -367,7 +367,7 @@ $$
   <Fragment slot="solution">
 
 **الف) آب در حالت مایع اشباع (پمپ، $v = \text{const}$):**
-از جدول `A-5` در $P_1 = 100\text{ kPa}$ داریم $v_1 = v_{f@100\text{ kPa}} = 0.001043\text{ m}^3/\text{kg}$:
+از [جدول A-5](/thermo1-notes/tables/water-properties/#table-a-5) در $P_1 = 100\text{ kPa}$ داریم $v_1 = v_{f@100\text{ kPa}} = 0.001043\text{ m}^3/\text{kg}$:
 
 $$
 w_{\text{rev,in}} = \int_1^2 v\,dP \cong v_1(P_2 - P_1) = (0.001043\text{ m}^3/\text{kg})\left[(1000 - 100)\text{ kPa}\right]\left(\frac{1\text{ kJ}}{1\text{ kPa}\cdot\text{m}^3}\right) = 0.94\text{ kJ/kg}
@@ -375,8 +375,8 @@ $$
 
 **ب) آب در حالت بخار اشباع (کمپرسور):**
 در تحول ایزنتروپیک از معادلهٔ دوم گیبس ($T\,ds = dh - v\,dP$ با $ds = 0$) داریم $v\,dP = dh$؛ پس $w_{\text{rev,in}} = \int_1^2 v\,dP = h_2 - h_1$:
-* حالت ۱ (`Table A-5`، بخار اشباع در $100\text{ kPa}$): $h_1 = 2675.0\text{ kJ/kg}$ و $s_1 = 7.3589\text{ kJ/kg}\cdot\text{K}$.
-* حالت ۲ (`Table A-6`، در $P_2 = 1\text{ MPa}$ و $s_2 = s_1 = 7.3589$): $h_2 = 3194.5\text{ kJ/kg}$.
+* حالت ۱ (`[Table A-5](/thermo1-notes/tables/water-properties/#table-a-5)، بخار اشباع در $100\text{ kPa}$): $h_1 = 2675.0\text{ kJ/kg}$ و $s_1 = 7.3589\text{ kJ/kg}\cdot\text{K}$.
+* حالت ۲ (`[Table A-6](/thermo1-notes/tables/water-properties/#table-a-6)، در $P_2 = 1\text{ MPa}$ و $s_2 = s_1 = 7.3589$): $h_2 = 3194.5\text{ kJ/kg}$.
 
 $$
 w_{\text{rev,in}} = h_2 - h_1 = 3194.5 - 2675.0 = 519.5\text{ kJ/kg}

@@ -74,7 +74,7 @@ import FigureBox from '../../../components/FigureBox.astro';
     ۲. فرآیند تراکم در هر مرحله آدیاباتیک برگشت‌پذیر (ایزنتروپیک) است.
     ۳. هوا گاز ایده‌آل با گرمای ویژهٔ ثابت در دمای اتاق است.
 
-    **خواص هوا (`Tables A-1, A-2`):**
+    **خواص هوا (`Tables [A-1](/thermo1-notes/tables/constants-gases-solids/#table-a-1), [A-2](/thermo1-notes/tables/constants-gases-solids/#table-a-2a)):**
 
     $$
     R = 0.287\text{ kPa}\cdot\text{m}^3/(\text{kg}\cdot\text{K}), \qquad k = 1.4, \qquad T_1 = 27 + 273 = 300\text{ K}
@@ -161,7 +161,7 @@ import FigureBox from '../../../components/FigureBox.astro';
 
     از موازنهٔ انرژی جریان پایا برای دستگاه اختناق آدیاباتیک بدون کار داریم $h_2 = h_1$.
 
-    **گام ۲ — استخراج خواص `R-134a` از جدول اشباع (`Table A-11`):**
+    **گام ۲ — استخراج خواص `R-134a` از جدول اشباع (`[Table A-11](/thermo1-notes/tables/refrigerant-r134a/#table-a-11)):**
     * حالت ورودی ($T_1 = 70^\circ\text{C}$ و $x_1 = 0$، مایع اشباع):
 
     $$
@@ -169,7 +169,7 @@ import FigureBox from '../../../components/FigureBox.astro';
     $$
 
     * حالت خروجی ($T_2 = -20^\circ\text{C}$ و $h_2 = h_1 = 156.15\text{ kJ/kg}$):
-      در دمای $-20^\circ\text{C}$ از جدول `A-11` داریم $h_f = 25.47\text{ kJ/kg}$، $h_{fg} = 212.96\text{ kJ/kg}$، $s_f = 0.10456\text{ kJ/(kg}\cdot\text{K)}$ و $s_{fg} = 0.84119\text{ kJ/(kg}\cdot\text{K)}$. چون $h_f \lt h_2 \lt h_g$ است، جریان خروجی دوفازی است:
+      در دمای $-20^\circ\text{C}$ از [جدول A-11](/thermo1-notes/tables/refrigerant-r134a/#table-a-11) داریم $h_f = 25.47\text{ kJ/kg}$، $h_{fg} = 212.96\text{ kJ/kg}$، $s_f = 0.10456\text{ kJ/(kg}\cdot\text{K)}$ و $s_{fg} = 0.84119\text{ kJ/(kg}\cdot\text{K)}$. چون $h_f \lt h_2 \lt h_g$ است، جریان خروجی دوفازی است:
 
     $$
     x_2 = \frac{h_2 - h_f}{h_{fg}} = \frac{156.15 - 25.47}{212.96} = 0.6136
@@ -223,7 +223,7 @@ import FigureBox from '../../../components/FigureBox.astro';
 
     **مبنای نظری در جزوه:** تسلط بر [خواندن نمودار T-s در فصل ۷](/thermo1-notes/chapters/ch7-entropy-diagrams/) و [موازنهٔ آنتروپی سیستم بسته](/thermo1-notes/chapters/ch7-entropy-balance-efficiency/).
 
-    **۱. خواص حالت اولیه ($P_1 = 600\text{ kPa}, x_1 = 1$ — جدول `A-5`):**
+    **۱. خواص حالت اولیه ($P_1 = 600\text{ kPa}, x_1 = 1$ — [جدول A-5](/thermo1-notes/tables/water-properties/#table-a-5)):**
 
     $$
     u_1 = 2566.8\text{ kJ/kg}, \qquad s_1 = 6.7593\text{ kJ/kg}\cdot\text{K}
@@ -243,7 +243,7 @@ import FigureBox from '../../../components/FigureBox.astro';
 
     *(نکتهٔ ویراستاری: در یکی از سطرهای چاپی پاسخنامهٔ سنجل علامت بین $u_1$ و $W_{\text{out}}/m$ به‌خطا `+` تایپ شده، اما در محاسبهٔ عددی دقیقاً تفریق انجام شده و عدد درست `2216.8 kJ/kg` به‌دست آمده است.)*
 
-    **۳. تعیین خواص حالت نهایی ($P_2 = 100\text{ kPa}, u_2 = 2216.8\text{ kJ/kg}$ — جدول `A-5`):**
+    **۳. تعیین خواص حالت نهایی ($P_2 = 100\text{ kPa}, u_2 = 2216.8\text{ kJ/kg}$ — [جدول A-5](/thermo1-notes/tables/water-properties/#table-a-5)):**
     در فشار $100\text{ kPa}$ مقادیر اشباع برابرند با $u_f = 417.40\text{ kJ/kg}$، $u_{fg} = 2088.2\text{ kJ/kg}$، $s_f = 1.3028\text{ kJ/kg}\cdot\text{K}$ و $s_{fg} = 6.0562\text{ kJ/kg}\cdot\text{K}$:
 
     $$

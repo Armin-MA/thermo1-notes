@@ -7,6 +7,7 @@ import {
   evaluateTrainerSubmission,
 } from '../src/lib/interpolationTrainer.ts';
 import { waterTsatC } from '../src/lib/thermoProps.ts';
+import { parseTableBadges, resolveTableHref } from '../src/lib/tableLinks.ts';
 
 function makeRng(seed = 20261126) {
   let state = seed >>> 0;
@@ -313,4 +314,50 @@ test('evaluateTrainerSubmission checks tolerances and detects swapped_r trap', (
   assert.equal(doubleValidRSwappedVal.rOk, true);
   assert.equal(doubleValidRSwappedVal.valueOk, false);
   assert.equal(doubleValidRSwappedVal.trapDetected, 'swapped_r');
+});
+
+test('parseTableBadges resolves single codes, subtables, ranges, figures, and English units', () => {
+  const b1 = parseTableBadges('Tables A-4, A-5, A-6, A-7', '/thermo1-notes');
+  assert.deepEqual(
+    b1.map((x) => [x.label, x.href]),
+    [
+      ['Table A-4', '/thermo1-notes/tables/water-properties/#table-a-4'],
+      ['Table A-5', '/thermo1-notes/tables/water-properties/#table-a-5'],
+      ['Table A-6', '/thermo1-notes/tables/water-properties/#table-a-6'],
+      ['Table A-7', '/thermo1-notes/tables/water-properties/#table-a-7'],
+    ]
+  );
+
+  const b2 = parseTableBadges('Tables A-11..A-13', '/thermo1-notes');
+  assert.deepEqual(
+    b2.map((x) => [x.label, x.href]),
+    [
+      ['Table A-11', '/thermo1-notes/tables/refrigerant-r134a/#table-a-11'],
+      ['Table A-12', '/thermo1-notes/tables/refrigerant-r134a/#table-a-12'],
+      ['Table A-13', '/thermo1-notes/tables/refrigerant-r134a/#table-a-13'],
+    ]
+  );
+
+  const b3 = parseTableBadges('Tables A-1, A-6 & Fig. A-15', '/thermo1-notes');
+  assert.deepEqual(
+    b3.map((x) => [x.label, x.href]),
+    [
+      ['Table A-1', '/thermo1-notes/tables/constants-gases-solids/#table-a-1'],
+      ['Table A-6', '/thermo1-notes/tables/water-properties/#table-a-6'],
+      ['Fig. A-15', '/thermo1-notes/tables/refrigerant-r134a/#fig-a-15'],
+    ]
+  );
+
+  const b4 = parseTableBadges('Table A-1E, A-2E', '/thermo1-notes');
+  assert.deepEqual(
+    b4.map((x) => [x.label, x.href]),
+    [
+      ['Table A-1E', '/thermo1-notes/tables/constants-gases-solids/#table-a-1e'],
+      ['Table A-2E', '/thermo1-notes/tables/constants-gases-solids/#table-a-2e'],
+    ]
+  );
+
+  const b5 = parseTableBadges('مفهومی', '/thermo1-notes');
+  assert.deepEqual(b5, [{ label: 'مفهومی', href: null }]);
+  assert.equal(resolveTableHref('A-2b', '/thermo1-notes'), '/thermo1-notes/tables/constants-gases-solids/#table-a-2b');
 });

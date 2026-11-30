@@ -71,9 +71,9 @@ y > y_g \Rightarrow \text{Sup.}
 $$
 
     </div>
-    <span class="jh-formula-card__unit" dir="ltr">H₂O: A-4..A-7 · R-134a: A-11..A-13</span>
+    <span class="jh-formula-card__unit" dir="ltr">H₂O: <a href="/thermo1-notes/tables/water-properties/#table-a-4">A-4</a>..<a href="/thermo1-notes/tables/water-properties/#table-a-7">A-7</a> · R-134a: <a href="/thermo1-notes/tables/refrigerant-r134a/#table-a-11">A-11</a>..<a href="/thermo1-notes/tables/refrigerant-r134a/#table-a-13">A-13</a></span>
     <div class="jh-formula-card__note">
-      برای $y < y_f$ یا نبود جدول `A-7` (و کل `R-134a`): تقریب مایع اشباع در همان دما $v \approx v_{f@T}$ و $u \approx u_{f@T}$.
+      برای $y < y_f$ یا نبود <a href="/thermo1-notes/tables/water-properties/#table-a-7">جدول A-7</a> (و کل `R-134a`): تقریب مایع اشباع در همان دما $v \approx v_{f@T}$ و $u \approx u_{f@T}$.
     </div>
   </div>
 
@@ -89,7 +89,7 @@ r = \frac{x - x_1}{x_2 - x_1} \in (0, 1)
 $$
 
     </div>
-    <span class="jh-formula-card__unit" dir="ltr">2D (A-6): 2× T-interp + 1× P-interp</span>
+    <span class="jh-formula-card__unit" dir="ltr">2D (<a href="/thermo1-notes/tables/water-properties/#table-a-6">A-6</a>): 2× T-interp + 1× P-interp</span>
     <div class="jh-formula-card__note">
       در درونیابی معکوس، خاصیت معلوم ($h$ یا $v$) در نقش $x$ و مجهول ($T$ یا $P$) در نقش $y$ قرار می‌گیرد.
     </div>
@@ -128,9 +128,9 @@ v_R = \frac{v}{R T_{\text{cr}} / P_{\text{cr}}}
 $$
 
     </div>
-    <span class="jh-formula-card__unit" dir="ltr">Table A-1 &amp; Fig. A-15</span>
+    <span class="jh-formula-card__unit" dir="ltr"><a href="/thermo1-notes/tables/constants-gases-solids/#table-a-1">Table A-1</a> &amp; <a href="/thermo1-notes/tables/refrigerant-r134a/#fig-a-15">Fig. A-15</a></span>
     <div class="jh-formula-card__note">
-      وقتی $v$ داده شود ولی $P$ یا $T$ مجهول باشد، از خطوط $v_R$ در `A-15` استفاده کنید (هرگز بر $v_{\text{cr}}$ تقسیم نکنید).
+      وقتی $v$ داده شود ولی $P$ یا $T$ مجهول باشد، از خطوط $v_R$ در <a href="/thermo1-notes/tables/refrigerant-r134a/#fig-a-15">A-15</a> استفاده کنید (هرگز بر $v_{\text{cr}}$ تقسیم نکنید).
     </div>
   </div>
 
@@ -160,7 +160,7 @@ $$
   <ul>
     <li><strong>وابستگی $P$ و $T$ در دوفازی:</strong> درون گنبد اشباع دما و فشار مستقل نیستند ($T = T_{\text{sat}@P}$ و $P = P_{\text{sat}@T}$)؛ حتماً به کیفیت $x$ یا خاصیت دوم نیاز دارید.</li>
     <li><strong>کسر حجمی در برابر کیفیت $x$:</strong> به علت تراکم بسیار بیشتر مایع نسبت به بخار، حتی اگر بیشتر حجم مخزن بخار باشد، کیفیت جرمی $x$ بسیار کوچک است.</li>
-    <li><strong>تقریب مایع متراکم و خط ذوب آب:</strong> در نبود `A-7` یا برای `R-134a` تقریب مایع اشباع را حتماً در <strong>دمای داده شده</strong> ($f@T$) بگیرید نه فشار؛ خط ذوب آب در $P-T$ شیب منفی دارد.</li>
+    <li><strong>تقریب مایع متراکم و خط ذوب آب:</strong> در نبود <a href="/thermo1-notes/tables/water-properties/#table-a-7">A-7</a> یا برای `R-134a` تقریب مایع اشباع را حتماً در <strong>دمای داده شده</strong> ($f@T$) بگیرید نه فشار؛ خط ذوب آب در $P-T$ شیب منفی دارد.</li>
     <li><strong>بخار آب در هوای اتاق:</strong> به‌خاطر فشار جزئی خیلی پایین ($P_v < 10\;\text{kPa}$)، برخلاف $T_{\text{cr}}$ بالا خطای فرض گاز ایده‌آل برای بخار آب محیط زیر $0.1\%$ است.</li>
   </ul>
 </div>
@@ -189,7 +189,7 @@ $$
   </div>
   <div class="jh-archetype-example">
 
-**مثال عددی سریع:** آب در $P=400\;\text{kPa}$ و $u=1450\;\text{kJ/kg}$: از `A-5` داریم $u_f=604.22 < 1450 < u_g=2553.1$، پس **مخلوط اشباع** با $T = 143.61^\circ\text{C}$ است. مبرد `R-134a` در $T=-4^\circ\text{C}$ و $P=320\;\text{kPa}$: چون $P > P_{\text{sat}}$ است، مایع متراکم بوده و از `A-11` داریم $v \approx v_{f@-4^\circ\text{C}} = 0.000764\;\text{m}^3/\text{kg}$.<br />
+**مثال عددی سریع:** آب در $P=400\;\text{kPa}$ و $u=1450\;\text{kJ/kg}$: از <a href="/thermo1-notes/tables/water-properties/#table-a-5">A-5</a> داریم $u_f=604.22 < 1450 < u_g=2553.1$، پس **مخلوط اشباع** با $T = 143.61^\circ\text{C}$ است. مبرد `R-134a` در $T=-4^\circ\text{C}$ و $P=320\;\text{kPa}$: چون $P > P_{\text{sat}}$ است، مایع متراکم بوده و از <a href="/thermo1-notes/tables/refrigerant-r134a/#table-a-11">A-11</a> داریم $v \approx v_{f@-4^\circ\text{C}} = 0.000764\;\text{m}^3/\text{kg}$.<br />
 [ادامه در تمرین ۳-۲۰](/thermo1-notes/exercises/ch3/#prob-3-20) · [ادامه در تمرین ۳-۲۶](/thermo1-notes/exercises/ch3/#prob-3-26)
 
   </div>
@@ -250,10 +250,10 @@ $m_f = \frac{0.6}{0.001190} = 504.2\;\text{kg}$ و $m_g = \frac{1.2}{0.08609} = 
     <h3>مقایسهٔ گاز ایده‌آل، نمودار تراکم‌پذیری Z و جدول</h3>
   </div>
   <div class="jh-archetype-cues">
-    <strong>نشانه در صورت سوال:</strong> محاسبهٔ $v$ در فشار بالا با معادلهٔ گاز ایده‌آل و نمودار `Fig. A-15` و تعیین درصد خطا نسبت به جدول.
+    <strong>نشانه در صورت سوال:</strong> محاسبهٔ $v$ در فشار بالا با معادلهٔ گاز ایده‌آل و نمودار `<a href="/thermo1-notes/tables/refrigerant-r134a/#fig-a-15">Fig. A-15</a> و تعیین درصد خطا نسبت به جدول.
   </div>
   <div class="jh-archetype-steps">
-    <strong>روش حل ۳ گامی:</strong> ۱) مقادیر $R, T_{\text{cr}}, P_{\text{cr}}$ را از `Table A-1` بردارید؛ ۲) دما را به کلوین برده و $v_{\text{ideal}} = RT/P$ را حساب کنید؛ ۳) از $P_R, T_R$ مقدار $Z$ را از نمودار بخوانید و $v = Z\,v_{\text{ideal}}$ را با $v_{\text{exact}}$ مقایسه کنید.
+    <strong>روش حل ۳ گامی:</strong> ۱) مقادیر $R, T_{\text{cr}}, P_{\text{cr}}$ را از `<a href="/thermo1-notes/tables/constants-gases-solids/#table-a-1">Table A-1</a> بردارید؛ ۲) دما را به کلوین برده و $v_{\text{ideal}} = RT/P$ را حساب کنید؛ ۳) از $P_R, T_R$ مقدار $Z$ را از نمودار بخوانید و $v = Z\,v_{\text{ideal}}$ را با $v_{\text{exact}}$ مقایسه کنید.
   </div>
   <div class="jh-archetype-example">
 

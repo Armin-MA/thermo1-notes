@@ -52,7 +52,7 @@ import FigureBox from '../../../components/FigureBox.astro';
     />
   </Fragment>
   <Fragment slot="solution">
-    از جدول `A-1` (یا `A-2`) برای هوا داریم: $R = 0.287\text{ kJ/(kg}\cdot\text{K)}$. دماهای مطلق عبارت‌اند از $T_1 = 20 + 273 = 293\text{ K}$ و $T_2 = 40 + 273 = 313\text{ K}$.
+    از [جدول A-1](/thermo1-notes/tables/constants-gases-solids/#table-a-1) (یا [A-2](/thermo1-notes/tables/constants-gases-solids/#table-a-2a)) برای هوا داریم: $R = 0.287\text{ kJ/(kg}\cdot\text{K)}$. دماهای مطلق عبارت‌اند از $T_1 = 20 + 273 = 293\text{ K}$ و $T_2 = 40 + 273 = 313\text{ K}$.
 
     **الف) دبی حجمی در ورودی:**
 
@@ -135,7 +135,7 @@ import FigureBox from '../../../components/FigureBox.astro';
     مبرد `R-134a` در فشار $700\text{ kPa}$ و دمای $120^\circ\text{C}$ با سرعت $20\text{ m/s}$ به‌صورت پایا وارد یک شیپورهٔ همگرا (نازل) آدیاباتیک می‌شود و در فشار $400\text{ kPa}$ و دمای $30^\circ\text{C}$ خارج می‌گردد. مطلوب است: الف) سرعت خروجی و ب) نسبت سطح مقطع ورودی به خروجی ($A_1 / A_2$).
   </Fragment>
   <Fragment slot="solution">
-    از جدول بخار فوق‌گرم مبرد `R-134a` (`Table A-13`):
+    از جدول بخار فوق‌گرم مبرد `R-134a` ([Table A-13](/thermo1-notes/tables/refrigerant-r134a/#table-a-13)):
     * حالت ۱ ($P_1 = 700\text{ kPa},\ T_1 = 120^\circ\text{C}$): $v_1 = 0.043358\text{ m}^3/\text{kg}$ و $h_1 = 358.92\text{ kJ/kg}$.
     * حالت ۲ ($P_2 = 400\text{ kPa},\ T_2 = 30^\circ\text{C}$): $v_2 = 0.056796\text{ m}^3/\text{kg}$ و $h_2 = 275.09\text{ kJ/kg}$.
 
@@ -184,8 +184,8 @@ import FigureBox from '../../../components/FigureBox.astro';
   </Fragment>
   <Fragment slot="solution">
     استخراج خواص از جداول بخار آب:
-    * حالت ۱ (`Table A-6`, $P_1=4\text{ MPa}, T_1=500^\circ\text{C}$): $v_1 = 0.086442\text{ m}^3/\text{kg}$ و $h_1 = 3446.0\text{ kJ/kg}$.
-    * حالت ۲ (`Table A-5`, $P_2=30\text{ kPa}, x_2=0.92$): $h_f = 289.27\text{ kJ/kg}$ و $h_{fg} = 2335.3\text{ kJ/kg}$، پس:
+    * حالت ۱ ([Table A-6](/thermo1-notes/tables/water-properties/#table-a-6)، $P_1=4\text{ MPa}, T_1=500^\circ\text{C}$): $v_1 = 0.086442\text{ m}^3/\text{kg}$ و $h_1 = 3446.0\text{ kJ/kg}$.
+    * حالت ۲ ([Table A-5](/thermo1-notes/tables/water-properties/#table-a-5)، $P_2=30\text{ kPa}, x_2=0.92$): $h_f = 289.27\text{ kJ/kg}$ و $h_{fg} = 2335.3\text{ kJ/kg}$، پس:
 
     $$
     h_2 = h_f + x_2 h_{fg} = 289.27 + 0.92(2335.3) = 2437.7\text{ kJ/kg}
@@ -237,7 +237,7 @@ import FigureBox from '../../../components/FigureBox.astro';
   </Fragment>
   <Fragment slot="solution">
     در شیر اختناق ($\dot{Q} \approx 0, \dot{W} = 0, \Delta ke \approx \Delta pe \approx 0$) فرآیند هم‌آنتالپی است: $h_2 = h_1$.
-    از جدول فشار اشباع مبرد `R-134a` (`Table A-12`):
+    از جدول فشار اشباع مبرد `R-134a` ([Table A-12](/thermo1-notes/tables/refrigerant-r134a/#table-a-12)):
     * در $P_1 = 700\text{ kPa}$ (مایع اشباع): $T_1 = T_{\text{sat}} = 26.69^\circ\text{C}$ و $h_1 = h_f = 88.82\text{ kJ/kg}$.
     * در $P_2 = 160\text{ kPa}$: $T_{\text{sat}} = -15.60^\circ\text{C}$، $h_f = 31.18\text{ kJ/kg}$، $h_{fg} = 209.96\text{ kJ/kg}$، $h_g = 241.14\text{ kJ/kg}$، $v_f = 0.0007435\text{ m}^3/\text{kg}$ و $v_g = 0.12355\text{ m}^3/\text{kg}$.
 
@@ -258,7 +258,7 @@ import FigureBox from '../../../components/FigureBox.astro';
     v_2 = v_f + x_2 (v_g - v_f) = 0.0007435 + 0.2745(0.12355 - 0.0007435) = \mathbf{0.0345\ m^3/kg}
     $$
 
-    *(یادداشت تطبیقی: در جزوهٔ دست‌نویس حل‌تمرین (TA)، بالای جدول سهواً به جای `Table A-12` عبارت `Table A-5` نوشته شده و عدد $0.12355$ که $v_g$ است به‌عنوان $v_{fg}$ به کار رفته که با تقریب بسیار نزدیک `0.0346` را می‌دهد؛ مقدار دقیق پاسخنامه رسمی سنجل `0.0345 m³/kg` با جدول `A-12` است.)*
+    *(یادداشت تطبیقی: در جزوهٔ دست‌نویس حل‌تمرین (TA)، بالای جدول سهواً به جای [Table A-12](/thermo1-notes/tables/refrigerant-r134a/#table-a-12) عبارت `Table A-5` نوشته شده و عدد $0.12355$ که $v_g$ است به‌عنوان $v_{fg}$ به کار رفته که با تقریب بسیار نزدیک `0.0346` را می‌دهد؛ مقدار دقیق پاسخنامه رسمی سنجل `0.0345 m³/kg` با [جدول A-12](/thermo1-notes/tables/refrigerant-r134a/#table-a-12) است.)*
   </Fragment>
 </ExerciseCard>
 
@@ -282,7 +282,7 @@ import FigureBox from '../../../components/FigureBox.astro';
     />
   </Fragment>
   <Fragment slot="solution">
-    از جدول `A-4` در دمای $50^\circ\text{C}$ داریم $h_{fg} = 2382.0\text{ kJ/kg}$، و از جدول `A-3` گرمای ویژهٔ آب سرد $c_p = 4.18\text{ kJ/(kg}\cdot^\circ\text{C)}$ است.
+    از [جدول A-4](/thermo1-notes/tables/water-properties/#table-a-4) در دمای $50^\circ\text{C}$ داریم $h_{fg} = 2382.0\text{ kJ/kg}$، و از [جدول A-3](/thermo1-notes/tables/constants-gases-solids/#table-a-3a) گرمای ویژهٔ آب سرد $c_p = 4.18\text{ kJ/(kg}\cdot^\circ\text{C)}$ است.
 
     **گام ۱ — انتخاب لوله‌های آب سرد به‌عنوان حجم کنترل:**
     نرخ انتقال گرما به آب خنک‌کننده برابر است با:
@@ -325,7 +325,7 @@ import FigureBox from '../../../components/FigureBox.astro';
     />
   </Fragment>
   <Fragment slot="solution">
-    از جدول `A-2a` در دمای $300\text{ K}$ برای هوا: $c_p = 1.005\text{ kJ/(kg}\cdot\text{K)}$ و $R = 0.287\text{ kPa}\cdot\text{m}^3/(\text{kg}\cdot\text{K})$. دمای خروجی $T_2 = 80 + 273 = 353\text{ K}$ و توان ورودی $\dot{W}_{\text{in}} = 1.50\text{ kW}$ است.
+    از [جدول A-2a](/thermo1-notes/tables/constants-gases-solids/#table-a-2a) در دمای $300\text{ K}$ برای هوا: $c_p = 1.005\text{ kJ/(kg}\cdot\text{K)}$ و $R = 0.287\text{ kPa}\cdot\text{m}^3/(\text{kg}\cdot\text{K})$. دمای خروجی $T_2 = 80 + 273 = 353\text{ K}$ و توان ورودی $\dot{W}_{\text{in}} = 1.50\text{ kW}$ است.
 
     **الف) دبی جرمی هوا از معادلهٔ انرژی جریان پایا:**
 
@@ -370,7 +370,7 @@ import FigureBox from '../../../components/FigureBox.astro';
     />
   </Fragment>
   <Fragment slot="solution">
-    این یک فرآیند **ناپایا (جریان یکنواخت)** است زیرا جرم درون زودپز در حال خروج است. از جدول `A-5` در فشار $P = 175\text{ kPa}$:
+    این یک فرآیند **ناپایا (جریان یکنواخت)** است زیرا جرم درون زودپز در حال خروج است. از [جدول A-5](/thermo1-notes/tables/water-properties/#table-a-5) در فشار $P = 175\text{ kPa}$:
     $v_f = 0.001057\text{ m}^3/\text{kg}$، $v_g = 1.0036\text{ m}^3/\text{kg}$ (در برخی چاپ‌های جدول تا $1.0037$)، $u_f = 486.82\text{ kJ/kg}$، $u_g = 2524.5\text{ kJ/kg}$ و آنتالپی بخار اشباع خروجی $h_e = h_g = 2700.2\text{ kJ/kg}$.
 
     **۱. جرم و انرژی درونی اولیه:**
@@ -428,7 +428,7 @@ import FigureBox from '../../../components/FigureBox.astro';
     />
   </Fragment>
   <Fragment slot="solution">
-    چون پیستون آزادانه در راستای عمودی حرکت می‌کند، فشار داخل سیلندر در تمام فرآیند **ثابت** می‌ماند ($P_2 = P_1 = 600\text{ kPa}$). برای هوا از جدول `A-1` داریم $R = 0.287\text{ kJ/(kg}\cdot\text{K)}$ و $T_1 = 300 + 273 = 573\text{ K}$.
+    چون پیستون آزادانه در راستای عمودی حرکت می‌کند، فشار داخل سیلندر در تمام فرآیند **ثابت** می‌ماند ($P_2 = P_1 = 600\text{ kPa}$). برای هوا از [جدول A-1](/thermo1-notes/tables/constants-gases-solids/#table-a-1) داریم $R = 0.287\text{ kJ/(kg}\cdot\text{K)}$ و $T_1 = 300 + 273 = 573\text{ K}$.
 
     **۱. جرم اولیه و نهایی:**
 
@@ -478,7 +478,7 @@ import FigureBox from '../../../components/FigureBox.astro';
     />
   </Fragment>
   <Fragment slot="solution">
-    **۱. خواص اولیه (`Table A-13`, $P_1 = 1.4\text{ MPa}, T_1 = 120^\circ\text{C}$):**
+    **۱. خواص اولیه ([Table A-13](/thermo1-notes/tables/refrigerant-r134a/#table-a-13)، $P_1 = 1.4\text{ MPa}, T_1 = 120^\circ\text{C}$):**
     $v_1 = 0.02039\text{ m}^3/\text{kg}$، $u_1 = 323.57\text{ kJ/kg}$ و $h_1 = 352.11\text{ kJ/kg}$.
     بنابراین جرم اولیه:
 
@@ -504,15 +504,15 @@ import FigureBox from '../../../components/FigureBox.astro';
     315 - \left(39.24 - \frac{0.5}{v_2}\right)\left(\frac{352.11 + h_2}{2}\right) = \left(\frac{0.5}{v_2}\right) u_2 - (39.24)(323.57)
     $$
 
-    **۴. حل به روش سعی و خطا در جدول `A-13` (در فشار نهایی $P_2 = 0.7\text{ MPa}$):**
+    **۴. حل به روش سعی و خطا در [جدول A-13](/thermo1-notes/tables/refrigerant-r134a/#table-a-13) (در فشار نهایی $P_2 = 0.7\text{ MPa}$):**
     مطابق الگوریتم دست‌نویس حل‌تمرین (TA)، یک دما در فشار $P_2 = 0.7\text{ MPa}$ حدس می‌زنیم، $v_2$ و $h_2$ را می‌خوانیم، از معادلهٔ بالا $u_2$ را حساب می‌کنیم و با مراجعهٔ مجدد به جدول دمای متناظر با $u_2$ را می‌خوانیم تا $|\Delta T| \lt 0.1^\circ\text{C}$ شود:
-    * با همگرایی در جدول `A-13` در فشار $0.7\text{ MPa}$ داریم: $T_2 = \mathbf{96.2^\circ\text{C}}$، $v_2 = 0.04011\text{ m}^3/\text{kg}$، $u_2 = 306.43\text{ kJ/kg}$ و $h_2 = 334.51\text{ kJ/kg}$.
+    * با همگرایی در [جدول A-13](/thermo1-notes/tables/refrigerant-r134a/#table-a-13) در فشار $0.7\text{ MPa}$ داریم: $T_2 = \mathbf{96.2^\circ\text{C}}$، $v_2 = 0.04011\text{ m}^3/\text{kg}$، $u_2 = 306.43\text{ kJ/kg}$ و $h_2 = 334.51\text{ kJ/kg}$.
     * جرم باقی‌مانده $m_2 = \frac{0.5}{0.04011} = 12.47\text{ kg}$ و جرم خارج‌شده:
 
     $$
     m_e = 39.24 - 12.47 = \mathbf{26.8\ kg}
     $$
 
-    *(یادداشت تطبیقی: در جزوهٔ دست‌نویس حل‌تمرین (TA)، در متن توضیح سعی و خطا سهواً به‌جای فشار نهایی `0.7 MPa` عبارت «فشار `1.4 MPa`» نوشته شده است؛ اما عدد نهایی نوشته‌شده در برگه یعنی `T₂ = 96.2 °C` و `mₑ = 26.8 kg` دقیقاً متعلق به جدول `A-13` در فشار صحیح `P₂ = 0.7 MPa` و مطابق پاسخ‌نامهٔ رسمی سنجل ۸ است.)*
+    *(یادداشت تطبیقی: در جزوهٔ دست‌نویس حل‌تمرین (TA)، در متن توضیح سعی و خطا سهواً به‌جای فشار نهایی `0.7 MPa` عبارت «فشار `1.4 MPa`» نوشته شده است؛ اما عدد نهایی نوشته‌شده در برگه یعنی `T₂ = 96.2 °C` و `mₑ = 26.8 kg` دقیقاً متعلق به [جدول A-13](/thermo1-notes/tables/refrigerant-r134a/#table-a-13) در فشار صحیح `P₂ = 0.7 MPa` و مطابق پاسخ‌نامهٔ رسمی سنجل ۸ است.)*
   </Fragment>
 </ExerciseCard>

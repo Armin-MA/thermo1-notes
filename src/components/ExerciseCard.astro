@@ -1,6 +1,7 @@
 ---
 import PersianText from './PersianText.astro';
 import { normalizeExerciseNumber } from '../utils/bidi';
+import { parseTableBadges } from '../lib/tableLinks';
 
 interface Props {
   id: string;
@@ -23,6 +24,8 @@ const {
 } = Astro.props;
 
 const displayNumber = normalizeExerciseNumber(number);
+const baseUrl = import.meta.env.BASE_URL.replace(/\/$/, '');
+const tableBadges = parseTableBadges(tables, baseUrl);
 ---
 
 <article class="jh-prob-card not-content" id={id}>
@@ -32,7 +35,20 @@ const displayNumber = normalizeExerciseNumber(number);
       <h3 class="jh-prob-title"><PersianText text={title} /></h3>
     </div>
     <div class="jh-prob-badges">
-      {tables && <span class="jh-badge jh-badge--table" dir="ltr">{tables}</span>}
+      {tableBadges.map((tb) =>
+        tb.href ? (
+          <a
+            class="jh-badge jh-badge--table jh-badge--link"
+            dir="ltr"
+            href={tb.href}
+            title={`مشاهده ${tb.label} در بخش جداول ترمودینامیکی`}
+          >
+            {tb.label} ↗
+          </a>
+        ) : (
+          <span class="jh-badge jh-badge--table" dir="ltr">{tb.label}</span>
+        )
+      )}
       <span class="jh-badge jh-badge--source"><PersianText text={source} /></span>
       {tags.map((tag) => <span class="jh-badge jh-badge--tag">{tag}</span>)}
     </div>

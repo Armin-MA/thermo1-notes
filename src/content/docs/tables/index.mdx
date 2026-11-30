@@ -1,0 +1,88 @@
+---
+title: مرجع جامع جداول ترمودینامیکی سنجل
+description: فهرست کامل جداول و نمودارهای ترمودینامیکی سنجل ویرایش ۸ (A-1 تا A-25 و A-1E/A-2E) همراه با راهنمای انتخاب جدول بر اساس دستورالعمل درس.
+tags:
+  - جداول-سنجل
+  - راهنمای-جداول
+sitemap:
+  pageTitle: جداول ترمودینامیکی سنجل
+---
+
+import TopicDependencyMap from '../../../components/TopicDependencyMap.astro';
+
+<TopicDependencyMap
+  prerequisites={[
+    { label: 'فصل ۱: اصل موضوعه حالت و دو خاصیت مستقل', href: '/chapters/ch1-systems-state/', note: 'در ناحیه دوفازی دما و فشار مستقل نیستند' },
+    { label: 'روش جداول و درونیابی امتحان', href: '/tools/steam-tables/', note: 'الگوریتم تشخیص ناحیه فازی و تمرین‌گر درونیابی' },
+  ]}
+  unlocks={[
+    { label: 'فصل ۳: ماده خالص و نمودارهای فازی', href: '/chapters/ch3-pure-substances-diagrams/', note: 'خواندن خواص آب و مبرد R-134a' },
+    { label: 'بانک جامع تمارین ۸۶ مسئله', href: '/exercises/', note: 'دسترسی مستقیم به جدول متناظر از بالای هر تمرین' },
+  ]}
+/>
+
+در این بخش، **کامل‌ترین مجموعهٔ جداول ترمودینامیکی کتاب سنجل ویرایش هشتم** (استخراج‌شده و راستی‌آزمایی‌شده از فایل اصلی `جداول-ترمودینامیک-سنجل.pdf` در دستگاه **SI** صفحات ۱ تا ۵۰، به‌همراه جداول انگلیسی `A-1E` و `A-2E` مورد نیاز در تمارین) به‌صورت جداول قابل اسکرول و جست‌وجو قرار گرفته است تا در حین حل هر تمرین و مثال مستقیماً به جدول مربوطه مراجعه کنید.
+
+---
+
+## دسترسی سریع به ۴ صفحهٔ جداول
+
+<div class="hero-sticker-banner not-content">
+  <a class="mini-feature-card" href="/thermo1-notes/tables/constants-gases-solids/" style="text-decoration:none;color:inherit;display:block;">
+    <div class="mini-feature-card__emoji">🧪</div>
+    <div class="mini-feature-card__title">ثوابت، گرمای ویژه و جامدات</div>
+    <p class="mini-feature-card__desc">جداول A-1، A-2a/b/c، A-3a/b، A-16 به‌همراه جداول واحد انگلیسی A-1E و A-2E.</p>
+  </a>
+  <a class="mini-feature-card" href="/thermo1-notes/tables/water-properties/" style="text-decoration:none;color:inherit;display:block;">
+    <div class="mini-feature-card__emoji">💧</div>
+    <div class="mini-feature-card__title">خواص آب و بخار</div>
+    <p class="mini-feature-card__desc">جداول آب اشباع (A-4 و A-5)، بخار فوق‌گرم (A-6)، مایع متراکم (A-7)، یخ (A-8) و نمودارهای T-s و مولیر.</p>
+  </a>
+  <a class="mini-feature-card" href="/thermo1-notes/tables/refrigerant-r134a/" style="text-decoration:none;color:inherit;display:block;">
+    <div class="mini-feature-card__emoji">❄️</div>
+    <div class="mini-feature-card__title">مبرد R-134a و ضریب Z</div>
+    <p class="mini-feature-card__desc">جداول مبرد اشباع و فوق‌گرم (A-11 تا A-13)، نمودار P-h (Fig. A-14) و نمودار تراکم‌پذیری نلسون-اوبرت (Fig. A-15).</p>
+  </a>
+  <a class="mini-feature-card" href="/thermo1-notes/tables/ideal-gas-tables/" style="text-decoration:none;color:inherit;display:block;">
+    <div class="mini-feature-card__emoji">🌬️</div>
+    <div class="mini-feature-card__title">گاز ایده‌آل هوا و گازها</div>
+    <p class="mini-feature-card__desc">خواص متغیر با دما برای هوا (A-17) و گازهای N2، O2، CO2، CO، H2، H2O، O و OH بر مبنای مول (A-18 تا A-25).</p>
+  </a>
+</div>
+
+---
+
+## فهرست کامل جداول و کاربرد آن‌ها در درس
+
+| کد جدول / نمودار | عنوان و موضوع | سیال / کاربرد اصلی | لینک مستقیم |
+| :--- | :--- | :--- | :--- |
+| <span dir="ltr">Table A-1</span> | جرم مولی، ثابت گاز $R$ و خواص بحرانی $T_{\text{cr}}, P_{\text{cr}}$ | محاسبات $Pv=RT$ و نرمال‌سازی نمودار $Z$ | [باز کردن A-1](/thermo1-notes/tables/constants-gases-solids/#table-a-1) |
+| <span dir="ltr">Table A-2a, b, c</span> | گرمای ویژه $c_p, c_v, k$ در ۳۰۰ K، دماهای مختلف و چندجمله‌ای | تحلیل تغییرات $\Delta u$ و $\Delta h$ گازهای ایده‌آل در فصل ۴ و ۵ | [باز کردن A-2a](/thermo1-notes/tables/constants-gases-solids/#table-a-2a) · [A-2b](/thermo1-notes/tables/constants-gases-solids/#table-a-2b) · [A-2c](/thermo1-notes/tables/constants-gases-solids/#table-a-2c) |
+| <span dir="ltr">Table A-3a, b</span> | خواص مایعات، جامدات و مواد غذایی | چگالی و گرمای ویژه مواد تراکم‌ناپذیر | [باز کردن A-3a](/thermo1-notes/tables/constants-gases-solids/#table-a-3a) · [A-3b](/thermo1-notes/tables/constants-gases-solids/#table-a-3b) |
+| <span dir="ltr">Table A-4</span> | آب اشباع — ورودی دما $T$ | تشخیص ناحیه و خواندن $P_{\text{sat}}, v_f, v_g, u, h, s$ بر حسب دما | [باز کردن A-4](/thermo1-notes/tables/water-properties/#table-a-4) |
+| <span dir="ltr">Table A-5</span> | آب اشباع — ورودی فشار $P$ | تشخیص ناحیه و خواندن $T_{\text{sat}}, v_f, v_g, u, h, s$ بر حسب فشار | [باز کردن A-5](/thermo1-notes/tables/water-properties/#table-a-5) |
+| <span dir="ltr">Table A-6</span> | بخار آب فوق‌گرم | زمانی که $T \gt T_{\text{sat}@P}$ یا $y \gt y_g$ باشد | [باز کردن A-6](/thermo1-notes/tables/water-properties/#table-a-6) |
+| <span dir="ltr">Table A-7</span> | آب مایع متراکم | فشارهای بالا از $5\text{ MPa}$ تا $50\text{ MPa}$ | [باز کردن A-7](/thermo1-notes/tables/water-properties/#table-a-7) |
+| <span dir="ltr">Table A-8</span> | تعادل یخ و بخار آب اشباع | ناحیه تصعید و دمای زیر صفر آب | [باز کردن A-8](/thermo1-notes/tables/water-properties/#table-a-8) |
+| <span dir="ltr">Figure A-9</span> | نمودار دما–آنتروپی آب | تحلیل کیفی و عددی چرخه‌ها و فرآیندهای ایزنتروپیک آب | [مشاهده Fig. A-9](/thermo1-notes/tables/water-properties/#fig-a-9) |
+| <span dir="ltr">Figure A-10</span> | نمودار مولیر آنتالپی–آنتروپی آب | خواندن سریع $h$ و $s$ در توربین و نازل | [مشاهده Fig. A-10](/thermo1-notes/tables/water-properties/#fig-a-10) |
+| <span dir="ltr">Table A-11</span> | مبرد R-134a اشباع — ورودی دما | مقادیر اشباع مبرد از $-40^\circ\text{C}$ تا $100^\circ\text{C}$ | [باز کردن A-11](/thermo1-notes/tables/refrigerant-r134a/#table-a-11) |
+| <span dir="ltr">Table A-12</span> | مبرد R-134a اشباع — ورودی فشار | مقادیر اشباع مبرد از $60\text{ kPa}$ تا $3000\text{ kPa}$ | [باز کردن A-12](/thermo1-notes/tables/refrigerant-r134a/#table-a-12) |
+| <span dir="ltr">Table A-13</span> | مبرد R-134a فوق‌گرم | بخار فوق‌گرم مبرد؛ توجه کنید R-134a جدول مایع متراکم ندارد | [باز کردن A-13](/thermo1-notes/tables/refrigerant-r134a/#table-a-13) |
+| <span dir="ltr">Figure A-14</span> | نمودار فشار–آنتالپی مبرد R-134a | تحلیل چرخه‌های تبرید و پمپ حرارتی | [مشاهده Fig. A-14](/thermo1-notes/tables/refrigerant-r134a/#fig-a-14) |
+| <span dir="ltr">Figure A-15</span> | نمودار عمومی تراکم‌پذیری نلسون–اوبرت | یافتن $Z$ بر حسب دو کمیت از $P_R, T_R, v_R$ | [مشاهده Fig. A-15](/thermo1-notes/tables/refrigerant-r134a/#fig-a-15) |
+| <span dir="ltr">Table A-16</span> | خواص اتمسفر استاندارد | تغییرات $T, P, \rho, g, \mu$ بر حسب ارتفاع از سطح دریا | [باز کردن A-16](/thermo1-notes/tables/constants-gases-solids/#table-a-16) |
+| <span dir="ltr">Table A-17</span> | خواص گاز ایده‌آل هوا | مقادیر $h, u, P_r, v_r, s^\circ$ برای هوا بر واحد جرم | [باز کردن A-17](/thermo1-notes/tables/ideal-gas-tables/#table-a-17) |
+| <span dir="ltr">Tables A-18 .. A-25</span> | خواص گازهای ایده‌آل بر واحد مول | گازهای $\text{N}_2, \text{O}_2, \text{CO}_2, \text{CO}, \text{H}_2, \text{H}_2\text{O}, \text{O}, \text{OH}$ | [باز کردن A-18 تا A-25](/thermo1-notes/tables/ideal-gas-tables/#table-a-18) |
+| <span dir="ltr">Tables A-1E, A-2E</span> | نسخهٔ واحد انگلیسی ثوابت و گرمای ویژه | ویژهٔ تمارین واحد انگلیسی مانند تمرین ۸-۳۶ | [باز کردن A-1E](/thermo1-notes/tables/constants-gases-solids/#table-a-1e) · [A-2E](/thermo1-notes/tables/constants-gases-solids/#table-a-2e) |
+
+---
+
+## نکات کلیدی راهنمای دست‌نویس جداول ترمودینامیکی
+
+بر اساس جزوهٔ ۶ صفحه‌ای **«راهنمای استفاده از جداول ترمودینامیکی»** در منابع درس:
+
+1. **بخش SI در برابر UK:** ۵۰ صفحهٔ نخست دفترچهٔ جداول سنجل مربوط به دستگاه **SI** و صفحات ۵۱ تا ۹۱ مربوط به دستگاه **انگلیسی (UK)** است.
+2. **آب vs مبرد R-134a:** روش تشخیص ناحیه برای مبرد `A-11` تا `A-13` دقیقاً مشابه آب `A-4` تا `A-7` است؛ تنها تفاوت مهم این است که **مبرد R-134a هیچ جدولی برای مایع متراکم ندارد** و در ناحیهٔ زیرسرد با تقریب مایع اشباع در همان دما (`A-11`) کار می‌کنیم.
+3. **نبود اطلاعات در جدول A-7:** اگر فشار آب کمتر از $5\text{ MPa}$ باشد و داده در `A-7` نباشد، در حالت $(T, y)$ مستقیماً تقریب $y_f$ را از جدول `A-4` می‌گیریم و در حالت $(P, y)$ نیز دما را از تطبیق خاصیت در `A-4` می‌یابیم (نه دمای اشباع متناظر با فشار از `A-5`).
+4. **تمرین درونیابی امتحانی:** برای تسلط بر درونیابی یک‌بعدی، معکوس و دوبعدی با ماشین‌حساب، به صفحهٔ [روش‌شناسی جداول و تمرین‌گر درونیابی](/thermo1-notes/tools/steam-tables/) مراجعه کنید.

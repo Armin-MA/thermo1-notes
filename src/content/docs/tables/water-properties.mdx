@@ -1,0 +1,1040 @@
+---
+title: جداول خواص آب و بخار (A-4 تا A-10)
+description: جداول کامل آب اشباع (A-4 و A-5)، بخار آب فوق‌گرم (A-6)، آب مایع متراکم (A-7)، تعادل یخ و بخار (A-8) و نمودارهای T-s و مولیر آب.
+tags:
+  - جداول-سنجل
+  - خواص-آب
+sitemap:
+  pageTitle: جداول خواص آب و بخار
+---
+
+import TopicDependencyMap from '../../../components/TopicDependencyMap.astro';
+import FigureBox from '../../../components/FigureBox.astro';
+
+<TopicDependencyMap
+  prerequisites={[
+    { label: 'فهرست جامع جداول سنجل', href: '/tables/', note: 'بازگشت به فهرست کل جداول' },
+    { label: 'روش جداول و درونیابی امتحان', href: '/tools/steam-tables/', note: 'الگوریتم تشخیص ناحیه و درونیابی ۱بعدی و ۲بعدی' },
+    { label: 'فصل ۳: ماده خالص و نمودارهای فازی', href: '/chapters/ch3-pure-substances-diagrams/', note: 'درک گنبد اشباع، کیفیت x و ناحیه فوق‌گرم' },
+  ]}
+  unlocks={[
+    { label: 'تمارین فصل ۳ سنجل', href: '/exercises/ch3/', note: 'تمرین ۳-۲۰، ۳-۲۸، ۳-۴۳ و ۳-۴۶' },
+    { label: 'فصل ۴ و ۵: کار مرزی و دستگاه‌های جریان پایا', href: '/chapters/ch4-first-law-closed/', note: 'استخراج u، h و s برای توربین، دیگ بخار و سیلندر-پیستون' },
+  ]}
+/>
+
+<div class="jh-table-pills not-content">
+  <a href="#table-a-4">Table A-4</a>
+  <a href="#table-a-5">Table A-5</a>
+  <a href="#table-a-6">Table A-6</a>
+  <a href="#table-a-7">Table A-7</a>
+  <a href="#table-a-8">Table A-8</a>
+  <a href="#fig-a-9">Figure A-9</a>
+  <a href="#fig-a-10">Figure A-10</a>
+</div>
+
+<div id="table-a-4" class="jh-table-head not-content">
+  <div class="jh-table-head__top">
+    <span class="jh-table-head__code" dir="ltr">Table A-4</span>
+  </div>
+  <div class="jh-table-head__title">آب اشباع — جدول بر حسب دما</div>
+  <div class="jh-table-head__meta">ورودی: دما $T\ (^\circ\text{C})$ از نقطهٔ سه‌گانه ($0.01^\circ\text{C}$) تا نقطهٔ بحرانی ($373.95^\circ\text{C}$). هر سطر با هویت $y_{fg} = y_g - y_f$ راستی‌آزمایی شده است.</div>
+</div>
+
+<div class="jh-thermo-table-wrap not-content" dir="ltr">
+  <table class="jh-thermo-table">
+    <thead>
+      <tr>
+        <th rowSpan="2">T (°C)</th>
+        <th rowSpan="2">P<sub>sat</sub> (kPa)</th>
+        <th colSpan="2">Specific volume (m³/kg)</th>
+        <th colSpan="3">Internal energy (kJ/kg)</th>
+        <th colSpan="3">Enthalpy (kJ/kg)</th>
+        <th colSpan="3">Entropy (kJ/kg·K)</th>
+      </tr>
+      <tr>
+        <th>v<sub>f</sub></th>
+        <th>v<sub>g</sub></th>
+        <th>u<sub>f</sub></th>
+        <th>u<sub>fg</sub></th>
+        <th>u<sub>g</sub></th>
+        <th>h<sub>f</sub></th>
+        <th>h<sub>fg</sub></th>
+        <th>h<sub>g</sub></th>
+        <th>s<sub>f</sub></th>
+        <th>s<sub>fg</sub></th>
+        <th>s<sub>g</sub></th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>0.01</td><td>0.6117</td><td>0.001000</td><td>206.00</td><td>0.000</td><td>2374.9</td><td>2374.9</td><td>0.001</td><td>2500.9</td><td>2500.9</td><td>0.0000</td><td>9.1556</td><td>9.1556</td></tr>
+      <tr><td>5</td><td>0.8725</td><td>0.001000</td><td>147.03</td><td>21.019</td><td>2360.8</td><td>2381.8</td><td>21.020</td><td>2489.1</td><td>2510.1</td><td>0.0763</td><td>8.9487</td><td>9.0249</td></tr>
+      <tr><td>10</td><td>1.2281</td><td>0.001000</td><td>106.32</td><td>42.020</td><td>2346.6</td><td>2388.7</td><td>42.022</td><td>2477.2</td><td>2519.2</td><td>0.1511</td><td>8.7488</td><td>8.8999</td></tr>
+      <tr><td>15</td><td>1.7057</td><td>0.001001</td><td>77.885</td><td>62.980</td><td>2332.5</td><td>2395.5</td><td>62.982</td><td>2465.4</td><td>2528.3</td><td>0.2245</td><td>8.5559</td><td>8.7803</td></tr>
+      <tr><td>20</td><td>2.3392</td><td>0.001002</td><td>57.762</td><td>83.913</td><td>2318.4</td><td>2402.3</td><td>83.915</td><td>2453.5</td><td>2537.4</td><td>0.2965</td><td>8.3696</td><td>8.6661</td></tr>
+      <tr><td>25</td><td>3.1698</td><td>0.001003</td><td>43.340</td><td>104.83</td><td>2304.3</td><td>2409.1</td><td>104.83</td><td>2441.7</td><td>2546.5</td><td>0.3672</td><td>8.1895</td><td>8.5567</td></tr>
+      <tr><td>30</td><td>4.2469</td><td>0.001004</td><td>32.879</td><td>125.73</td><td>2290.2</td><td>2415.9</td><td>125.74</td><td>2429.8</td><td>2555.6</td><td>0.4368</td><td>8.0152</td><td>8.4520</td></tr>
+      <tr><td>35</td><td>5.6291</td><td>0.001006</td><td>25.205</td><td>146.63</td><td>2276.0</td><td>2422.7</td><td>146.64</td><td>2417.9</td><td>2564.6</td><td>0.5051</td><td>7.8466</td><td>8.3517</td></tr>
+      <tr><td>40</td><td>7.3851</td><td>0.001008</td><td>19.515</td><td>167.53</td><td>2261.9</td><td>2429.4</td><td>167.53</td><td>2406.0</td><td>2573.5</td><td>0.5724</td><td>7.6832</td><td>8.2556</td></tr>
+      <tr><td>45</td><td>9.5953</td><td>0.001010</td><td>15.251</td><td>188.43</td><td>2247.7</td><td>2436.1</td><td>188.44</td><td>2394.0</td><td>2582.4</td><td>0.6386</td><td>7.5247</td><td>8.1633</td></tr>
+      <tr><td>50</td><td>12.352</td><td>0.001012</td><td>12.026</td><td>209.33</td><td>2233.4</td><td>2442.7</td><td>209.34</td><td>2382.0</td><td>2591.3</td><td>0.7038</td><td>7.3710</td><td>8.0748</td></tr>
+      <tr><td>55</td><td>15.763</td><td>0.001015</td><td>9.5639</td><td>230.24</td><td>2219.1</td><td>2449.3</td><td>230.26</td><td>2369.8</td><td>2600.1</td><td>0.7680</td><td>7.2218</td><td>7.9898</td></tr>
+      <tr><td>60</td><td>19.947</td><td>0.001017</td><td>7.6670</td><td>251.16</td><td>2204.7</td><td>2455.9</td><td>251.18</td><td>2357.7</td><td>2608.8</td><td>0.8313</td><td>7.0769</td><td>7.9082</td></tr>
+      <tr><td>65</td><td>25.043</td><td>0.001020</td><td>6.1935</td><td>272.09</td><td>2190.3</td><td>2462.4</td><td>272.12</td><td>2345.4</td><td>2617.5</td><td>0.8937</td><td>6.9360</td><td>7.8296</td></tr>
+      <tr><td>70</td><td>31.202</td><td>0.001023</td><td>5.0396</td><td>293.04</td><td>2175.8</td><td>2468.9</td><td>293.07</td><td>2333.0</td><td>2626.1</td><td>0.9551</td><td>6.7989</td><td>7.7540</td></tr>
+      <tr><td>75</td><td>38.597</td><td>0.001026</td><td>4.1291</td><td>313.99</td><td>2161.3</td><td>2475.3</td><td>314.03</td><td>2320.6</td><td>2634.6</td><td>1.0158</td><td>6.6655</td><td>7.6812</td></tr>
+      <tr><td>80</td><td>47.416</td><td>0.001029</td><td>3.4053</td><td>334.97</td><td>2146.6</td><td>2481.6</td><td>335.02</td><td>2308.0</td><td>2643.0</td><td>1.0756</td><td>6.5355</td><td>7.6111</td></tr>
+      <tr><td>85</td><td>57.868</td><td>0.001032</td><td>2.8261</td><td>355.96</td><td>2131.9</td><td>2487.8</td><td>356.02</td><td>2295.3</td><td>2651.4</td><td>1.1346</td><td>6.4089</td><td>7.5435</td></tr>
+      <tr><td>90</td><td>70.183</td><td>0.001036</td><td>2.3593</td><td>376.97</td><td>2117.0</td><td>2494.0</td><td>377.04</td><td>2282.5</td><td>2659.6</td><td>1.1929</td><td>6.2853</td><td>7.4782</td></tr>
+      <tr><td>95</td><td>84.609</td><td>0.001040</td><td>1.9808</td><td>398.00</td><td>2102.0</td><td>2500.1</td><td>398.09</td><td>2269.6</td><td>2667.6</td><td>1.2504</td><td>6.1647</td><td>7.4151</td></tr>
+      <tr><td>100</td><td>101.42</td><td>0.001043</td><td>1.6720</td><td>419.06</td><td>2087.0</td><td>2506.0</td><td>419.17</td><td>2256.4</td><td>2675.6</td><td>1.3072</td><td>6.0470</td><td>7.3542</td></tr>
+      <tr><td>105</td><td>120.90</td><td>0.001047</td><td>1.4186</td><td>440.15</td><td>2071.8</td><td>2511.9</td><td>440.28</td><td>2243.1</td><td>2683.4</td><td>1.3634</td><td>5.9319</td><td>7.2952</td></tr>
+      <tr><td>110</td><td>143.38</td><td>0.001052</td><td>1.2094</td><td>461.27</td><td>2056.4</td><td>2517.7</td><td>461.42</td><td>2229.7</td><td>2691.1</td><td>1.4188</td><td>5.8193</td><td>7.2382</td></tr>
+      <tr><td>115</td><td>169.18</td><td>0.001056</td><td>1.0360</td><td>482.42</td><td>2040.9</td><td>2523.3</td><td>482.59</td><td>2216.0</td><td>2698.6</td><td>1.4737</td><td>5.7092</td><td>7.1829</td></tr>
+      <tr><td>120</td><td>198.67</td><td>0.001060</td><td>0.89133</td><td>503.60</td><td>2025.3</td><td>2528.9</td><td>503.81</td><td>2202.1</td><td>2706.0</td><td>1.5279</td><td>5.6013</td><td>7.1292</td></tr>
+      <tr><td>125</td><td>232.23</td><td>0.001065</td><td>0.77012</td><td>524.83</td><td>2009.5</td><td>2534.3</td><td>525.07</td><td>2188.1</td><td>2713.1</td><td>1.5816</td><td>5.4956</td><td>7.0771</td></tr>
+      <tr><td>130</td><td>270.28</td><td>0.001070</td><td>0.66808</td><td>546.10</td><td>1993.4</td><td>2539.5</td><td>546.38</td><td>2173.7</td><td>2720.1</td><td>1.6346</td><td>5.3919</td><td>7.0265</td></tr>
+      <tr><td>135</td><td>313.22</td><td>0.001075</td><td>0.58179</td><td>567.41</td><td>1977.3</td><td>2544.7</td><td>567.75</td><td>2159.1</td><td>2726.9</td><td>1.6872</td><td>5.2901</td><td>6.9773</td></tr>
+      <tr><td>140</td><td>361.53</td><td>0.001080</td><td>0.50850</td><td>588.77</td><td>1960.9</td><td>2549.6</td><td>589.16</td><td>2144.3</td><td>2733.5</td><td>1.7392</td><td>5.1901</td><td>6.9294</td></tr>
+      <tr><td>145</td><td>415.68</td><td>0.001085</td><td>0.44600</td><td>610.19</td><td>1944.2</td><td>2554.4</td><td>610.64</td><td>2129.2</td><td>2739.8</td><td>1.7908</td><td>5.0919</td><td>6.8827</td></tr>
+      <tr><td>150</td><td>476.16</td><td>0.001091</td><td>0.39248</td><td>631.66</td><td>1927.4</td><td>2559.1</td><td>632.18</td><td>2113.8</td><td>2745.9</td><td>1.8418</td><td>4.9953</td><td>6.8371</td></tr>
+      <tr><td>155</td><td>543.49</td><td>0.001096</td><td>0.34648</td><td>653.19</td><td>1910.3</td><td>2563.5</td><td>653.79</td><td>2098.0</td><td>2751.8</td><td>1.8924</td><td>4.9002</td><td>6.7927</td></tr>
+      <tr><td>160</td><td>618.23</td><td>0.001102</td><td>0.30680</td><td>674.79</td><td>1893.0</td><td>2567.8</td><td>675.47</td><td>2082.0</td><td>2757.5</td><td>1.9426</td><td>4.8066</td><td>6.7492</td></tr>
+      <tr><td>165</td><td>700.93</td><td>0.001108</td><td>0.27244</td><td>696.46</td><td>1875.4</td><td>2571.9</td><td>697.24</td><td>2065.6</td><td>2762.8</td><td>1.9923</td><td>4.7143</td><td>6.7067</td></tr>
+      <tr><td>170</td><td>792.18</td><td>0.001114</td><td>0.24260</td><td>718.20</td><td>1857.5</td><td>2575.7</td><td>719.08</td><td>2048.8</td><td>2767.9</td><td>2.0417</td><td>4.6233</td><td>6.6650</td></tr>
+      <tr><td>175</td><td>892.60</td><td>0.001121</td><td>0.21659</td><td>740.02</td><td>1839.4</td><td>2579.4</td><td>741.02</td><td>2031.7</td><td>2772.7</td><td>2.0906</td><td>4.5335</td><td>6.6242</td></tr>
+      <tr><td>345</td><td>15,541</td><td>0.001685</td><td>0.009772</td><td>1605.5</td><td>837.7</td><td>2443.2</td><td>1631.7</td><td>963.4</td><td>2595.1</td><td>3.7179</td><td>1.5585</td><td>5.2765</td></tr>
+      <tr><td>350</td><td>16,529</td><td>0.001741</td><td>0.008806</td><td>1642.4</td><td>775.9</td><td>2418.3</td><td>1671.2</td><td>892.7</td><td>2563.9</td><td>3.7788</td><td>1.4326</td><td>5.2114</td></tr>
+      <tr><td>355</td><td>17,570</td><td>0.001808</td><td>0.007872</td><td>1682.2</td><td>706.4</td><td>2388.6</td><td>1714.0</td><td>812.9</td><td>2526.9</td><td>3.8442</td><td>1.2942</td><td>5.1384</td></tr>
+      <tr><td>360</td><td>18,666</td><td>0.001895</td><td>0.006950</td><td>1726.2</td><td>625.7</td><td>2351.9</td><td>1761.5</td><td>720.1</td><td>2481.6</td><td>3.9165</td><td>1.1373</td><td>5.0537</td></tr>
+      <tr><td>365</td><td>19,822</td><td>0.002015</td><td>0.006009</td><td>1777.2</td><td>526.4</td><td>2303.6</td><td>1817.2</td><td>605.5</td><td>2422.7</td><td>4.0004</td><td>0.9489</td><td>4.9493</td></tr>
+      <tr><td>370</td><td>21,044</td><td>0.002217</td><td>0.004953</td><td>1844.5</td><td>385.6</td><td>2230.1</td><td>1891.2</td><td>443.1</td><td>2334.3</td><td>4.1119</td><td>0.6890</td><td>4.8009</td></tr>
+      <tr><td>373.95</td><td>22,064</td><td>0.003106</td><td>0.003106</td><td>2015.7</td><td>0</td><td>2015.7</td><td>2084.3</td><td>0</td><td>2084.3</td><td>4.4070</td><td>0</td><td>4.4070</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<div id="table-a-5" class="jh-table-head not-content">
+  <div class="jh-table-head__top">
+    <span class="jh-table-head__code" dir="ltr">Table A-5</span>
+  </div>
+  <div class="jh-table-head__title">آب اشباع — جدول بر حسب فشار</div>
+  <div class="jh-table-head__meta">ورودی: فشار $P\ (\text{kPa})$ از $1\;\text{kPa}$ تا فشار بحرانی $22,064\;\text{kPa}$. مناسب زمانی که فشار معلوم است.</div>
+</div>
+
+<div class="jh-thermo-table-wrap not-content" dir="ltr">
+  <table class="jh-thermo-table">
+    <thead>
+      <tr>
+        <th rowSpan="2">P (kPa)</th>
+        <th rowSpan="2">T<sub>sat</sub> (°C)</th>
+        <th colSpan="2">Specific volume (m³/kg)</th>
+        <th colSpan="3">Internal energy (kJ/kg)</th>
+        <th colSpan="3">Enthalpy (kJ/kg)</th>
+        <th colSpan="3">Entropy (kJ/kg·K)</th>
+      </tr>
+      <tr>
+        <th>v<sub>f</sub></th>
+        <th>v<sub>g</sub></th>
+        <th>u<sub>f</sub></th>
+        <th>u<sub>fg</sub></th>
+        <th>u<sub>g</sub></th>
+        <th>h<sub>f</sub></th>
+        <th>h<sub>fg</sub></th>
+        <th>h<sub>g</sub></th>
+        <th>s<sub>f</sub></th>
+        <th>s<sub>fg</sub></th>
+        <th>s<sub>g</sub></th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>1.0</td><td>6.97</td><td>0.001000</td><td>129.19</td><td>29.302</td><td>2355.2</td><td>2384.5</td><td>29.303</td><td>2484.4</td><td>2513.7</td><td>0.1059</td><td>8.8690</td><td>8.9749</td></tr>
+      <tr><td>1.5</td><td>13.02</td><td>0.001001</td><td>87.964</td><td>54.686</td><td>2338.1</td><td>2392.8</td><td>54.688</td><td>2470.1</td><td>2524.7</td><td>0.1956</td><td>8.6314</td><td>8.8270</td></tr>
+      <tr><td>2.0</td><td>17.50</td><td>0.001001</td><td>66.990</td><td>73.431</td><td>2325.5</td><td>2398.9</td><td>73.433</td><td>2459.5</td><td>2532.9</td><td>0.2606</td><td>8.4621</td><td>8.7227</td></tr>
+      <tr><td>2.5</td><td>21.08</td><td>0.001002</td><td>54.242</td><td>88.422</td><td>2315.4</td><td>2403.8</td><td>88.424</td><td>2451.0</td><td>2539.4</td><td>0.3118</td><td>8.3302</td><td>8.6421</td></tr>
+      <tr><td>3.0</td><td>24.08</td><td>0.001003</td><td>45.654</td><td>100.98</td><td>2306.9</td><td>2407.9</td><td>100.98</td><td>2443.9</td><td>2544.8</td><td>0.3543</td><td>8.2222</td><td>8.5765</td></tr>
+      <tr><td>4.0</td><td>28.96</td><td>0.001004</td><td>34.791</td><td>121.39</td><td>2293.1</td><td>2414.5</td><td>121.39</td><td>2432.3</td><td>2553.7</td><td>0.4224</td><td>8.0510</td><td>8.4734</td></tr>
+      <tr><td>5.0</td><td>32.87</td><td>0.001005</td><td>28.185</td><td>137.75</td><td>2282.1</td><td>2419.8</td><td>137.75</td><td>2423.0</td><td>2560.7</td><td>0.4762</td><td>7.9176</td><td>8.3938</td></tr>
+      <tr><td>7.5</td><td>40.29</td><td>0.001008</td><td>19.233</td><td>168.74</td><td>2261.1</td><td>2429.8</td><td>168.75</td><td>2405.3</td><td>2574.0</td><td>0.5763</td><td>7.6738</td><td>8.2501</td></tr>
+      <tr><td>10</td><td>45.81</td><td>0.001010</td><td>14.670</td><td>191.79</td><td>2245.4</td><td>2437.2</td><td>191.81</td><td>2392.1</td><td>2583.9</td><td>0.6492</td><td>7.4996</td><td>8.1488</td></tr>
+      <tr><td>15</td><td>53.97</td><td>0.001014</td><td>10.020</td><td>225.93</td><td>2222.1</td><td>2448.0</td><td>225.94</td><td>2372.3</td><td>2598.3</td><td>0.7549</td><td>7.2522</td><td>8.0071</td></tr>
+      <tr><td>20</td><td>60.06</td><td>0.001017</td><td>7.6481</td><td>251.40</td><td>2204.6</td><td>2456.0</td><td>251.42</td><td>2357.5</td><td>2608.9</td><td>0.8320</td><td>7.0752</td><td>7.9073</td></tr>
+      <tr><td>25</td><td>64.96</td><td>0.001020</td><td>6.2034</td><td>271.93</td><td>2190.4</td><td>2462.4</td><td>271.96</td><td>2345.5</td><td>2617.5</td><td>0.8932</td><td>6.9370</td><td>7.8302</td></tr>
+      <tr><td>30</td><td>69.09</td><td>0.001022</td><td>5.2287</td><td>289.24</td><td>2178.5</td><td>2467.7</td><td>289.27</td><td>2335.3</td><td>2624.6</td><td>0.9441</td><td>6.8234</td><td>7.7675</td></tr>
+      <tr><td>40</td><td>75.86</td><td>0.001026</td><td>3.9933</td><td>317.58</td><td>2158.8</td><td>2476.3</td><td>317.62</td><td>2318.4</td><td>2636.1</td><td>1.0261</td><td>6.6430</td><td>7.6691</td></tr>
+      <tr><td>50</td><td>81.32</td><td>0.001030</td><td>3.2403</td><td>340.49</td><td>2142.7</td><td>2483.2</td><td>340.54</td><td>2304.7</td><td>2645.2</td><td>1.0912</td><td>6.5019</td><td>7.5931</td></tr>
+      <tr><td>75</td><td>91.76</td><td>0.001037</td><td>2.2172</td><td>384.36</td><td>2111.8</td><td>2496.1</td><td>384.44</td><td>2278.0</td><td>2662.4</td><td>1.2132</td><td>6.2426</td><td>7.4558</td></tr>
+      <tr><td>100</td><td>99.61</td><td>0.001043</td><td>1.6941</td><td>417.40</td><td>2088.2</td><td>2505.6</td><td>417.51</td><td>2257.5</td><td>2675.0</td><td>1.3028</td><td>6.0562</td><td>7.3589</td></tr>
+      <tr><td>101.325</td><td>99.97</td><td>0.001043</td><td>1.6734</td><td>418.95</td><td>2087.0</td><td>2506.0</td><td>419.06</td><td>2256.5</td><td>2675.6</td><td>1.3069</td><td>6.0476</td><td>7.3545</td></tr>
+      <tr><td>125</td><td>105.97</td><td>0.001048</td><td>1.3750</td><td>444.23</td><td>2068.8</td><td>2513.0</td><td>444.36</td><td>2240.6</td><td>2684.9</td><td>1.3741</td><td>5.9100</td><td>7.2841</td></tr>
+      <tr><td>150</td><td>111.35</td><td>0.001053</td><td>1.1594</td><td>466.97</td><td>2052.3</td><td>2519.2</td><td>467.13</td><td>2226.0</td><td>2693.1</td><td>1.4337</td><td>5.7894</td><td>7.2231</td></tr>
+      <tr><td>175</td><td>116.04</td><td>0.001057</td><td>1.0037</td><td>486.82</td><td>2037.7</td><td>2524.5</td><td>487.01</td><td>2213.1</td><td>2700.2</td><td>1.4850</td><td>5.6865</td><td>7.1716</td></tr>
+      <tr><td>200</td><td>120.21</td><td>0.001061</td><td>0.88578</td><td>504.50</td><td>2024.6</td><td>2529.1</td><td>504.71</td><td>2201.6</td><td>2706.3</td><td>1.5302</td><td>5.5968</td><td>7.1270</td></tr>
+      <tr><td>225</td><td>123.97</td><td>0.001064</td><td>0.79329</td><td>520.47</td><td>2012.7</td><td>2533.2</td><td>520.71</td><td>2191.0</td><td>2711.7</td><td>1.5706</td><td>5.5171</td><td>7.0877</td></tr>
+      <tr><td>250</td><td>127.41</td><td>0.001067</td><td>0.71873</td><td>535.08</td><td>2001.8</td><td>2536.8</td><td>535.35</td><td>2181.2</td><td>2716.5</td><td>1.6072</td><td>5.4453</td><td>7.0525</td></tr>
+      <tr><td>275</td><td>130.58</td><td>0.001070</td><td>0.65732</td><td>548.57</td><td>1991.6</td><td>2540.1</td><td>548.86</td><td>2172.0</td><td>2720.9</td><td>1.6408</td><td>5.3800</td><td>7.0207</td></tr>
+      <tr><td>300</td><td>133.52</td><td>0.001073</td><td>0.60582</td><td>561.11</td><td>1982.1</td><td>2543.2</td><td>561.43</td><td>2163.5</td><td>2724.9</td><td>1.6717</td><td>5.3200</td><td>6.9917</td></tr>
+      <tr><td>325</td><td>136.27</td><td>0.001076</td><td>0.56199</td><td>572.84</td><td>1973.1</td><td>2545.9</td><td>573.19</td><td>2155.4</td><td>2728.6</td><td>1.7005</td><td>5.2645</td><td>6.9650</td></tr>
+      <tr><td>350</td><td>138.86</td><td>0.001079</td><td>0.52422</td><td>583.89</td><td>1964.6</td><td>2548.5</td><td>584.26</td><td>2147.7</td><td>2732.0</td><td>1.7274</td><td>5.2128</td><td>6.9402</td></tr>
+      <tr><td>375</td><td>141.30</td><td>0.001081</td><td>0.49133</td><td>594.32</td><td>1956.6</td><td>2550.9</td><td>594.73</td><td>2140.4</td><td>2735.1</td><td>1.7526</td><td>5.1645</td><td>6.9171</td></tr>
+      <tr><td>400</td><td>143.61</td><td>0.001084</td><td>0.46242</td><td>604.22</td><td>1948.9</td><td>2553.1</td><td>604.66</td><td>2133.4</td><td>2738.1</td><td>1.7765</td><td>5.1191</td><td>6.8955</td></tr>
+      <tr><td>450</td><td>147.90</td><td>0.001088</td><td>0.41392</td><td>622.65</td><td>1934.5</td><td>2557.1</td><td>623.14</td><td>2120.3</td><td>2743.4</td><td>1.8205</td><td>5.0356</td><td>6.8561</td></tr>
+      <tr><td>500</td><td>151.83</td><td>0.001093</td><td>0.37483</td><td>639.54</td><td>1921.2</td><td>2560.7</td><td>640.09</td><td>2108.0</td><td>2748.1</td><td>1.8604</td><td>4.9603</td><td>6.8207</td></tr>
+      <tr><td>550</td><td>155.46</td><td>0.001097</td><td>0.34261</td><td>655.16</td><td>1908.8</td><td>2563.9</td><td>655.77</td><td>2096.6</td><td>2752.4</td><td>1.8970</td><td>4.8916</td><td>6.7886</td></tr>
+      <tr><td>600</td><td>158.83</td><td>0.001101</td><td>0.31560</td><td>669.72</td><td>1897.1</td><td>2566.8</td><td>670.38</td><td>2085.8</td><td>2756.2</td><td>1.9308</td><td>4.8285</td><td>6.7593</td></tr>
+      <tr><td>650</td><td>161.98</td><td>0.001104</td><td>0.29260</td><td>683.37</td><td>1886.1</td><td>2569.4</td><td>684.08</td><td>2075.5</td><td>2759.6</td><td>1.9623</td><td>4.7699</td><td>6.7322</td></tr>
+      <tr><td>700</td><td>164.95</td><td>0.001108</td><td>0.27278</td><td>696.23</td><td>1875.6</td><td>2571.8</td><td>697.00</td><td>2065.8</td><td>2762.8</td><td>1.9918</td><td>4.7153</td><td>6.7071</td></tr>
+      <tr><td>750</td><td>167.75</td><td>0.001111</td><td>0.25552</td><td>708.40</td><td>1865.6</td><td>2574.0</td><td>709.24</td><td>2056.4</td><td>2765.7</td><td>2.0195</td><td>4.6642</td><td>6.6837</td></tr>
+      <tr><td>800</td><td>170.41</td><td>0.001115</td><td>0.24035</td><td>719.97</td><td>1856.1</td><td>2576.0</td><td>720.87</td><td>2047.5</td><td>2768.3</td><td>2.0457</td><td>4.6160</td><td>6.6616</td></tr>
+      <tr><td>850</td><td>172.94</td><td>0.001118</td><td>0.22690</td><td>731.00</td><td>1846.9</td><td>2577.9</td><td>731.95</td><td>2038.8</td><td>2770.8</td><td>2.0705</td><td>4.5705</td><td>6.6409</td></tr>
+      <tr><td>900</td><td>175.35</td><td>0.001121</td><td>0.21489</td><td>741.55</td><td>1838.1</td><td>2579.6</td><td>742.56</td><td>2030.5</td><td>2773.0</td><td>2.0941</td><td>4.5273</td><td>6.6213</td></tr>
+      <tr><td>950</td><td>177.66</td><td>0.001124</td><td>0.20411</td><td>751.67</td><td>1829.6</td><td>2581.3</td><td>752.74</td><td>2022.4</td><td>2775.2</td><td>2.1166</td><td>4.4862</td><td>6.6027</td></tr>
+      <tr><td>1000</td><td>179.88</td><td>0.001127</td><td>0.19436</td><td>761.39</td><td>1821.4</td><td>2582.8</td><td>762.51</td><td>2014.6</td><td>2777.1</td><td>2.1381</td><td>4.4470</td><td>6.5850</td></tr>
+      <tr><td>1100</td><td>184.06</td><td>0.001133</td><td>0.17745</td><td>779.78</td><td>1805.7</td><td>2585.5</td><td>781.03</td><td>1999.6</td><td>2780.7</td><td>2.1785</td><td>4.3735</td><td>6.5520</td></tr>
+      <tr><td>1200</td><td>187.96</td><td>0.001138</td><td>0.16326</td><td>796.96</td><td>1790.9</td><td>2587.8</td><td>798.33</td><td>1985.4</td><td>2783.8</td><td>2.2159</td><td>4.3058</td><td>6.5217</td></tr>
+      <tr><td>1300</td><td>191.60</td><td>0.001144</td><td>0.15119</td><td>813.10</td><td>1776.8</td><td>2589.9</td><td>814.59</td><td>1971.9</td><td>2786.5</td><td>2.2508</td><td>4.2428</td><td>6.4936</td></tr>
+      <tr><td>1400</td><td>195.04</td><td>0.001149</td><td>0.14078</td><td>828.35</td><td>1763.4</td><td>2591.8</td><td>829.96</td><td>1958.9</td><td>2788.9</td><td>2.2835</td><td>4.1840</td><td>6.4675</td></tr>
+      <tr><td>1500</td><td>198.29</td><td>0.001154</td><td>0.13171</td><td>842.82</td><td>1750.6</td><td>2593.4</td><td>844.55</td><td>1946.4</td><td>2791.0</td><td>2.3143</td><td>4.1287</td><td>6.4430</td></tr>
+      <tr><td>1750</td><td>205.72</td><td>0.001166</td><td>0.11344</td><td>876.12</td><td>1720.6</td><td>2596.7</td><td>878.16</td><td>1917.1</td><td>2795.2</td><td>2.3844</td><td>4.0033</td><td>6.3877</td></tr>
+      <tr><td>2000</td><td>212.38</td><td>0.001177</td><td>0.099587</td><td>906.12</td><td>1693.0</td><td>2599.1</td><td>908.47</td><td>1889.8</td><td>2798.3</td><td>2.4467</td><td>3.8923</td><td>6.3390</td></tr>
+      <tr><td>2250</td><td>218.41</td><td>0.001187</td><td>0.088717</td><td>933.54</td><td>1667.3</td><td>2600.9</td><td>936.21</td><td>1864.3</td><td>2800.5</td><td>2.5029</td><td>3.7926</td><td>6.2954</td></tr>
+      <tr><td>2500</td><td>223.95</td><td>0.001197</td><td>0.079952</td><td>958.87</td><td>1643.2</td><td>2602.1</td><td>961.87</td><td>1840.1</td><td>2801.9</td><td>2.5542</td><td>3.7016</td><td>6.2558</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<div id="table-a-6" class="jh-table-head not-content">
+  <div class="jh-table-head__top">
+    <span class="jh-table-head__code" dir="ltr">Table A-6</span>
+  </div>
+  <div class="jh-table-head__title">بخار آب فوق‌گرم (Superheated Water)</div>
+  <div class="jh-table-head__meta">ورودی: فشار ثابت $P\ (\text{MPa})$ از $0.01\;\text{MPa}$ تا $60.0\;\text{MPa}$ و دمای $T\ (^\circ\text{C})$. بلوک‌های فشار برای خواندن آسان‌تر به‌صورت پیوسته چیده شده‌اند.</div>
+</div>
+
+<div class="jh-thermo-table-wrap not-content" dir="ltr">
+  <table class="jh-thermo-table">
+    <thead>
+      <tr>
+        <th>T (°C)</th>
+        <th>v (m³/kg)</th>
+        <th>u (kJ/kg)</th>
+        <th>h (kJ/kg)</th>
+        <th>s (kJ/kg·K)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr class="jh-thermo-subhead"><td colSpan="5">P = = 0.01 MPa (45.81°C)</td></tr>
+      <tr><td>Sat.</td><td>14.670</td><td>2437.2</td><td>2583.9</td><td>8.1488</td></tr>
+      <tr><td>50</td><td>14.867</td><td>2443.3</td><td>2592.0</td><td>8.1741</td></tr>
+      <tr><td>100</td><td>17.196</td><td>2515.5</td><td>2687.5</td><td>8.4489</td></tr>
+      <tr><td>150</td><td>19.513</td><td>2587.9</td><td>2783.0</td><td>8.6893</td></tr>
+      <tr><td>200</td><td>21.826</td><td>2661.4</td><td>2879.6</td><td>8.9049</td></tr>
+      <tr><td>250</td><td>24.136</td><td>2736.1</td><td>2977.5</td><td>9.1015</td></tr>
+      <tr><td>300</td><td>26.446</td><td>2812.3</td><td>3076.7</td><td>9.2827</td></tr>
+      <tr><td>400</td><td>31.063</td><td>2969.3</td><td>3280.0</td><td>9.6094</td></tr>
+      <tr><td>500</td><td>35.680</td><td>3132.9</td><td>3489.7</td><td>9.8998</td></tr>
+      <tr><td>600</td><td>40.296</td><td>3303.3</td><td>3706.3</td><td>10.1631</td></tr>
+      <tr><td>700</td><td>44.911</td><td>3480.8</td><td>3929.9</td><td>10.4056</td></tr>
+      <tr><td>800</td><td>49.527</td><td>3665.4</td><td>4160.6</td><td>10.6312</td></tr>
+      <tr><td>900</td><td>54.143</td><td>3856.9</td><td>4398.3</td><td>10.8429</td></tr>
+      <tr><td>1000</td><td>58.758</td><td>4055.3</td><td>4642.8</td><td>11.0429</td></tr>
+      <tr><td>1100</td><td>63.373</td><td>4260.0</td><td>4893.8</td><td>11.2326</td></tr>
+      <tr><td>1200</td><td>67.989</td><td>4470.9</td><td>5150.8</td><td>11.4132</td></tr>
+      <tr><td>1300</td><td>72.604</td><td>4687.4</td><td>5413.4</td><td>11.5857</td></tr>
+      <tr class="jh-thermo-subhead"><td colSpan="5">P = = 0.05 MPa (81.32°C)</td></tr>
+      <tr><td>Sat.</td><td>3.2403</td><td>2483.2</td><td>2645.2</td><td>7.5931</td></tr>
+      <tr><td>100</td><td>3.4187</td><td>2511.5</td><td>2682.4</td><td>7.6953</td></tr>
+      <tr><td>150</td><td>3.8897</td><td>2585.7</td><td>2780.2</td><td>7.9413</td></tr>
+      <tr><td>200</td><td>4.3562</td><td>2660.0</td><td>2877.8</td><td>8.1592</td></tr>
+      <tr><td>250</td><td>4.8206</td><td>2735.1</td><td>2976.2</td><td>8.3568</td></tr>
+      <tr><td>300</td><td>5.2841</td><td>2811.6</td><td>3075.8</td><td>8.5387</td></tr>
+      <tr><td>400</td><td>6.2094</td><td>2968.9</td><td>3279.3</td><td>8.8659</td></tr>
+      <tr><td>500</td><td>7.1338</td><td>3132.6</td><td>3489.3</td><td>9.1566</td></tr>
+      <tr><td>600</td><td>8.0577</td><td>3303.1</td><td>3706.0</td><td>9.4201</td></tr>
+      <tr><td>700</td><td>8.9813</td><td>3480.6</td><td>3929.7</td><td>9.6626</td></tr>
+      <tr><td>800</td><td>9.9047</td><td>3665.2</td><td>4160.4</td><td>9.8883</td></tr>
+      <tr><td>900</td><td>10.8280</td><td>3856.8</td><td>4398.2</td><td>10.1000</td></tr>
+      <tr><td>1000</td><td>11.7513</td><td>4055.2</td><td>4642.7</td><td>10.3000</td></tr>
+      <tr><td>1100</td><td>12.6745</td><td>4259.9</td><td>4893.7</td><td>10.4897</td></tr>
+      <tr><td>1200</td><td>13.5977</td><td>4470.8</td><td>5150.7</td><td>10.6704</td></tr>
+      <tr><td>1300</td><td>14.5209</td><td>4687.3</td><td>5413.3</td><td>10.8429</td></tr>
+      <tr class="jh-thermo-subhead"><td colSpan="5">P = = 0.10 MPa (99.61°C)</td></tr>
+      <tr><td>Sat.</td><td>1.6941</td><td>2505.6</td><td>2675.0</td><td>7.3589</td></tr>
+      <tr><td>100</td><td>1.6959</td><td>2506.2</td><td>2675.8</td><td>7.3611</td></tr>
+      <tr><td>150</td><td>1.9367</td><td>2582.9</td><td>2776.6</td><td>7.6148</td></tr>
+      <tr><td>200</td><td>2.1724</td><td>2658.2</td><td>2875.5</td><td>7.8356</td></tr>
+      <tr><td>250</td><td>2.4062</td><td>2733.9</td><td>2974.5</td><td>8.0346</td></tr>
+      <tr><td>300</td><td>2.6389</td><td>2810.7</td><td>3074.5</td><td>8.2172</td></tr>
+      <tr><td>400</td><td>3.1027</td><td>2968.3</td><td>3278.6</td><td>8.5452</td></tr>
+      <tr><td>500</td><td>3.5655</td><td>3132.2</td><td>3488.7</td><td>8.8362</td></tr>
+      <tr><td>600</td><td>4.0279</td><td>3302.8</td><td>3705.6</td><td>9.0999</td></tr>
+      <tr><td>700</td><td>4.4900</td><td>3480.4</td><td>3929.4</td><td>9.3424</td></tr>
+      <tr><td>800</td><td>4.9519</td><td>3665.0</td><td>4160.2</td><td>9.5682</td></tr>
+      <tr><td>900</td><td>5.4137</td><td>3856.7</td><td>4398.0</td><td>9.7800</td></tr>
+      <tr><td>1000</td><td>5.8755</td><td>4055.0</td><td>4642.6</td><td>9.9800</td></tr>
+      <tr><td>1100</td><td>6.3372</td><td>4259.8</td><td>4893.6</td><td>10.1698</td></tr>
+      <tr><td>1200</td><td>6.7988</td><td>4470.7</td><td>5150.6</td><td>10.3504</td></tr>
+      <tr><td>1300</td><td>7.2605</td><td>4687.2</td><td>5413.3</td><td>10.5229</td></tr>
+      <tr class="jh-thermo-subhead"><td colSpan="5">P = = 0.20 MPa (120.21°C)</td></tr>
+      <tr><td>Sat.</td><td>0.88578</td><td>2529.1</td><td>2706.3</td><td>7.1270</td></tr>
+      <tr><td>150</td><td>0.95986</td><td>2577.1</td><td>2769.1</td><td>7.2810</td></tr>
+      <tr><td>200</td><td>1.08049</td><td>2654.6</td><td>2870.7</td><td>7.5081</td></tr>
+      <tr><td>250</td><td>1.19890</td><td>2731.4</td><td>2971.2</td><td>7.7100</td></tr>
+      <tr><td>300</td><td>1.31623</td><td>2808.8</td><td>3072.1</td><td>7.8941</td></tr>
+      <tr><td>400</td><td>1.54934</td><td>2967.2</td><td>3277.0</td><td>8.2236</td></tr>
+      <tr><td>500</td><td>1.78142</td><td>3131.4</td><td>3487.7</td><td>8.5153</td></tr>
+      <tr><td>600</td><td>2.01302</td><td>3302.2</td><td>3704.8</td><td>8.7793</td></tr>
+      <tr><td>700</td><td>2.24434</td><td>3479.9</td><td>3928.8</td><td>9.0221</td></tr>
+      <tr><td>800</td><td>2.47550</td><td>3664.7</td><td>4159.8</td><td>9.2479</td></tr>
+      <tr><td>900</td><td>2.70656</td><td>3856.3</td><td>4397.7</td><td>9.4598</td></tr>
+      <tr><td>1000</td><td>2.93755</td><td>4054.8</td><td>4642.3</td><td>9.6599</td></tr>
+      <tr><td>1100</td><td>3.16848</td><td>4259.6</td><td>4893.3</td><td>9.8497</td></tr>
+      <tr><td>1200</td><td>3.39938</td><td>4470.5</td><td>5150.4</td><td>10.0304</td></tr>
+      <tr><td>1300</td><td>3.63026</td><td>4687.1</td><td>5413.1</td><td>10.2029</td></tr>
+      <tr class="jh-thermo-subhead"><td colSpan="5">P = = 0.30 MPa (133.52°C)</td></tr>
+      <tr><td>Sat.</td><td>0.60582</td><td>2543.2</td><td>2724.9</td><td>6.9917</td></tr>
+      <tr><td>150</td><td>0.63402</td><td>2571.0</td><td>2761.2</td><td>7.0792</td></tr>
+      <tr><td>200</td><td>0.71643</td><td>2651.0</td><td>2865.9</td><td>7.3132</td></tr>
+      <tr><td>250</td><td>0.79645</td><td>2728.9</td><td>2967.9</td><td>7.5180</td></tr>
+      <tr><td>300</td><td>0.87535</td><td>2807.0</td><td>3069.6</td><td>7.7037</td></tr>
+      <tr><td>400</td><td>1.03155</td><td>2966.0</td><td>3275.5</td><td>8.0347</td></tr>
+      <tr><td>500</td><td>1.18672</td><td>3130.6</td><td>3486.6</td><td>8.3271</td></tr>
+      <tr><td>600</td><td>1.34139</td><td>3301.6</td><td>3704.0</td><td>8.5915</td></tr>
+      <tr><td>700</td><td>1.49580</td><td>3479.5</td><td>3928.2</td><td>8.8345</td></tr>
+      <tr><td>800</td><td>1.65004</td><td>3664.3</td><td>4159.3</td><td>9.0605</td></tr>
+      <tr><td>900</td><td>1.80417</td><td>3856.0</td><td>4397.3</td><td>9.2725</td></tr>
+      <tr><td>1000</td><td>1.95824</td><td>4054.5</td><td>4642.0</td><td>9.4726</td></tr>
+      <tr><td>1100</td><td>2.11226</td><td>4259.4</td><td>4893.1</td><td>9.6624</td></tr>
+      <tr><td>1200</td><td>2.26624</td><td>4470.3</td><td>5150.2</td><td>9.8431</td></tr>
+      <tr><td>1300</td><td>2.42019</td><td>4686.9</td><td>5413.0</td><td>10.0157</td></tr>
+      <tr class="jh-thermo-subhead"><td colSpan="5">P = = 0.40 MPa (143.61°C)</td></tr>
+      <tr><td>Sat.</td><td>0.46242</td><td>2553.1</td><td>2738.1</td><td>6.8955</td></tr>
+      <tr><td>150</td><td>0.47088</td><td>2564.4</td><td>2752.8</td><td>6.9306</td></tr>
+      <tr><td>200</td><td>0.53434</td><td>2647.2</td><td>2860.9</td><td>7.1723</td></tr>
+      <tr><td>250</td><td>0.59520</td><td>2726.4</td><td>2964.5</td><td>7.3804</td></tr>
+      <tr><td>300</td><td>0.65489</td><td>2805.1</td><td>3067.1</td><td>7.5677</td></tr>
+      <tr><td>400</td><td>0.77265</td><td>2964.9</td><td>3273.9</td><td>7.9003</td></tr>
+      <tr><td>500</td><td>0.88936</td><td>3129.8</td><td>3485.5</td><td>8.1933</td></tr>
+      <tr><td>600</td><td>1.00558</td><td>3301.0</td><td>3703.3</td><td>8.4580</td></tr>
+      <tr><td>700</td><td>1.12152</td><td>3479.0</td><td>3927.6</td><td>8.7012</td></tr>
+      <tr><td>800</td><td>1.23730</td><td>3663.9</td><td>4158.9</td><td>8.9274</td></tr>
+      <tr><td>900</td><td>1.35298</td><td>3855.7</td><td>4396.9</td><td>9.1394</td></tr>
+      <tr><td>1000</td><td>1.46859</td><td>4054.3</td><td>4641.7</td><td>9.3396</td></tr>
+      <tr><td>1100</td><td>1.58414</td><td>4259.2</td><td>4892.9</td><td>9.5295</td></tr>
+      <tr><td>1200</td><td>1.69966</td><td>4470.2</td><td>5150.0</td><td>9.7102</td></tr>
+      <tr><td>1300</td><td>1.81516</td><td>4686.7</td><td>5412.8</td><td>9.8828</td></tr>
+      <tr class="jh-thermo-subhead"><td colSpan="5">P = = 0.50 MPa (151.83°C)</td></tr>
+      <tr><td>Sat.</td><td>0.37483</td><td>2560.7</td><td>2748.1</td><td>6.8207</td></tr>
+      <tr><td>200</td><td>0.42503</td><td>2643.3</td><td>2855.8</td><td>7.0610</td></tr>
+      <tr><td>250</td><td>0.47443</td><td>2723.8</td><td>2961.0</td><td>7.2725</td></tr>
+      <tr><td>300</td><td>0.52261</td><td>2803.3</td><td>3064.6</td><td>7.4614</td></tr>
+      <tr><td>350</td><td>0.57015</td><td>2883.0</td><td>3168.1</td><td>7.6346</td></tr>
+      <tr><td>400</td><td>0.61731</td><td>2963.7</td><td>3272.4</td><td>7.7956</td></tr>
+      <tr><td>500</td><td>0.71095</td><td>3129.0</td><td>3484.5</td><td>8.0893</td></tr>
+      <tr><td>600</td><td>0.80409</td><td>3300.4</td><td>3702.5</td><td>8.3544</td></tr>
+      <tr><td>700</td><td>0.89696</td><td>3478.6</td><td>3927.0</td><td>8.5978</td></tr>
+      <tr><td>800</td><td>0.98966</td><td>3663.6</td><td>4158.4</td><td>8.8240</td></tr>
+      <tr><td>900</td><td>1.08227</td><td>3855.4</td><td>4396.6</td><td>9.0362</td></tr>
+      <tr><td>1000</td><td>1.17480</td><td>4054.0</td><td>4641.4</td><td>9.2364</td></tr>
+      <tr><td>1100</td><td>1.26728</td><td>4259.0</td><td>4892.6</td><td>9.4263</td></tr>
+      <tr><td>1200</td><td>1.35972</td><td>4470.0</td><td>5149.8</td><td>9.6071</td></tr>
+      <tr><td>1300</td><td>1.45214</td><td>4686.6</td><td>5412.6</td><td>9.7797</td></tr>
+      <tr class="jh-thermo-subhead"><td colSpan="5">P = = 0.60 MPa (158.83°C)</td></tr>
+      <tr><td>Sat.</td><td>0.31560</td><td>2566.8</td><td>2756.2</td><td>6.7593</td></tr>
+      <tr><td>200</td><td>0.35212</td><td>2639.4</td><td>2850.6</td><td>6.9683</td></tr>
+      <tr><td>250</td><td>0.39390</td><td>2721.2</td><td>2957.6</td><td>7.1833</td></tr>
+      <tr><td>300</td><td>0.43442</td><td>2801.4</td><td>3062.0</td><td>7.3740</td></tr>
+      <tr><td>350</td><td>0.47428</td><td>2881.6</td><td>3166.1</td><td>7.5481</td></tr>
+      <tr><td>400</td><td>0.51374</td><td>2962.5</td><td>3270.8</td><td>7.7097</td></tr>
+      <tr><td>500</td><td>0.59200</td><td>3128.2</td><td>3483.4</td><td>8.0041</td></tr>
+      <tr><td>600</td><td>0.66976</td><td>3299.8</td><td>3701.7</td><td>8.2695</td></tr>
+      <tr><td>700</td><td>0.74725</td><td>3478.1</td><td>3926.4</td><td>8.5132</td></tr>
+      <tr><td>800</td><td>0.82457</td><td>3663.2</td><td>4157.9</td><td>8.7395</td></tr>
+      <tr><td>900</td><td>0.90179</td><td>3855.1</td><td>4396.2</td><td>8.9518</td></tr>
+      <tr><td>1000</td><td>0.97893</td><td>4053.8</td><td>4641.1</td><td>9.1521</td></tr>
+      <tr><td>1100</td><td>1.05603</td><td>4258.8</td><td>4892.4</td><td>9.3420</td></tr>
+      <tr><td>1200</td><td>1.13309</td><td>4469.8</td><td>5149.6</td><td>9.5229</td></tr>
+      <tr><td>1300</td><td>1.21012</td><td>4686.4</td><td>5412.5</td><td>9.6955</td></tr>
+      <tr class="jh-thermo-subhead"><td colSpan="5">P = = 0.80 MPa (170.41°C)</td></tr>
+      <tr><td>Sat.</td><td>0.24035</td><td>2576.0</td><td>2768.3</td><td>6.6616</td></tr>
+      <tr><td>200</td><td>0.26088</td><td>2631.1</td><td>2839.8</td><td>6.8177</td></tr>
+      <tr><td>250</td><td>0.29321</td><td>2715.9</td><td>2950.4</td><td>7.0402</td></tr>
+      <tr><td>300</td><td>0.32416</td><td>2797.5</td><td>3056.9</td><td>7.2345</td></tr>
+      <tr><td>350</td><td>0.35442</td><td>2878.6</td><td>3162.2</td><td>7.4107</td></tr>
+      <tr><td>400</td><td>0.38429</td><td>2960.2</td><td>3267.7</td><td>7.5735</td></tr>
+      <tr><td>500</td><td>0.44332</td><td>3126.6</td><td>3481.3</td><td>7.8692</td></tr>
+      <tr><td>600</td><td>0.50186</td><td>3298.7</td><td>3700.1</td><td>8.1354</td></tr>
+      <tr><td>700</td><td>0.56011</td><td>3477.2</td><td>3925.3</td><td>8.3794</td></tr>
+      <tr><td>800</td><td>0.61820</td><td>3662.5</td><td>4157.0</td><td>8.6061</td></tr>
+      <tr><td>900</td><td>0.67619</td><td>3854.5</td><td>4395.5</td><td>8.8185</td></tr>
+      <tr><td>1000</td><td>0.73411</td><td>4053.3</td><td>4640.5</td><td>9.0189</td></tr>
+      <tr><td>1100</td><td>0.79197</td><td>4258.3</td><td>4891.9</td><td>9.2090</td></tr>
+      <tr><td>1200</td><td>0.84980</td><td>4469.4</td><td>5149.3</td><td>9.3898</td></tr>
+      <tr><td>1300</td><td>0.90761</td><td>4686.1</td><td>5412.2</td><td>9.5625</td></tr>
+      <tr class="jh-thermo-subhead"><td colSpan="5">P = = 1.00 MPa (179.88−C)</td></tr>
+      <tr><td>Sat.</td><td>0.19437</td><td>2582.8</td><td>2777.1</td><td>6.5850</td></tr>
+      <tr><td>200</td><td>0.20602</td><td>2622.3</td><td>2828.3</td><td>6.6956</td></tr>
+      <tr><td>250</td><td>0.23275</td><td>2710.4</td><td>2943.1</td><td>6.9265</td></tr>
+      <tr><td>300</td><td>0.25799</td><td>2793.7</td><td>3051.6</td><td>7.1246</td></tr>
+      <tr><td>350</td><td>0.28250</td><td>2875.7</td><td>3158.2</td><td>7.3029</td></tr>
+      <tr><td>400</td><td>0.30661</td><td>2957.9</td><td>3264.5</td><td>7.4670</td></tr>
+      <tr><td>500</td><td>0.35411</td><td>3125.0</td><td>3479.1</td><td>7.7642</td></tr>
+      <tr><td>600</td><td>0.40111</td><td>3297.5</td><td>3698.6</td><td>8.0311</td></tr>
+      <tr><td>700</td><td>0.44783</td><td>3476.3</td><td>3924.1</td><td>8.2755</td></tr>
+      <tr><td>800</td><td>0.49438</td><td>3661.7</td><td>4156.1</td><td>8.5024</td></tr>
+      <tr><td>900</td><td>0.54083</td><td>3853.9</td><td>4394.8</td><td>8.7150</td></tr>
+      <tr><td>1000</td><td>0.58721</td><td>4052.7</td><td>4640.0</td><td>8.9155</td></tr>
+      <tr><td>1100</td><td>0.63354</td><td>4257.9</td><td>4891.4</td><td>9.1057</td></tr>
+      <tr><td>1200</td><td>0.67983</td><td>4469.0</td><td>5148.9</td><td>9.2866</td></tr>
+      <tr><td>1300</td><td>0.72610</td><td>4685.8</td><td>5411.9</td><td>9.4593</td></tr>
+      <tr class="jh-thermo-subhead"><td colSpan="5">P = = 1.20 MPa (187.96−C)</td></tr>
+      <tr><td>Sat.</td><td>0.16326</td><td>2587.8</td><td>2783.8</td><td>6.5217</td></tr>
+      <tr><td>200</td><td>0.16934</td><td>2612.9</td><td>2816.1</td><td>6.5909</td></tr>
+      <tr><td>250</td><td>0.19241</td><td>2704.7</td><td>2935.6</td><td>6.8313</td></tr>
+      <tr><td>300</td><td>0.21386</td><td>2789.7</td><td>3046.3</td><td>7.0335</td></tr>
+      <tr><td>350</td><td>0.23455</td><td>2872.7</td><td>3154.2</td><td>7.2139</td></tr>
+      <tr><td>400</td><td>0.25482</td><td>2955.5</td><td>3261.3</td><td>7.3793</td></tr>
+      <tr><td>500</td><td>0.29464</td><td>3123.4</td><td>3477.0</td><td>7.6779</td></tr>
+      <tr><td>600</td><td>0.33395</td><td>3296.3</td><td>3697.0</td><td>7.9456</td></tr>
+      <tr><td>700</td><td>0.37297</td><td>3475.3</td><td>3922.9</td><td>8.1904</td></tr>
+      <tr><td>800</td><td>0.41184</td><td>3661.0</td><td>4155.2</td><td>8.4176</td></tr>
+      <tr><td>900</td><td>0.45059</td><td>3853.3</td><td>4394.0</td><td>8.6303</td></tr>
+      <tr><td>1000</td><td>0.48928</td><td>4052.2</td><td>4639.4</td><td>8.8310</td></tr>
+      <tr><td>1100</td><td>0.52792</td><td>4257.5</td><td>4891.0</td><td>9.0212</td></tr>
+      <tr><td>1200</td><td>0.56652</td><td>4468.7</td><td>5148.5</td><td>9.2022</td></tr>
+      <tr><td>1300</td><td>0.60509</td><td>4685.5</td><td>5411.6</td><td>9.3750</td></tr>
+      <tr class="jh-thermo-subhead"><td colSpan="5">P = = 1.40 MPa (195.04−C)</td></tr>
+      <tr><td>Sat.</td><td>0.14078</td><td>2591.8</td><td>2788.9</td><td>6.4675</td></tr>
+      <tr><td>200</td><td>0.14303</td><td>2602.7</td><td>2803.0</td><td>6.4975</td></tr>
+      <tr><td>250</td><td>0.16356</td><td>2698.9</td><td>2927.9</td><td>6.7488</td></tr>
+      <tr><td>300</td><td>0.18233</td><td>2785.7</td><td>3040.9</td><td>6.9553</td></tr>
+      <tr><td>350</td><td>0.20029</td><td>2869.7</td><td>3150.1</td><td>7.1379</td></tr>
+      <tr><td>400</td><td>0.21782</td><td>2953.1</td><td>3258.1</td><td>7.3046</td></tr>
+      <tr><td>500</td><td>0.25216</td><td>3121.8</td><td>3474.8</td><td>7.6047</td></tr>
+      <tr><td>600</td><td>0.28597</td><td>3295.1</td><td>3695.5</td><td>7.8730</td></tr>
+      <tr><td>700</td><td>0.31951</td><td>3474.4</td><td>3921.7</td><td>8.1183</td></tr>
+      <tr><td>800</td><td>0.35288</td><td>3660.3</td><td>4154.3</td><td>8.3458</td></tr>
+      <tr><td>900</td><td>0.38614</td><td>3852.7</td><td>4393.3</td><td>8.5587</td></tr>
+      <tr><td>1000</td><td>0.41933</td><td>4051.7</td><td>4638.8</td><td>8.7595</td></tr>
+      <tr><td>1100</td><td>0.45247</td><td>4257.0</td><td>4890.5</td><td>8.9497</td></tr>
+      <tr><td>1200</td><td>0.48558</td><td>4468.3</td><td>5148.1</td><td>9.1308</td></tr>
+      <tr><td>1300</td><td>0.51866</td><td>4685.1</td><td>5411.3</td><td>9.3036</td></tr>
+      <tr class="jh-thermo-subhead"><td colSpan="5">P = = 1.60 MPa (201.37−C)</td></tr>
+      <tr><td>Sat.</td><td>0.12374</td><td>2594.8</td><td>2792.8</td><td>6.4200</td></tr>
+      <tr><td>225</td><td>0.13293</td><td>2645.1</td><td>2857.8</td><td>6.5537</td></tr>
+      <tr><td>250</td><td>0.14190</td><td>2692.9</td><td>2919.9</td><td>6.6753</td></tr>
+      <tr><td>300</td><td>0.15866</td><td>2781.6</td><td>3035.4</td><td>6.8864</td></tr>
+      <tr><td>350</td><td>0.17459</td><td>2866.6</td><td>3146.0</td><td>7.0713</td></tr>
+      <tr><td>400</td><td>0.19007</td><td>2950.8</td><td>3254.9</td><td>7.2394</td></tr>
+      <tr><td>500</td><td>0.22029</td><td>3120.1</td><td>3472.6</td><td>7.5410</td></tr>
+      <tr><td>600</td><td>0.24999</td><td>3293.9</td><td>3693.9</td><td>7.8101</td></tr>
+      <tr><td>700</td><td>0.27941</td><td>3473.5</td><td>3920.5</td><td>8.0558</td></tr>
+      <tr><td>800</td><td>0.30865</td><td>3659.5</td><td>4153.4</td><td>8.2834</td></tr>
+      <tr><td>900</td><td>0.33780</td><td>3852.1</td><td>4392.6</td><td>8.4965</td></tr>
+      <tr><td>1000</td><td>0.36687</td><td>4051.2</td><td>4638.2</td><td>8.6974</td></tr>
+      <tr><td>1100</td><td>0.39589</td><td>4256.6</td><td>4890.0</td><td>8.8878</td></tr>
+      <tr><td>1200</td><td>0.42488</td><td>4467.9</td><td>5147.7</td><td>9.0689</td></tr>
+      <tr><td>1300</td><td>0.45383</td><td>4684.8</td><td>5410.9</td><td>9.2418</td></tr>
+      <tr class="jh-thermo-subhead"><td colSpan="5">P = = 1.80 MPa (207.11−C)</td></tr>
+      <tr><td>Sat.</td><td>0.11037</td><td>2597.3</td><td>2795.9</td><td>6.3775</td></tr>
+      <tr><td>225</td><td>0.11678</td><td>2637.0</td><td>2847.2</td><td>6.4825</td></tr>
+      <tr><td>250</td><td>0.12502</td><td>2686.7</td><td>2911.7</td><td>6.6088</td></tr>
+      <tr><td>300</td><td>0.14025</td><td>2777.4</td><td>3029.9</td><td>6.8246</td></tr>
+      <tr><td>350</td><td>0.15460</td><td>2863.6</td><td>3141.9</td><td>7.0120</td></tr>
+      <tr><td>400</td><td>0.16849</td><td>2948.3</td><td>3251.6</td><td>7.1814</td></tr>
+      <tr><td>500</td><td>0.19551</td><td>3118.5</td><td>3470.4</td><td>7.4845</td></tr>
+      <tr><td>600</td><td>0.22200</td><td>3292.7</td><td>3692.3</td><td>7.7543</td></tr>
+      <tr><td>700</td><td>0.24822</td><td>3472.6</td><td>3919.4</td><td>8.0005</td></tr>
+      <tr><td>800</td><td>0.27426</td><td>3658.8</td><td>4152.4</td><td>8.2284</td></tr>
+      <tr><td>900</td><td>0.30020</td><td>3851.5</td><td>4391.9</td><td>8.4417</td></tr>
+      <tr><td>1000</td><td>0.32606</td><td>4050.7</td><td>4637.6</td><td>8.6427</td></tr>
+      <tr><td>1100</td><td>0.35188</td><td>4256.2</td><td>4889.6</td><td>8.8331</td></tr>
+      <tr><td>1200</td><td>0.37766</td><td>4467.6</td><td>5147.3</td><td>9.0143</td></tr>
+      <tr><td>1300</td><td>0.40341</td><td>4684.5</td><td>5410.6</td><td>9.1872</td></tr>
+      <tr class="jh-thermo-subhead"><td colSpan="5">P = = 2.00 MPa (212.38−C)</td></tr>
+      <tr><td>Sat.</td><td>0.09959</td><td>2599.1</td><td>2798.3</td><td>6.3390</td></tr>
+      <tr><td>225</td><td>0.10381</td><td>2628.5</td><td>2836.1</td><td>6.4160</td></tr>
+      <tr><td>250</td><td>0.11150</td><td>2680.3</td><td>2903.3</td><td>6.5475</td></tr>
+      <tr><td>300</td><td>0.12551</td><td>2773.2</td><td>3024.2</td><td>6.7684</td></tr>
+      <tr><td>350</td><td>0.13860</td><td>2860.5</td><td>3137.7</td><td>6.9583</td></tr>
+      <tr><td>400</td><td>0.15122</td><td>2945.9</td><td>3248.4</td><td>7.1292</td></tr>
+      <tr><td>500</td><td>0.17568</td><td>3116.9</td><td>3468.3</td><td>7.4337</td></tr>
+      <tr><td>600</td><td>0.19962</td><td>3291.5</td><td>3690.7</td><td>7.7043</td></tr>
+      <tr><td>700</td><td>0.22326</td><td>3471.7</td><td>3918.2</td><td>7.9509</td></tr>
+      <tr><td>800</td><td>0.24674</td><td>3658.0</td><td>4151.5</td><td>8.1791</td></tr>
+      <tr><td>900</td><td>0.27012</td><td>3850.9</td><td>4391.1</td><td>8.3925</td></tr>
+      <tr><td>1000</td><td>0.29342</td><td>4050.2</td><td>4637.1</td><td>8.5936</td></tr>
+      <tr><td>1100</td><td>0.31667</td><td>4255.7</td><td>4889.1</td><td>8.7842</td></tr>
+      <tr><td>1200</td><td>0.33989</td><td>4467.2</td><td>5147.0</td><td>8.9654</td></tr>
+      <tr><td>1300</td><td>0.36308</td><td>4684.2</td><td>5410.3</td><td>9.1384</td></tr>
+      <tr class="jh-thermo-subhead"><td colSpan="5">P = = 2.50 MPa (223.95−C)</td></tr>
+      <tr><td>Sat.</td><td>0.07995</td><td>2602.1</td><td>2801.9</td><td>6.2558</td></tr>
+      <tr><td>225</td><td>0.08026</td><td>2604.8</td><td>2805.5</td><td>6.2629</td></tr>
+      <tr><td>250</td><td>0.08705</td><td>2663.3</td><td>2880.9</td><td>6.4107</td></tr>
+      <tr><td>300</td><td>0.09894</td><td>2762.2</td><td>3009.6</td><td>6.6459</td></tr>
+      <tr><td>350</td><td>0.10979</td><td>2852.5</td><td>3127.0</td><td>6.8424</td></tr>
+      <tr><td>400</td><td>0.12012</td><td>2939.8</td><td>3240.1</td><td>7.0170</td></tr>
+      <tr><td>450</td><td>0.13015</td><td>3026.2</td><td>3351.6</td><td>7.1768</td></tr>
+      <tr><td>500</td><td>0.13999</td><td>3112.8</td><td>3462.8</td><td>7.3254</td></tr>
+      <tr><td>600</td><td>0.15931</td><td>3288.5</td><td>3686.8</td><td>7.5979</td></tr>
+      <tr><td>700</td><td>0.17835</td><td>3469.3</td><td>3915.2</td><td>7.8455</td></tr>
+      <tr><td>800</td><td>0.19722</td><td>3656.2</td><td>4149.2</td><td>8.0744</td></tr>
+      <tr><td>900</td><td>0.21597</td><td>3849.4</td><td>4389.3</td><td>8.2882</td></tr>
+      <tr><td>1000</td><td>0.23466</td><td>4049.0</td><td>4635.6</td><td>8.4897</td></tr>
+      <tr><td>1100</td><td>0.25330</td><td>4254.7</td><td>4887.9</td><td>8.6804</td></tr>
+      <tr><td>1200</td><td>0.27190</td><td>4466.3</td><td>5146.0</td><td>8.8618</td></tr>
+      <tr><td>1300</td><td>0.29048</td><td>4683.4</td><td>5409.5</td><td>9.0349</td></tr>
+      <tr class="jh-thermo-subhead"><td colSpan="5">P = = 3.00 MPa (233.85−C)</td></tr>
+      <tr><td>Sat.</td><td>0.06667</td><td>2603.2</td><td>2803.2</td><td>6.1856</td></tr>
+      <tr><td>250</td><td>0.07063</td><td>2644.7</td><td>2856.5</td><td>6.2893</td></tr>
+      <tr><td>300</td><td>0.08118</td><td>2750.8</td><td>2994.3</td><td>6.5412</td></tr>
+      <tr><td>350</td><td>0.09056</td><td>2844.4</td><td>3116.1</td><td>6.7450</td></tr>
+      <tr><td>400</td><td>0.09938</td><td>2933.6</td><td>3231.7</td><td>6.9235</td></tr>
+      <tr><td>450</td><td>0.10789</td><td>3021.2</td><td>3344.9</td><td>7.0856</td></tr>
+      <tr><td>500</td><td>0.11620</td><td>3108.6</td><td>3457.2</td><td>7.2359</td></tr>
+      <tr><td>600</td><td>0.13245</td><td>3285.5</td><td>3682.8</td><td>7.5103</td></tr>
+      <tr><td>700</td><td>0.14841</td><td>3467.0</td><td>3912.2</td><td>7.7590</td></tr>
+      <tr><td>800</td><td>0.16420</td><td>3654.3</td><td>4146.9</td><td>7.9885</td></tr>
+      <tr><td>900</td><td>0.17988</td><td>3847.9</td><td>4387.5</td><td>8.2028</td></tr>
+      <tr><td>1000</td><td>0.19549</td><td>4047.7</td><td>4634.2</td><td>8.4045</td></tr>
+      <tr><td>1100</td><td>0.21105</td><td>4253.6</td><td>4886.7</td><td>8.5955</td></tr>
+      <tr><td>1200</td><td>0.22658</td><td>4465.3</td><td>5145.1</td><td>8.7771</td></tr>
+      <tr><td>1300</td><td>0.24207</td><td>4682.6</td><td>5408.8</td><td>8.9502</td></tr>
+      <tr class="jh-thermo-subhead"><td colSpan="5">P = = 3.50 MPa (242.56−C)</td></tr>
+      <tr><td>Sat.</td><td>0.05706</td><td>2603.0</td><td>2802.7</td><td>6.1244</td></tr>
+      <tr><td>250</td><td>0.05876</td><td>2624.0</td><td>2829.7</td><td>6.1764</td></tr>
+      <tr><td>300</td><td>0.06845</td><td>2738.8</td><td>2978.4</td><td>6.4484</td></tr>
+      <tr><td>350</td><td>0.07680</td><td>2836.0</td><td>3104.9</td><td>6.6601</td></tr>
+      <tr><td>400</td><td>0.08456</td><td>2927.2</td><td>3223.2</td><td>6.8428</td></tr>
+      <tr><td>450</td><td>0.09198</td><td>3016.1</td><td>3338.1</td><td>7.0074</td></tr>
+      <tr><td>500</td><td>0.09919</td><td>3104.5</td><td>3451.7</td><td>7.1593</td></tr>
+      <tr><td>600</td><td>0.11325</td><td>3282.5</td><td>3678.9</td><td>7.4357</td></tr>
+      <tr><td>700</td><td>0.12702</td><td>3464.7</td><td>3909.3</td><td>7.6855</td></tr>
+      <tr><td>800</td><td>0.14061</td><td>3652.5</td><td>4144.6</td><td>7.9156</td></tr>
+      <tr><td>900</td><td>0.15410</td><td>3846.4</td><td>4385.7</td><td>8.1304</td></tr>
+      <tr><td>1000</td><td>0.16751</td><td>4046.4</td><td>4632.7</td><td>8.3324</td></tr>
+      <tr><td>1100</td><td>0.18087</td><td>4252.5</td><td>4885.6</td><td>8.5236</td></tr>
+      <tr><td>1200</td><td>0.19420</td><td>4464.4</td><td>5144.1</td><td>8.7053</td></tr>
+      <tr><td>1300</td><td>0.20750</td><td>4681.8</td><td>5408.0</td><td>8.8786</td></tr>
+      <tr class="jh-thermo-subhead"><td colSpan="5">P = = 4.0 MPa (250.35−C)</td></tr>
+      <tr><td>Sat.</td><td>0.04978</td><td>2601.7</td><td>2800.8</td><td>6.0696</td></tr>
+      <tr><td>275</td><td>0.05461</td><td>2668.9</td><td>2887.3</td><td>6.2312</td></tr>
+      <tr><td>300</td><td>0.05887</td><td>2726.2</td><td>2961.7</td><td>6.3639</td></tr>
+      <tr><td>350</td><td>0.06647</td><td>2827.4</td><td>3093.3</td><td>6.5843</td></tr>
+      <tr><td>400</td><td>0.07343</td><td>2920.8</td><td>3214.5</td><td>6.7714</td></tr>
+      <tr><td>450</td><td>0.08004</td><td>3011.0</td><td>3331.2</td><td>6.9386</td></tr>
+      <tr><td>500</td><td>0.08644</td><td>3100.3</td><td>3446.0</td><td>7.0922</td></tr>
+      <tr><td>600</td><td>0.09886</td><td>3279.4</td><td>3674.9</td><td>7.3706</td></tr>
+      <tr><td>700</td><td>0.11098</td><td>3462.4</td><td>3906.3</td><td>7.6214</td></tr>
+      <tr><td>800</td><td>0.12292</td><td>3650.6</td><td>4142.3</td><td>7.8523</td></tr>
+      <tr><td>900</td><td>0.13476</td><td>3844.8</td><td>4383.9</td><td>8.0675</td></tr>
+      <tr><td>1000</td><td>0.14653</td><td>4045.1</td><td>4631.2</td><td>8.2698</td></tr>
+      <tr><td>1100</td><td>0.15824</td><td>4251.4</td><td>4884.4</td><td>8.4612</td></tr>
+      <tr><td>1200</td><td>0.16992</td><td>4463.5</td><td>5143.2</td><td>8.6430</td></tr>
+      <tr><td>1300</td><td>0.18157</td><td>4680.9</td><td>5407.2</td><td>8.8164</td></tr>
+      <tr class="jh-thermo-subhead"><td colSpan="5">P = = 4.5 MPa (257.44−C)</td></tr>
+      <tr><td>Sat.</td><td>0.04406</td><td>2599.7</td><td>2798.0</td><td>6.0198</td></tr>
+      <tr><td>275</td><td>0.04733</td><td>2651.4</td><td>2864.4</td><td>6.1429</td></tr>
+      <tr><td>300</td><td>0.05138</td><td>2713.0</td><td>2944.2</td><td>6.2854</td></tr>
+      <tr><td>350</td><td>0.05842</td><td>2818.6</td><td>3081.5</td><td>6.5153</td></tr>
+      <tr><td>400</td><td>0.06477</td><td>2914.2</td><td>3205.7</td><td>6.7071</td></tr>
+      <tr><td>450</td><td>0.07076</td><td>3005.8</td><td>3324.2</td><td>6.8770</td></tr>
+      <tr><td>500</td><td>0.07652</td><td>3096.0</td><td>3440.4</td><td>7.0323</td></tr>
+      <tr><td>600</td><td>0.08766</td><td>3276.4</td><td>3670.9</td><td>7.3127</td></tr>
+      <tr><td>700</td><td>0.09850</td><td>3460.0</td><td>3903.3</td><td>7.5647</td></tr>
+      <tr><td>800</td><td>0.10916</td><td>3648.8</td><td>4140.0</td><td>7.7962</td></tr>
+      <tr><td>900</td><td>0.11972</td><td>3843.3</td><td>4382.1</td><td>8.0118</td></tr>
+      <tr><td>1000</td><td>0.13020</td><td>4043.9</td><td>4629.8</td><td>8.2144</td></tr>
+      <tr><td>1100</td><td>0.14064</td><td>4250.4</td><td>4883.2</td><td>8.4060</td></tr>
+      <tr><td>1200</td><td>0.15103</td><td>4462.6</td><td>5142.2</td><td>8.5880</td></tr>
+      <tr><td>1300</td><td>0.16140</td><td>4680.1</td><td>5406.5</td><td>8.7616</td></tr>
+      <tr class="jh-thermo-subhead"><td colSpan="5">P = = 5.0 MPa (263.94−C)</td></tr>
+      <tr><td>Sat.</td><td>0.03945</td><td>2597.0</td><td>2794.2</td><td>5.9737</td></tr>
+      <tr><td>275</td><td>0.04144</td><td>2632.3</td><td>2839.5</td><td>6.0571</td></tr>
+      <tr><td>300</td><td>0.04535</td><td>2699.0</td><td>2925.7</td><td>6.2111</td></tr>
+      <tr><td>350</td><td>0.05197</td><td>2809.5</td><td>3069.3</td><td>6.4516</td></tr>
+      <tr><td>400</td><td>0.05784</td><td>2907.5</td><td>3196.7</td><td>6.6483</td></tr>
+      <tr><td>450</td><td>0.06332</td><td>3000.6</td><td>3317.2</td><td>6.8210</td></tr>
+      <tr><td>500</td><td>0.06858</td><td>3091.8</td><td>3434.7</td><td>6.9781</td></tr>
+      <tr><td>600</td><td>0.07870</td><td>3273.3</td><td>3666.9</td><td>7.2605</td></tr>
+      <tr><td>700</td><td>0.08852</td><td>3457.7</td><td>3900.3</td><td>7.5136</td></tr>
+      <tr><td>800</td><td>0.09816</td><td>3646.9</td><td>4137.7</td><td>7.7458</td></tr>
+      <tr><td>900</td><td>0.10769</td><td>3841.8</td><td>4380.2</td><td>7.9619</td></tr>
+      <tr><td>1000</td><td>0.11715</td><td>4042.6</td><td>4628.3</td><td>8.1648</td></tr>
+      <tr><td>1100</td><td>0.12655</td><td>4249.3</td><td>4882.1</td><td>8.3566</td></tr>
+      <tr><td>1200</td><td>0.13592</td><td>4461.6</td><td>5141.3</td><td>8.5388</td></tr>
+      <tr><td>1300</td><td>0.14527</td><td>4679.3</td><td>5405.7</td><td>8.7124</td></tr>
+      <tr class="jh-thermo-subhead"><td colSpan="5">P = = 6.0 MPa (275.59−C)</td></tr>
+      <tr><td>Sat.</td><td>0.03245</td><td>2589.9</td><td>2784.6</td><td>5.8902</td></tr>
+      <tr><td>300</td><td>0.03619</td><td>2668.4</td><td>2885.6</td><td>6.0703</td></tr>
+      <tr><td>350</td><td>0.04225</td><td>2790.4</td><td>3043.9</td><td>6.3357</td></tr>
+      <tr><td>400</td><td>0.04742</td><td>2893.7</td><td>3178.3</td><td>6.5432</td></tr>
+      <tr><td>450</td><td>0.05217</td><td>2989.9</td><td>3302.9</td><td>6.7219</td></tr>
+      <tr><td>500</td><td>0.05667</td><td>3083.1</td><td>3423.1</td><td>6.8826</td></tr>
+      <tr><td>550</td><td>0.06102</td><td>3175.2</td><td>3541.3</td><td>7.0308</td></tr>
+      <tr><td>600</td><td>0.06527</td><td>3267.2</td><td>3658.8</td><td>7.1693</td></tr>
+      <tr><td>700</td><td>0.07355</td><td>3453.0</td><td>3894.3</td><td>7.4247</td></tr>
+      <tr><td>800</td><td>0.08165</td><td>3643.2</td><td>4133.1</td><td>7.6582</td></tr>
+      <tr><td>900</td><td>0.08964</td><td>3838.8</td><td>4376.6</td><td>7.8751</td></tr>
+      <tr><td>1000</td><td>0.09756</td><td>4040.1</td><td>4625.4</td><td>8.0786</td></tr>
+      <tr><td>1100</td><td>0.10543</td><td>4247.1</td><td>4879.7</td><td>8.2709</td></tr>
+      <tr><td>1200</td><td>0.11326</td><td>4459.8</td><td>5139.4</td><td>8.4534</td></tr>
+      <tr><td>1300</td><td>0.12107</td><td>4677.7</td><td>5404.1</td><td>8.6273</td></tr>
+      <tr class="jh-thermo-subhead"><td colSpan="5">P = = 7.0 MPa (285.83−C)</td></tr>
+      <tr><td>Sat.</td><td>0.027378</td><td>2581.0</td><td>2772.6</td><td>5.8148</td></tr>
+      <tr><td>300</td><td>0.029492</td><td>2633.5</td><td>2839.9</td><td>5.9337</td></tr>
+      <tr><td>350</td><td>0.035262</td><td>2770.1</td><td>3016.9</td><td>6.2305</td></tr>
+      <tr><td>400</td><td>0.039958</td><td>2879.5</td><td>3159.2</td><td>6.4502</td></tr>
+      <tr><td>450</td><td>0.044187</td><td>2979.0</td><td>3288.3</td><td>6.6353</td></tr>
+      <tr><td>500</td><td>0.048157</td><td>3074.3</td><td>3411.4</td><td>6.8000</td></tr>
+      <tr><td>550</td><td>0.051966</td><td>3167.9</td><td>3531.6</td><td>6.9507</td></tr>
+      <tr><td>600</td><td>0.055665</td><td>3261.0</td><td>3650.6</td><td>7.0910</td></tr>
+      <tr><td>700</td><td>0.062850</td><td>3448.3</td><td>3888.3</td><td>7.3487</td></tr>
+      <tr><td>800</td><td>0.069856</td><td>3639.5</td><td>4128.5</td><td>7.5836</td></tr>
+      <tr><td>900</td><td>0.076750</td><td>3835.7</td><td>4373.0</td><td>7.8014</td></tr>
+      <tr><td>1000</td><td>0.083571</td><td>4037.5</td><td>4622.5</td><td>8.0055</td></tr>
+      <tr><td>1100</td><td>0.090341</td><td>4245.0</td><td>4877.4</td><td>8.1982</td></tr>
+      <tr><td>1200</td><td>0.097075</td><td>4457.9</td><td>5137.4</td><td>8.3810</td></tr>
+      <tr><td>1300</td><td>0.103781</td><td>4676.1</td><td>5402.6</td><td>8.5551</td></tr>
+      <tr class="jh-thermo-subhead"><td colSpan="5">P = = 8.0 MPa (295.01−C)</td></tr>
+      <tr><td>Sat.</td><td>0.023525</td><td>2570.5</td><td>2758.7</td><td>5.7450</td></tr>
+      <tr><td>300</td><td>0.024279</td><td>2592.3</td><td>2786.5</td><td>5.7937</td></tr>
+      <tr><td>350</td><td>0.029975</td><td>2748.3</td><td>2988.1</td><td>6.1321</td></tr>
+      <tr><td>400</td><td>0.034344</td><td>2864.6</td><td>3139.4</td><td>6.3658</td></tr>
+      <tr><td>450</td><td>0.038194</td><td>2967.8</td><td>3273.3</td><td>6.5579</td></tr>
+      <tr><td>500</td><td>0.041767</td><td>3065.4</td><td>3399.5</td><td>6.7266</td></tr>
+      <tr><td>550</td><td>0.045172</td><td>3160.5</td><td>3521.8</td><td>6.8800</td></tr>
+      <tr><td>600</td><td>0.048463</td><td>3254.7</td><td>3642.4</td><td>7.0221</td></tr>
+      <tr><td>700</td><td>0.054829</td><td>3443.6</td><td>3882.2</td><td>7.2822</td></tr>
+      <tr><td>800</td><td>0.061011</td><td>3635.7</td><td>4123.8</td><td>7.5185</td></tr>
+      <tr><td>900</td><td>0.067082</td><td>3832.7</td><td>4369.3</td><td>7.7372</td></tr>
+      <tr><td>1000</td><td>0.073079</td><td>4035.0</td><td>4619.6</td><td>7.9419</td></tr>
+      <tr><td>1100</td><td>0.079025</td><td>4242.8</td><td>4875.0</td><td>8.1350</td></tr>
+      <tr><td>1200</td><td>0.084934</td><td>4456.1</td><td>5135.5</td><td>8.3181</td></tr>
+      <tr><td>1300</td><td>0.090817</td><td>4674.5</td><td>5401.0</td><td>8.4925</td></tr>
+      <tr class="jh-thermo-subhead"><td colSpan="5">P = = 9.0 MPa (303.35−C)</td></tr>
+      <tr><td>Sat.</td><td>0.020489</td><td>2558.5</td><td>2742.9</td><td>5.6791</td></tr>
+      <tr><td>325</td><td>0.023284</td><td>2647.6</td><td>2857.1</td><td>5.8738</td></tr>
+      <tr><td>350</td><td>0.025816</td><td>2725.0</td><td>2957.3</td><td>6.0380</td></tr>
+      <tr><td>400</td><td>0.029960</td><td>2849.2</td><td>3118.8</td><td>6.2876</td></tr>
+      <tr><td>450</td><td>0.033524</td><td>2956.3</td><td>3258.0</td><td>6.4872</td></tr>
+      <tr><td>500</td><td>0.036793</td><td>3056.3</td><td>3387.4</td><td>6.6603</td></tr>
+      <tr><td>550</td><td>0.039885</td><td>3153.0</td><td>3512.0</td><td>6.8164</td></tr>
+      <tr><td>600</td><td>0.042861</td><td>3248.4</td><td>3634.1</td><td>6.9605</td></tr>
+      <tr><td>650</td><td>0.045755</td><td>3343.4</td><td>3755.2</td><td>7.0954</td></tr>
+      <tr><td>700</td><td>0.048589</td><td>3438.8</td><td>3876.1</td><td>7.2229</td></tr>
+      <tr><td>800</td><td>0.054132</td><td>3632.0</td><td>4119.2</td><td>7.4606</td></tr>
+      <tr><td>900</td><td>0.059562</td><td>3829.6</td><td>4365.7</td><td>7.6802</td></tr>
+      <tr><td>1000</td><td>0.064919</td><td>4032.4</td><td>4616.7</td><td>7.8855</td></tr>
+      <tr><td>1100</td><td>0.070224</td><td>4240.7</td><td>4872.7</td><td>8.0791</td></tr>
+      <tr><td>1200</td><td>0.075492</td><td>4454.2</td><td>5133.6</td><td>8.2625</td></tr>
+      <tr><td>1300</td><td>0.080733</td><td>4672.9</td><td>5399.5</td><td>8.4371</td></tr>
+      <tr class="jh-thermo-subhead"><td colSpan="5">P = = 10.0 MPa (311.00−C)</td></tr>
+      <tr><td>Sat.</td><td>0.018028</td><td>2545.2</td><td>2725.5</td><td>5.6159</td></tr>
+      <tr><td>325</td><td>0.019877</td><td>2611.6</td><td>2810.3</td><td>5.7596</td></tr>
+      <tr><td>350</td><td>0.022440</td><td>2699.6</td><td>2924.0</td><td>5.9460</td></tr>
+      <tr><td>400</td><td>0.026436</td><td>2833.1</td><td>3097.5</td><td>6.2141</td></tr>
+      <tr><td>450</td><td>0.029782</td><td>2944.5</td><td>3242.4</td><td>6.4219</td></tr>
+      <tr><td>500</td><td>0.032811</td><td>3047.0</td><td>3375.1</td><td>6.5995</td></tr>
+      <tr><td>550</td><td>0.035655</td><td>3145.4</td><td>3502.0</td><td>6.7585</td></tr>
+      <tr><td>600</td><td>0.038378</td><td>3242.0</td><td>3625.8</td><td>6.9045</td></tr>
+      <tr><td>650</td><td>0.041018</td><td>3338.0</td><td>3748.1</td><td>7.0408</td></tr>
+      <tr><td>700</td><td>0.043597</td><td>3434.0</td><td>3870.0</td><td>7.1693</td></tr>
+      <tr><td>800</td><td>0.048629</td><td>3628.2</td><td>4114.5</td><td>7.4085</td></tr>
+      <tr><td>900</td><td>0.053547</td><td>3826.5</td><td>4362.0</td><td>7.6290</td></tr>
+      <tr><td>1000</td><td>0.058391</td><td>4029.9</td><td>4613.8</td><td>7.8349</td></tr>
+      <tr><td>1100</td><td>0.063183</td><td>4238.5</td><td>4870.3</td><td>8.0289</td></tr>
+      <tr><td>1200</td><td>0.067938</td><td>4452.4</td><td>5131.7</td><td>8.2126</td></tr>
+      <tr><td>1300</td><td>0.072667</td><td>4671.3</td><td>5398.0</td><td>8.3874</td></tr>
+      <tr class="jh-thermo-subhead"><td colSpan="5">P = = 12.5 MPa (327.81−C)</td></tr>
+      <tr><td>Sat.</td><td>0.013496</td><td>2505.6</td><td>2674.3</td><td>5.4638</td></tr>
+      <tr><td>350</td><td>0.016138</td><td>2624.9</td><td>2826.6</td><td>5.7130</td></tr>
+      <tr><td>400</td><td>0.020030</td><td>2789.6</td><td>3040.0</td><td>6.0433</td></tr>
+      <tr><td>450</td><td>0.023019</td><td>2913.7</td><td>3201.5</td><td>6.2749</td></tr>
+      <tr><td>500</td><td>0.025630</td><td>3023.2</td><td>3343.6</td><td>6.4651</td></tr>
+      <tr><td>550</td><td>0.028033</td><td>3126.1</td><td>3476.5</td><td>6.6317</td></tr>
+      <tr><td>600</td><td>0.030306</td><td>3225.8</td><td>3604.6</td><td>6.7828</td></tr>
+      <tr><td>650</td><td>0.032491</td><td>3324.1</td><td>3730.2</td><td>6.9227</td></tr>
+      <tr><td>700</td><td>0.034612</td><td>3422.0</td><td>3854.6</td><td>7.0540</td></tr>
+      <tr><td>800</td><td>0.038724</td><td>3618.8</td><td>4102.8</td><td>7.2967</td></tr>
+      <tr><td>900</td><td>0.042720</td><td>3818.9</td><td>4352.9</td><td>7.5195</td></tr>
+      <tr><td>1000</td><td>0.046641</td><td>4023.5</td><td>4606.5</td><td>7.7269</td></tr>
+      <tr><td>1100</td><td>0.050510</td><td>4233.1</td><td>4864.5</td><td>7.9220</td></tr>
+      <tr><td>1200</td><td>0.054342</td><td>4447.7</td><td>5127.0</td><td>8.1065</td></tr>
+      <tr><td>1300</td><td>0.058147</td><td>4667.3</td><td>5394.1</td><td>8.2819</td></tr>
+      <tr class="jh-thermo-subhead"><td colSpan="5">P = = 15.0 MPa (342.16−C)</td></tr>
+      <tr><td>Sat.</td><td>0.010341</td><td>2455.7</td><td>2610.8</td><td>5.3108</td></tr>
+      <tr><td>350</td><td>0.011481</td><td>2520.9</td><td>2693.1</td><td>5.4438</td></tr>
+      <tr><td>400</td><td>0.015671</td><td>2740.6</td><td>2975.7</td><td>5.8819</td></tr>
+      <tr><td>450</td><td>0.018477</td><td>2880.8</td><td>3157.9</td><td>6.1434</td></tr>
+      <tr><td>500</td><td>0.020828</td><td>2998.4</td><td>3310.8</td><td>6.3480</td></tr>
+      <tr><td>550</td><td>0.022945</td><td>3106.2</td><td>3450.4</td><td>6.5230</td></tr>
+      <tr><td>600</td><td>0.024921</td><td>3209.3</td><td>3583.1</td><td>6.6796</td></tr>
+      <tr><td>650</td><td>0.026804</td><td>3310.1</td><td>3712.1</td><td>6.8233</td></tr>
+      <tr><td>700</td><td>0.028621</td><td>3409.8</td><td>3839.1</td><td>6.9573</td></tr>
+      <tr><td>800</td><td>0.032121</td><td>3609.3</td><td>4091.1</td><td>7.2037</td></tr>
+      <tr><td>900</td><td>0.035503</td><td>3811.2</td><td>4343.7</td><td>7.4288</td></tr>
+      <tr><td>1000</td><td>0.038808</td><td>4017.1</td><td>4599.2</td><td>7.6378</td></tr>
+      <tr><td>1100</td><td>0.042062</td><td>4227.7</td><td>4858.6</td><td>7.8339</td></tr>
+      <tr><td>1200</td><td>0.045279</td><td>4443.1</td><td>5122.3</td><td>8.0192</td></tr>
+      <tr><td>1300</td><td>0.048469</td><td>4663.3</td><td>5390.3</td><td>8.1952</td></tr>
+      <tr class="jh-thermo-subhead"><td colSpan="5">P = = 17.5 MPa (354.67−C)</td></tr>
+      <tr><td>Sat.</td><td>0.007932</td><td>2390.7</td><td>2529.5</td><td>5.1435</td></tr>
+      <tr><td>400</td><td>0.012463</td><td>2684.3</td><td>2902.4</td><td>5.7211</td></tr>
+      <tr><td>450</td><td>0.015204</td><td>2845.4</td><td>3111.4</td><td>6.0212</td></tr>
+      <tr><td>500</td><td>0.017385</td><td>2972.4</td><td>3276.7</td><td>6.2424</td></tr>
+      <tr><td>550</td><td>0.019305</td><td>3085.8</td><td>3423.6</td><td>6.4266</td></tr>
+      <tr><td>600</td><td>0.021073</td><td>3192.5</td><td>3561.3</td><td>6.5890</td></tr>
+      <tr><td>650</td><td>0.022742</td><td>3295.8</td><td>3693.8</td><td>6.7366</td></tr>
+      <tr><td>700</td><td>0.024342</td><td>3397.5</td><td>3823.5</td><td>6.8735</td></tr>
+      <tr><td>800</td><td>0.027405</td><td>3599.7</td><td>4079.3</td><td>7.1237</td></tr>
+      <tr><td>900</td><td>0.030348</td><td>3803.5</td><td>4334.6</td><td>7.3511</td></tr>
+      <tr><td>1000</td><td>0.033215</td><td>4010.7</td><td>4592.0</td><td>7.5616</td></tr>
+      <tr><td>1100</td><td>0.036029</td><td>4222.3</td><td>4852.8</td><td>7.7588</td></tr>
+      <tr><td>1200</td><td>0.038806</td><td>4438.5</td><td>5117.6</td><td>7.9449</td></tr>
+      <tr><td>1300</td><td>0.041556</td><td>4659.2</td><td>5386.5</td><td>8.1215</td></tr>
+      <tr class="jh-thermo-subhead"><td colSpan="5">P = = 20.0 MPa (365.75−C)</td></tr>
+      <tr><td>Sat.</td><td>0.005862</td><td>2294.8</td><td>2412.1</td><td>4.9310</td></tr>
+      <tr><td>400</td><td>0.009950</td><td>2617.9</td><td>2816.9</td><td>5.5526</td></tr>
+      <tr><td>450</td><td>0.012721</td><td>2807.3</td><td>3061.7</td><td>5.9043</td></tr>
+      <tr><td>500</td><td>0.014793</td><td>2945.3</td><td>3241.2</td><td>6.1446</td></tr>
+      <tr><td>550</td><td>0.016571</td><td>3064.7</td><td>3396.2</td><td>6.3390</td></tr>
+      <tr><td>600</td><td>0.018185</td><td>3175.3</td><td>3539.0</td><td>6.5075</td></tr>
+      <tr><td>650</td><td>0.019695</td><td>3281.4</td><td>3675.3</td><td>6.6593</td></tr>
+      <tr><td>700</td><td>0.021134</td><td>3385.1</td><td>3807.8</td><td>6.7991</td></tr>
+      <tr><td>800</td><td>0.023870</td><td>3590.1</td><td>4067.5</td><td>7.0531</td></tr>
+      <tr><td>900</td><td>0.026484</td><td>3795.7</td><td>4325.4</td><td>7.2829</td></tr>
+      <tr><td>1000</td><td>0.029020</td><td>4004.3</td><td>4584.7</td><td>7.4950</td></tr>
+      <tr><td>1100</td><td>0.031504</td><td>4216.9</td><td>4847.0</td><td>7.6933</td></tr>
+      <tr><td>1200</td><td>0.033952</td><td>4433.8</td><td>5112.9</td><td>7.8802</td></tr>
+      <tr><td>1300</td><td>0.036371</td><td>4655.2</td><td>5382.7</td><td>8.0574</td></tr>
+      <tr class="jh-thermo-subhead"><td colSpan="5">P = = 25.0 MPa</td></tr>
+      <tr><td>375</td><td>0.001978</td><td>1799.9</td><td>1849.4</td><td>4.0345</td></tr>
+      <tr><td>400</td><td>0.006005</td><td>2428.5</td><td>2578.7</td><td>5.1400</td></tr>
+      <tr><td>425</td><td>0.007886</td><td>2607.8</td><td>2805.0</td><td>5.4708</td></tr>
+      <tr><td>450</td><td>0.009176</td><td>2721.2</td><td>2950.6</td><td>5.6759</td></tr>
+      <tr><td>500</td><td>0.011143</td><td>2887.3</td><td>3165.9</td><td>5.9643</td></tr>
+      <tr><td>550</td><td>0.012736</td><td>3020.8</td><td>3339.2</td><td>6.1816</td></tr>
+      <tr><td>600</td><td>0.014140</td><td>3140.0</td><td>3493.5</td><td>6.3637</td></tr>
+      <tr><td>650</td><td>0.015430</td><td>3251.9</td><td>3637.7</td><td>6.5243</td></tr>
+      <tr><td>700</td><td>0.016643</td><td>3359.9</td><td>3776.0</td><td>6.6702</td></tr>
+      <tr><td>800</td><td>0.018922</td><td>3570.7</td><td>4043.8</td><td>6.9322</td></tr>
+      <tr><td>900</td><td>0.021075</td><td>3780.2</td><td>4307.1</td><td>7.1668</td></tr>
+      <tr><td>1000</td><td>0.023150</td><td>3991.5</td><td>4570.2</td><td>7.3821</td></tr>
+      <tr><td>1100</td><td>0.025172</td><td>4206.1</td><td>4835.4</td><td>7.5825</td></tr>
+      <tr><td>1200</td><td>0.027157</td><td>4424.6</td><td>5103.5</td><td>7.7710</td></tr>
+      <tr><td>1300</td><td>0.029115</td><td>4647.2</td><td>5375.1</td><td>7.9494</td></tr>
+      <tr class="jh-thermo-subhead"><td colSpan="5">P = = 30.0 MPa</td></tr>
+      <tr><td>375</td><td>0.001792</td><td>1738.1</td><td>1791.9</td><td>3.9313</td></tr>
+      <tr><td>400</td><td>0.002798</td><td>2068.9</td><td>2152.8</td><td>4.4758</td></tr>
+      <tr><td>425</td><td>0.005299</td><td>2452.9</td><td>2611.8</td><td>5.1473</td></tr>
+      <tr><td>450</td><td>0.006737</td><td>2618.9</td><td>2821.0</td><td>5.4422</td></tr>
+      <tr><td>500</td><td>0.008691</td><td>2824.0</td><td>3084.8</td><td>5.7956</td></tr>
+      <tr><td>550</td><td>0.010175</td><td>2974.5</td><td>3279.7</td><td>6.0403</td></tr>
+      <tr><td>600</td><td>0.011445</td><td>3103.4</td><td>3446.8</td><td>6.2373</td></tr>
+      <tr><td>650</td><td>0.012590</td><td>3221.7</td><td>3599.4</td><td>6.4074</td></tr>
+      <tr><td>700</td><td>0.013654</td><td>3334.3</td><td>3743.9</td><td>6.5599</td></tr>
+      <tr><td>800</td><td>0.015628</td><td>3551.2</td><td>4020.0</td><td>6.8301</td></tr>
+      <tr><td>900</td><td>0.017473</td><td>3764.6</td><td>4288.8</td><td>7.0695</td></tr>
+      <tr><td>1000</td><td>0.019240</td><td>3978.6</td><td>4555.8</td><td>7.2880</td></tr>
+      <tr><td>1100</td><td>0.020954</td><td>4195.2</td><td>4823.9</td><td>7.4906</td></tr>
+      <tr><td>1200</td><td>0.022630</td><td>4415.3</td><td>5094.2</td><td>7.6807</td></tr>
+      <tr><td>1300</td><td>0.024279</td><td>4639.2</td><td>5367.6</td><td>7.8602</td></tr>
+      <tr class="jh-thermo-subhead"><td colSpan="5">P = = 35.0 MPa</td></tr>
+      <tr><td>375</td><td>0.001701</td><td>1702.8</td><td>1762.4</td><td>3.8724</td></tr>
+      <tr><td>400</td><td>0.002105</td><td>1914.9</td><td>1988.6</td><td>4.2144</td></tr>
+      <tr><td>425</td><td>0.003434</td><td>2253.3</td><td>2373.5</td><td>4.7751</td></tr>
+      <tr><td>450</td><td>0.004957</td><td>2497.5</td><td>2671.0</td><td>5.1946</td></tr>
+      <tr><td>500</td><td>0.006933</td><td>2755.3</td><td>2997.9</td><td>5.6331</td></tr>
+      <tr><td>550</td><td>0.008348</td><td>2925.8</td><td>3218.0</td><td>5.9093</td></tr>
+      <tr><td>600</td><td>0.009523</td><td>3065.6</td><td>3399.0</td><td>6.1229</td></tr>
+      <tr><td>650</td><td>0.010565</td><td>3190.9</td><td>3560.7</td><td>6.3030</td></tr>
+      <tr><td>700</td><td>0.011523</td><td>3308.3</td><td>3711.6</td><td>6.4623</td></tr>
+      <tr><td>800</td><td>0.013278</td><td>3531.6</td><td>3996.3</td><td>6.7409</td></tr>
+      <tr><td>900</td><td>0.014904</td><td>3749.0</td><td>4270.6</td><td>6.9853</td></tr>
+      <tr><td>1000</td><td>0.016450</td><td>3965.8</td><td>4541.5</td><td>7.2069</td></tr>
+      <tr><td>1100</td><td>0.017942</td><td>4184.4</td><td>4812.4</td><td>7.4118</td></tr>
+      <tr><td>1200</td><td>0.019398</td><td>4406.1</td><td>5085.0</td><td>7.6034</td></tr>
+      <tr><td>1300</td><td>0.020827</td><td>4631.2</td><td>5360.2</td><td>7.7841</td></tr>
+      <tr class="jh-thermo-subhead"><td colSpan="5">P = = 40.0 MPa</td></tr>
+      <tr><td>375</td><td>0.001641</td><td>1677.0</td><td>1742.6</td><td>3.8290</td></tr>
+      <tr><td>400</td><td>0.001911</td><td>1855.0</td><td>1931.4</td><td>4.1145</td></tr>
+      <tr><td>425</td><td>0.002538</td><td>2097.5</td><td>2199.0</td><td>4.5044</td></tr>
+      <tr><td>450</td><td>0.003692</td><td>2364.2</td><td>2511.8</td><td>4.9449</td></tr>
+      <tr><td>500</td><td>0.005623</td><td>2681.6</td><td>2906.5</td><td>5.4744</td></tr>
+      <tr><td>550</td><td>0.006985</td><td>2875.1</td><td>3154.4</td><td>5.7857</td></tr>
+      <tr><td>600</td><td>0.008089</td><td>3026.8</td><td>3350.4</td><td>6.0170</td></tr>
+      <tr><td>650</td><td>0.009053</td><td>3159.5</td><td>3521.6</td><td>6.2078</td></tr>
+      <tr><td>700</td><td>0.009930</td><td>3282.0</td><td>3679.2</td><td>6.3740</td></tr>
+      <tr><td>800</td><td>0.011521</td><td>3511.8</td><td>3972.6</td><td>6.6613</td></tr>
+      <tr><td>900</td><td>0.012980</td><td>3733.3</td><td>4252.5</td><td>6.9107</td></tr>
+      <tr><td>1000</td><td>0.014360</td><td>3952.9</td><td>4527.3</td><td>7.1355</td></tr>
+      <tr><td>1100</td><td>0.015686</td><td>4173.7</td><td>4801.1</td><td>7.3425</td></tr>
+      <tr><td>1200</td><td>0.016976</td><td>4396.9</td><td>5075.9</td><td>7.5357</td></tr>
+      <tr><td>1300</td><td>0.018239</td><td>4623.3</td><td>5352.8</td><td>7.7175</td></tr>
+      <tr class="jh-thermo-subhead"><td colSpan="5">P = = 50.0 MPa</td></tr>
+      <tr><td>375</td><td>0.001560</td><td>1638.6</td><td>1716.6</td><td>3.7642</td></tr>
+      <tr><td>400</td><td>0.001731</td><td>1787.8</td><td>1874.4</td><td>4.0029</td></tr>
+      <tr><td>425</td><td>0.002009</td><td>1960.3</td><td>2060.7</td><td>4.2746</td></tr>
+      <tr><td>450</td><td>0.002487</td><td>2160.3</td><td>2284.7</td><td>4.5896</td></tr>
+      <tr><td>500</td><td>0.003890</td><td>2528.1</td><td>2722.6</td><td>5.1762</td></tr>
+      <tr><td>550</td><td>0.005118</td><td>2769.5</td><td>3025.4</td><td>5.5563</td></tr>
+      <tr><td>600</td><td>0.006108</td><td>2947.1</td><td>3252.6</td><td>5.8245</td></tr>
+      <tr><td>650</td><td>0.006957</td><td>3095.6</td><td>3443.5</td><td>6.0373</td></tr>
+      <tr><td>700</td><td>0.007717</td><td>3228.7</td><td>3614.6</td><td>6.2179</td></tr>
+      <tr><td>800</td><td>0.009073</td><td>3472.2</td><td>3925.8</td><td>6.5225</td></tr>
+      <tr><td>900</td><td>0.010296</td><td>3702.0</td><td>4216.8</td><td>6.7819</td></tr>
+      <tr><td>1000</td><td>0.011441</td><td>3927.4</td><td>4499.4</td><td>7.0131</td></tr>
+      <tr><td>1100</td><td>0.012534</td><td>4152.2</td><td>4778.9</td><td>7.2244</td></tr>
+      <tr><td>1200</td><td>0.013590</td><td>4378.6</td><td>5058.1</td><td>7.4207</td></tr>
+      <tr><td>1300</td><td>0.014620</td><td>4607.5</td><td>5338.5</td><td>7.6048</td></tr>
+      <tr class="jh-thermo-subhead"><td colSpan="5">P = = 60.0 MPa</td></tr>
+      <tr><td>375</td><td>0.001503</td><td>1609.7</td><td>1699.9</td><td>3.7149</td></tr>
+      <tr><td>400</td><td>0.001633</td><td>1745.2</td><td>1843.2</td><td>3.9317</td></tr>
+      <tr><td>425</td><td>0.001816</td><td>1892.9</td><td>2001.8</td><td>4.1630</td></tr>
+      <tr><td>450</td><td>0.002086</td><td>2055.1</td><td>2180.2</td><td>4.4140</td></tr>
+      <tr><td>500</td><td>0.002952</td><td>2393.2</td><td>2570.3</td><td>4.9356</td></tr>
+      <tr><td>550</td><td>0.003955</td><td>2664.6</td><td>2901.9</td><td>5.3517</td></tr>
+      <tr><td>600</td><td>0.004833</td><td>2866.8</td><td>3156.8</td><td>5.6527</td></tr>
+      <tr><td>650</td><td>0.005591</td><td>3031.3</td><td>3366.8</td><td>5.8867</td></tr>
+      <tr><td>700</td><td>0.006265</td><td>3175.4</td><td>3551.3</td><td>6.0814</td></tr>
+      <tr><td>800</td><td>0.007456</td><td>3432.6</td><td>3880.0</td><td>6.4033</td></tr>
+      <tr><td>900</td><td>0.008519</td><td>3670.9</td><td>4182.1</td><td>6.6725</td></tr>
+      <tr><td>1000</td><td>0.009504</td><td>3902.0</td><td>4472.2</td><td>6.9099</td></tr>
+      <tr><td>1100</td><td>0.010439</td><td>4130.9</td><td>4757.3</td><td>7.1255</td></tr>
+      <tr><td>1200</td><td>0.011339</td><td>4360.5</td><td>5040.8</td><td>7.3248</td></tr>
+      <tr><td>1300</td><td>0.012213</td><td>4591.8</td><td>5324.5</td><td>7.5111</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<div id="table-a-7" class="jh-table-head not-content">
+  <div class="jh-table-head__top">
+    <span class="jh-table-head__code" dir="ltr">Table A-7</span>
+  </div>
+  <div class="jh-table-head__title">آب مایع متراکم (Compressed Liquid Water)</div>
+  <div class="jh-table-head__meta">فشارهای بالا از $5\;\text{MPa}$ تا $50\;\text{MPa}$. اگر فشار کمتر از $5\;\text{MPa}$ بود، از تقریب مایع اشباع در همان دما در جدول A-4 استفاده کنید.</div>
+</div>
+
+<div class="jh-thermo-table-wrap not-content" dir="ltr">
+  <table class="jh-thermo-table">
+    <thead>
+      <tr>
+        <th>T (°C)</th>
+        <th>v (m³/kg)</th>
+        <th>u (kJ/kg)</th>
+        <th>h (kJ/kg)</th>
+        <th>s (kJ/kg·K)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr class="jh-thermo-subhead"><td colSpan="5">P = = 5 MPa (263.94−C)</td></tr>
+      <tr><td>Sat.</td><td>0.0012862</td><td>1148.1</td><td>1154.5</td><td>2.9207</td></tr>
+      <tr><td>0</td><td>0.0009977</td><td>0.04</td><td>5.03</td><td>0.0001</td></tr>
+      <tr><td>20</td><td>0.0009996</td><td>83.61</td><td>88.61</td><td>0.2954</td></tr>
+      <tr><td>40</td><td>0.0010057</td><td>166.92</td><td>171.95</td><td>0.5705</td></tr>
+      <tr><td>60</td><td>0.0010149</td><td>250.29</td><td>255.36</td><td>0.8287</td></tr>
+      <tr><td>80</td><td>0.0010267</td><td>333.82</td><td>338.96</td><td>1.0723</td></tr>
+      <tr><td>100</td><td>0.0010410</td><td>417.65</td><td>422.85</td><td>1.3034</td></tr>
+      <tr><td>120</td><td>0.0010576</td><td>501.91</td><td>507.19</td><td>1.5236</td></tr>
+      <tr><td>140</td><td>0.0010769</td><td>586.80</td><td>592.18</td><td>1.7344</td></tr>
+      <tr><td>160</td><td>0.0010988</td><td>672.55</td><td>678.04</td><td>1.9374</td></tr>
+      <tr><td>180</td><td>0.0011240</td><td>759.47</td><td>765.09</td><td>2.1338</td></tr>
+      <tr><td>200</td><td>0.0011531</td><td>847.92</td><td>853.68</td><td>2.3251</td></tr>
+      <tr><td>220</td><td>0.0011868</td><td>938.39</td><td>944.32</td><td>2.5127</td></tr>
+      <tr><td>240</td><td>0.0012268</td><td>1031.6</td><td>1037.7</td><td>2.6983</td></tr>
+      <tr><td>260</td><td>0.0012755</td><td>1128.5</td><td>1134.9</td><td>2.8841</td></tr>
+      <tr class="jh-thermo-subhead"><td colSpan="5">P = = 10 MPa (311.00−C)</td></tr>
+      <tr><td>Sat.</td><td>0.0014522</td><td>1393.3</td><td>1407.9</td><td>3.3603</td></tr>
+      <tr><td>0</td><td>0.0009952</td><td>0.12</td><td>10.07</td><td>0.0003</td></tr>
+      <tr><td>20</td><td>0.0009973</td><td>83.31</td><td>93.28</td><td>0.2943</td></tr>
+      <tr><td>40</td><td>0.0010035</td><td>166.33</td><td>176.37</td><td>0.5685</td></tr>
+      <tr><td>60</td><td>0.0010127</td><td>249.43</td><td>259.55</td><td>0.8260</td></tr>
+      <tr><td>80</td><td>0.0010244</td><td>332.69</td><td>342.94</td><td>1.0691</td></tr>
+      <tr><td>100</td><td>0.0010385</td><td>416.23</td><td>426.62</td><td>1.2996</td></tr>
+      <tr><td>120</td><td>0.0010549</td><td>500.18</td><td>510.73</td><td>1.5191</td></tr>
+      <tr><td>140</td><td>0.0010738</td><td>584.72</td><td>595.45</td><td>1.7293</td></tr>
+      <tr><td>160</td><td>0.0010954</td><td>670.06</td><td>681.01</td><td>1.9316</td></tr>
+      <tr><td>180</td><td>0.0011200</td><td>756.48</td><td>767.68</td><td>2.1271</td></tr>
+      <tr><td>200</td><td>0.0011482</td><td>844.32</td><td>855.80</td><td>2.3174</td></tr>
+      <tr><td>220</td><td>0.0011809</td><td>934.01</td><td>945.82</td><td>2.5037</td></tr>
+      <tr><td>240</td><td>0.0012192</td><td>1026.2</td><td>1038.3</td><td>2.6876</td></tr>
+      <tr><td>260</td><td>0.0012653</td><td>1121.6</td><td>1134.3</td><td>2.8710</td></tr>
+      <tr><td>280</td><td>0.0013226</td><td>1221.8</td><td>1235.0</td><td>3.0565</td></tr>
+      <tr><td>300</td><td>0.0013980</td><td>1329.4</td><td>1343.3</td><td>3.2488</td></tr>
+      <tr class="jh-thermo-subhead"><td colSpan="5">P = = 15 MPa (342.16−C)</td></tr>
+      <tr><td>Sat.</td><td>0.0016572</td><td>1585.5</td><td>1610.3</td><td>3.6848</td></tr>
+      <tr><td>0</td><td>0.0009928</td><td>0.18</td><td>15.07</td><td>0.0004</td></tr>
+      <tr><td>20</td><td>0.0009951</td><td>83.01</td><td>97.93</td><td>0.2932</td></tr>
+      <tr><td>40</td><td>0.0010013</td><td>165.75</td><td>180.77</td><td>0.5666</td></tr>
+      <tr><td>60</td><td>0.0010105</td><td>248.58</td><td>263.74</td><td>0.8234</td></tr>
+      <tr><td>80</td><td>0.0010221</td><td>331.59</td><td>346.92</td><td>1.0659</td></tr>
+      <tr><td>100</td><td>0.0010361</td><td>414.85</td><td>430.39</td><td>1.2958</td></tr>
+      <tr><td>120</td><td>0.0010522</td><td>498.50</td><td>514.28</td><td>1.5148</td></tr>
+      <tr><td>140</td><td>0.0010708</td><td>582.69</td><td>598.75</td><td>1.7243</td></tr>
+      <tr><td>160</td><td>0.0010920</td><td>667.63</td><td>684.01</td><td>1.9259</td></tr>
+      <tr><td>180</td><td>0.0011160</td><td>753.58</td><td>770.32</td><td>2.1206</td></tr>
+      <tr><td>200</td><td>0.0011435</td><td>840.84</td><td>858.00</td><td>2.3100</td></tr>
+      <tr><td>220</td><td>0.0011752</td><td>929.81</td><td>947.43</td><td>2.4951</td></tr>
+      <tr><td>240</td><td>0.0012121</td><td>1021.0</td><td>1039.2</td><td>2.6774</td></tr>
+      <tr><td>260</td><td>0.0012560</td><td>1115.1</td><td>1134.0</td><td>2.8586</td></tr>
+      <tr><td>280</td><td>0.0013096</td><td>1213.4</td><td>1233.0</td><td>3.0410</td></tr>
+      <tr><td>300</td><td>0.0013783</td><td>1317.6</td><td>1338.3</td><td>3.2279</td></tr>
+      <tr><td>320</td><td>0.0014733</td><td>1431.9</td><td>1454.0</td><td>3.4263</td></tr>
+      <tr><td>340</td><td>0.0016311</td><td>1567.9</td><td>1592.4</td><td>3.6555</td></tr>
+      <tr class="jh-thermo-subhead"><td colSpan="5">P = = 20 MPa (365.75−C)</td></tr>
+      <tr><td>Sat.</td><td>0.0020378</td><td>1785.8</td><td>1826.6</td><td>4.0146</td></tr>
+      <tr><td>0</td><td>0.0009904</td><td>0.23</td><td>20.03</td><td>0.0005</td></tr>
+      <tr><td>20</td><td>0.0009929</td><td>82.71</td><td>102.57</td><td>0.2921</td></tr>
+      <tr><td>40</td><td>0.0009992</td><td>165.17</td><td>185.16</td><td>0.5646</td></tr>
+      <tr><td>60</td><td>0.0010084</td><td>247.75</td><td>267.92</td><td>0.8208</td></tr>
+      <tr><td>80</td><td>0.0010199</td><td>330.50</td><td>350.90</td><td>1.0627</td></tr>
+      <tr><td>100</td><td>0.0010337</td><td>413.50</td><td>434.17</td><td>1.2920</td></tr>
+      <tr><td>120</td><td>0.0010496</td><td>496.85</td><td>517.84</td><td>1.5105</td></tr>
+      <tr><td>140</td><td>0.0010679</td><td>580.71</td><td>602.07</td><td>1.7194</td></tr>
+      <tr><td>160</td><td>0.0010886</td><td>665.28</td><td>687.05</td><td>1.9203</td></tr>
+      <tr><td>180</td><td>0.0011122</td><td>750.78</td><td>773.02</td><td>2.1143</td></tr>
+      <tr><td>200</td><td>0.0011390</td><td>837.49</td><td>860.27</td><td>2.3027</td></tr>
+      <tr><td>220</td><td>0.0011697</td><td>925.77</td><td>949.16</td><td>2.4867</td></tr>
+      <tr><td>240</td><td>0.0012053</td><td>1016.1</td><td>1040.2</td><td>2.6676</td></tr>
+      <tr><td>260</td><td>0.0012472</td><td>1109.0</td><td>1134.0</td><td>2.8469</td></tr>
+      <tr><td>280</td><td>0.0012978</td><td>1205.6</td><td>1231.5</td><td>3.0265</td></tr>
+      <tr><td>300</td><td>0.0013611</td><td>1307.2</td><td>1334.4</td><td>3.2091</td></tr>
+      <tr><td>320</td><td>0.0014450</td><td>1416.6</td><td>1445.5</td><td>3.3996</td></tr>
+      <tr><td>340</td><td>0.0015693</td><td>1540.2</td><td>1571.6</td><td>3.6086</td></tr>
+      <tr><td>360</td><td>0.0018248</td><td>1703.6</td><td>1740.1</td><td>3.8787</td></tr>
+      <tr class="jh-thermo-subhead"><td colSpan="5">P = = 30 MPa</td></tr>
+      <tr><td>0</td><td>0.0009857</td><td>0.29</td><td>29.86</td><td>0.0003</td></tr>
+      <tr><td>20</td><td>0.0009886</td><td>82.11</td><td>111.77</td><td>0.2897</td></tr>
+      <tr><td>40</td><td>0.0009951</td><td>164.05</td><td>193.90</td><td>0.5607</td></tr>
+      <tr><td>60</td><td>0.0010042</td><td>246.14</td><td>276.26</td><td>0.8156</td></tr>
+      <tr><td>80</td><td>0.0010155</td><td>328.40</td><td>358.86</td><td>1.0564</td></tr>
+      <tr><td>100</td><td>0.0010290</td><td>410.87</td><td>441.74</td><td>1.2847</td></tr>
+      <tr><td>120</td><td>0.0010445</td><td>493.66</td><td>525.00</td><td>1.5020</td></tr>
+      <tr><td>140</td><td>0.0010623</td><td>576.90</td><td>608.76</td><td>1.7098</td></tr>
+      <tr><td>160</td><td>0.0010823</td><td>660.74</td><td>693.21</td><td>1.9094</td></tr>
+      <tr><td>180</td><td>0.0011049</td><td>745.40</td><td>778.55</td><td>2.1020</td></tr>
+      <tr><td>200</td><td>0.0011304</td><td>831.11</td><td>865.02</td><td>2.2888</td></tr>
+      <tr><td>220</td><td>0.0011595</td><td>918.15</td><td>952.93</td><td>2.4707</td></tr>
+      <tr><td>240</td><td>0.0011927</td><td>1006.9</td><td>1042.7</td><td>2.6491</td></tr>
+      <tr><td>260</td><td>0.0012314</td><td>1097.8</td><td>1134.7</td><td>2.8250</td></tr>
+      <tr><td>280</td><td>0.0012770</td><td>1191.5</td><td>1229.8</td><td>3.0001</td></tr>
+      <tr><td>300</td><td>0.0013322</td><td>1288.9</td><td>1328.9</td><td>3.1761</td></tr>
+      <tr><td>320</td><td>0.0014014</td><td>1391.7</td><td>1433.7</td><td>3.3558</td></tr>
+      <tr><td>340</td><td>0.0014932</td><td>1502.4</td><td>1547.1</td><td>3.5438</td></tr>
+      <tr><td>360</td><td>0.0016276</td><td>1626.8</td><td>1675.6</td><td>3.7499</td></tr>
+      <tr><td>380</td><td>0.0018729</td><td>1782.0</td><td>1838.2</td><td>4.0026</td></tr>
+      <tr class="jh-thermo-subhead"><td colSpan="5">P = = 50 MPa</td></tr>
+      <tr><td>0</td><td>0.0009767</td><td>0.29</td><td>49.13</td><td>-0.0010</td></tr>
+      <tr><td>20</td><td>0.0009805</td><td>80.93</td><td>129.95</td><td>0.2845</td></tr>
+      <tr><td>40</td><td>0.0009872</td><td>161.90</td><td>211.25</td><td>0.5528</td></tr>
+      <tr><td>60</td><td>0.0009962</td><td>243.08</td><td>292.88</td><td>0.8055</td></tr>
+      <tr><td>80</td><td>0.0010072</td><td>324.42</td><td>374.78</td><td>1.0442</td></tr>
+      <tr><td>100</td><td>0.0010201</td><td>405.94</td><td>456.94</td><td>1.2705</td></tr>
+      <tr><td>120</td><td>0.0010349</td><td>487.69</td><td>539.43</td><td>1.4859</td></tr>
+      <tr><td>140</td><td>0.0010517</td><td>569.77</td><td>622.36</td><td>1.6916</td></tr>
+      <tr><td>160</td><td>0.0010704</td><td>652.33</td><td>705.85</td><td>1.8889</td></tr>
+      <tr><td>180</td><td>0.0010914</td><td>735.49</td><td>790.06</td><td>2.0790</td></tr>
+      <tr><td>200</td><td>0.0011149</td><td>819.45</td><td>875.19</td><td>2.2628</td></tr>
+      <tr><td>220</td><td>0.0011412</td><td>904.39</td><td>961.45</td><td>2.4414</td></tr>
+      <tr><td>240</td><td>0.0011708</td><td>990.55</td><td>1049.1</td><td>2.6156</td></tr>
+      <tr><td>260</td><td>0.0012044</td><td>1078.2</td><td>1138.4</td><td>2.7864</td></tr>
+      <tr><td>280</td><td>0.0012430</td><td>1167.7</td><td>1229.9</td><td>2.9547</td></tr>
+      <tr><td>300</td><td>0.0012879</td><td>1259.6</td><td>1324.0</td><td>3.1218</td></tr>
+      <tr><td>320</td><td>0.0013409</td><td>1354.3</td><td>1421.4</td><td>3.2888</td></tr>
+      <tr><td>340</td><td>0.0014049</td><td>1452.9</td><td>1523.1</td><td>3.4575</td></tr>
+      <tr><td>360</td><td>0.0014848</td><td>1556.5</td><td>1630.7</td><td>3.6301</td></tr>
+      <tr><td>380</td><td>0.0015884</td><td>1667.1</td><td>1746.5</td><td>3.8102</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<div id="table-a-8" class="jh-table-head not-content">
+  <div class="jh-table-head__top">
+    <span class="jh-table-head__code" dir="ltr">Table A-8</span>
+  </div>
+  <div class="jh-table-head__title">تعادل یخ و بخار آب اشباع (Saturated Ice–Water Vapor)</div>
+  <div class="jh-table-head__meta">مقادیر تصعید آب در دماهای زیر صفر از $0.01^\circ\text{C}$ تا $-40^\circ\text{C}$.</div>
+</div>
+
+<div class="jh-thermo-table-wrap not-content" dir="ltr">
+  <table class="jh-thermo-table">
+    <thead>
+      <tr>
+        <th rowSpan="2">T (°C)</th>
+        <th rowSpan="2">P<sub>sat</sub> (kPa)</th>
+        <th colSpan="2">Specific volume (m³/kg)</th>
+        <th colSpan="3">Internal energy (kJ/kg)</th>
+        <th colSpan="3">Enthalpy (kJ/kg)</th>
+        <th colSpan="3">Entropy (kJ/kg·K)</th>
+      </tr>
+      <tr>
+        <th>v<sub>i</sub></th>
+        <th>v<sub>g</sub></th>
+        <th>u<sub>i</sub></th>
+        <th>u<sub>ig</sub></th>
+        <th>u<sub>g</sub></th>
+        <th>h<sub>i</sub></th>
+        <th>h<sub>ig</sub></th>
+        <th>h<sub>g</sub></th>
+        <th>s<sub>i</sub></th>
+        <th>s<sub>ig</sub></th>
+        <th>s<sub>g</sub></th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>0.01</td><td>0.61169</td><td>0.001091</td><td>205.99</td><td>-333.40</td><td>2707.9</td><td>2374.5</td><td>-333.40</td><td>2833.9</td><td>2500.5</td><td>-1.2202</td><td>10.374</td><td>9.154</td></tr>
+      <tr><td>0</td><td>0.61115</td><td>0.001091</td><td>206.17</td><td>-333.43</td><td>2707.9</td><td>2374.5</td><td>-333.43</td><td>2833.9</td><td>2500.5</td><td>-1.2204</td><td>10.375</td><td>9.154</td></tr>
+      <tr><td>-2</td><td>0.51772</td><td>0.001091</td><td>241.62</td><td>-337.63</td><td>2709.4</td><td>2371.8</td><td>-337.63</td><td>2834.5</td><td>2496.8</td><td>-1.2358</td><td>10.453</td><td>9.218</td></tr>
+      <tr><td>-4</td><td>0.43748</td><td>0.001090</td><td>283.84</td><td>-341.80</td><td>2710.8</td><td>2369.0</td><td>-341.80</td><td>2835.0</td><td>2493.2</td><td>-1.2513</td><td>10.533</td><td>9.282</td></tr>
+      <tr><td>-6</td><td>0.36873</td><td>0.001090</td><td>334.27</td><td>-345.94</td><td>2712.2</td><td>2366.2</td><td>-345.93</td><td>2835.4</td><td>2489.5</td><td>-1.2667</td><td>10.613</td><td>9.347</td></tr>
+      <tr><td>-8</td><td>0.30998</td><td>0.001090</td><td>394.66</td><td>-350.04</td><td>2713.5</td><td>2363.5</td><td>-350.04</td><td>2835.8</td><td>2485.8</td><td>-1.2821</td><td>10.695</td><td>9.413</td></tr>
+      <tr><td>-10</td><td>0.25990</td><td>0.001089</td><td>467.17</td><td>-354.12</td><td>2714.8</td><td>2360.7</td><td>-354.12</td><td>2836.2</td><td>2482.1</td><td>-1.2976</td><td>10.778</td><td>9.480</td></tr>
+      <tr><td>-12</td><td>0.21732</td><td>0.001089</td><td>554.47</td><td>-358.17</td><td>2716.1</td><td>2357.9</td><td>-358.17</td><td>2836.6</td><td>2478.4</td><td>-1.3130</td><td>10.862</td><td>9.549</td></tr>
+      <tr><td>-14</td><td>0.18121</td><td>0.001088</td><td>659.88</td><td>-362.18</td><td>2717.3</td><td>2355.2</td><td>-362.18</td><td>2836.9</td><td>2474.7</td><td>-1.3284</td><td>10.947</td><td>9.618</td></tr>
+      <tr><td>-16</td><td>0.15068</td><td>0.001088</td><td>787.51</td><td>-366.17</td><td>2718.6</td><td>2352.4</td><td>-366.17</td><td>2837.2</td><td>2471.0</td><td>-1.3439</td><td>11.033</td><td>9.689</td></tr>
+      <tr><td>-18</td><td>0.12492</td><td>0.001088</td><td>942.51</td><td>-370.13</td><td>2719.7</td><td>2349.6</td><td>-370.13</td><td>2837.5</td><td>2467.3</td><td>-1.3593</td><td>11.121</td><td>9.761</td></tr>
+      <tr><td>-20</td><td>0.10326</td><td>0.001087</td><td>1131.3</td><td>-374.06</td><td>2720.9</td><td>2346.8</td><td>-374.06</td><td>2837.7</td><td>2463.6</td><td>-1.3748</td><td>11.209</td><td>9.835</td></tr>
+      <tr><td>-22</td><td>0.08510</td><td>0.001087</td><td>1362.0</td><td>-377.95</td><td>2722.0</td><td>2344.1</td><td>-377.95</td><td>2837.9</td><td>2459.9</td><td>-1.3903</td><td>11.300</td><td>9.909</td></tr>
+      <tr><td>-24</td><td>0.06991</td><td>0.001087</td><td>1644.7</td><td>-381.82</td><td>2723.1</td><td>2341.3</td><td>-381.82</td><td>2838.1</td><td>2456.2</td><td>-1.4057</td><td>11.391</td><td>9.985</td></tr>
+      <tr><td>-26</td><td>0.05725</td><td>0.001087</td><td>1992.2</td><td>-385.66</td><td>2724.2</td><td>2338.5</td><td>-385.66</td><td>2838.2</td><td>2452.5</td><td>-1.4212</td><td>11.484</td><td>10.063</td></tr>
+      <tr><td>-28</td><td>0.04673</td><td>0.001086</td><td>2421.0</td><td>-389.47</td><td>2725.2</td><td>2335.7</td><td>-389.47</td><td>2838.3</td><td>2448.8</td><td>-1.4367</td><td>11.578</td><td>10.141</td></tr>
+      <tr><td>-30</td><td>0.03802</td><td>0.001086</td><td>2951.7</td><td>-393.25</td><td>2726.2</td><td>2332.9</td><td>-393.25</td><td>2838.4</td><td>2445.1</td><td>-1.4521</td><td>11.673</td><td>10.221</td></tr>
+      <tr><td>-32</td><td>0.03082</td><td>0.001086</td><td>3610.9</td><td>-397.00</td><td>2727.2</td><td>2330.2</td><td>-397.00</td><td>2838.4</td><td>2441.4</td><td>-1.4676</td><td>11.770</td><td>10.303</td></tr>
+      <tr><td>-34</td><td>0.02490</td><td>0.001085</td><td>4432.4</td><td>-400.72</td><td>2728.1</td><td>2327.4</td><td>-400.72</td><td>2838.5</td><td>2437.7</td><td>-1.4831</td><td>11.869</td><td>10.386</td></tr>
+      <tr><td>-36</td><td>0.02004</td><td>0.001085</td><td>5460.1</td><td>-404.40</td><td>2729.0</td><td>2324.6</td><td>-404.40</td><td>2838.4</td><td>2434.0</td><td>-1.4986</td><td>11.969</td><td>10.470</td></tr>
+      <tr><td>-38</td><td>0.01608</td><td>0.001085</td><td>6750.5</td><td>-408.07</td><td>2729.9</td><td>2321.8</td><td>-408.07</td><td>2838.4</td><td>2430.3</td><td>-1.5141</td><td>12.071</td><td>10.557</td></tr>
+      <tr><td>-40</td><td>0.01285</td><td>0.001084</td><td>8376.7</td><td>-411.70</td><td>2730.7</td><td>2319.0</td><td>-411.70</td><td>2838.3</td><td>2426.6</td><td>-1.5296</td><td>12.174</td><td>10.644</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<div id="fig-a-9" class="jh-table-head not-content">
+  <div class="jh-table-head__top">
+    <span class="jh-table-head__code" dir="ltr">Figure A-9</span>
+  </div>
+  <div class="jh-table-head__title">نمودار دما–آنتروپی آب (T-s Diagram for Water)</div>
+  <div class="jh-table-head__meta">نمایش خطوط فشار ثابت، آنتالپی ثابت، حجم مخصوص ثابت و کیفیت بخار برای تحلیل فرآیندهای ایزنتروپیک فصل ۷.</div>
+</div>
+
+<FigureBox
+  src="images/tables/fig-a-9.png"
+  alt="نمودار T-s آب از جداول سنجل ویرایش ۸"
+  caption="نمودار دما–آنتروپی (T-s) آب در دستگاه SI."
+  source="سنجل ویرایش ۸ — Figure A-9"
+/>
+
+<div id="fig-a-10" class="jh-table-head not-content">
+  <div class="jh-table-head__top">
+    <span class="jh-table-head__code" dir="ltr">Figure A-10</span>
+  </div>
+  <div class="jh-table-head__title">نمودار مولیر آب (h-s Mollier Diagram for Water)</div>
+  <div class="jh-table-head__meta">نمودار آنتالپی–آنتروپی ویژهٔ توربین‌ها و نازل‌های بخار؛ انبساط ایزنتروپیک روی این نمودار خط عمودی رو به پایین است.</div>
+</div>
+
+<FigureBox
+  src="images/tables/fig-a-10.png"
+  alt="نمودار مولیر h-s آب از جداول سنجل ویرایش ۸"
+  caption="نمودار مولیر (h-s) آب در دستگاه SI."
+  source="سنجل ویرایش ۸ — Figure A-10"
+/>
