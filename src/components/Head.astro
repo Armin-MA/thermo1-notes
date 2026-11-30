@@ -159,6 +159,44 @@ import Default from '@astrojs/starlight/components/Head.astro';
       };
     }
 
+    function buildTablePreview(target, href, showActions) {
+      const code = target.querySelector('.jh-table-head__code')?.textContent?.trim() || 'جدول سنجل';
+      const title = target.querySelector('.jh-table-head__title')?.textContent?.trim() || '';
+      const metaHtml = target.querySelector('.jh-table-head__meta')?.innerHTML || '';
+
+      const bodyParts = [];
+      let sib = target.nextElementSibling;
+      while (sib && !sib.classList.contains('jh-table-head')) {
+        if (sib.classList.contains('jh-thermo-table-wrap') || sib.classList.contains('jh-figure')) {
+          const clone = sib.cloneNode(true);
+          clone.querySelectorAll('[id]').forEach((el) => el.removeAttribute('id'));
+          clone.querySelectorAll('img').forEach((img) => img.setAttribute('loading', 'eager'));
+          bodyParts.push(clone.outerHTML);
+        }
+        sib = sib.nextElementSibling;
+      }
+
+      const openLinkHtml = showActions
+        ? ''
+        : `<a class="jh-popover-newtab" href="${escapeHtml(href)}" target="_blank" rel="noopener noreferrer">باز کردن در تب جدید ↗</a>`;
+
+      return {
+        badge: `📊 پیش‌نمایش ${escapeHtml(code)}`,
+        metaHtml: openLinkHtml,
+        isTablePreview: true,
+        openNewTab: true,
+        html: `
+          <div class="jh-popover-table-preview">
+            ${title ? `<div class="jh-popover-table-title">${escapeHtml(title)}</div>` : ''}
+            ${metaHtml ? `<div class="jh-popover-table-meta">${metaHtml}</div>` : ''}
+            <div class="jh-popover-table-scroll">${bodyParts.join('')}</div>
+          </div>
+        `,
+        actionLabel: 'باز کردن جدول در تب جدید ↗',
+        href,
+      };
+    }
+
     async function loadPreview(href, showActions) {
       const url = new URL(href, window.location.href);
       if (url.origin !== window.location.origin) return null;
@@ -169,6 +207,9 @@ import Default from '@astrojs/starlight/components/Head.astro';
         if (!target || isElementVisibleInViewport(target)) return null;
         if (target.classList.contains('jh-prob-card')) {
           return buildExercisePreview(target, url.href, showActions);
+        }
+        if (target.classList.contains('jh-table-head')) {
+          return buildTablePreview(target, url.href, showActions);
         }
         return {
           badge: target.classList.contains('eq-card') ? '📐 پیش‌نمایش معادله' : '📌 پیش‌نمایش بخش',
@@ -188,6 +229,9 @@ import Default from '@astrojs/starlight/components/Head.astro';
         if (target) {
           if (target.classList.contains('jh-prob-card')) {
             return buildExercisePreview(target, url.href, showActions);
+          }
+          if (target.classList.contains('jh-table-head')) {
+            return buildTablePreview(target, url.href, showActions);
           }
           return {
             badge: '📐 پیش‌نمایش (از صفحه دیگر)',
@@ -218,17 +262,21 @@ import Default from '@astrojs/starlight/components/Head.astro';
         const preview = await loadPreview(href, showActions);
         if (!preview || activeLink !== anchorEl) return;
         const box = ensurePopover();
+        const targetAttr = preview.openNewTab ? ' target="_blank" rel="noopener noreferrer"' : '';
         const actionsHtml = showActions
           ? `<div class="jh-popover-actions">
-               <a class="jh-popover-go" href="${preview.href}">${preview.actionLabel}</a>
+               <a class="jh-popover-go" href="${preview.href}"${targetAttr}>${preview.actionLabel}</a>
                <button type="button" class="jh-popover-close" aria-label="بستن پیش‌نمایش">بستن ×</button>
              </div>`
           : '';
+        box.classList.toggle('is-table-preview', Boolean(preview.isTablePreview));
         box.innerHTML = `<div class="jh-popover-head"><span class="jh-popover-badge">${preview.badge}</span>${preview.metaHtml || ''}</div>${preview.html}${actionsHtml}`;
         const closeBtn = box.querySelector('.jh-popover-close');
         if (closeBtn) closeBtn.addEventListener('click', hidePopover);
         const goBtn = box.querySelector('.jh-popover-go');
         if (goBtn) goBtn.addEventListener('click', hidePopover);
+        const newTabBtn = box.querySelector('.jh-popover-newtab');
+        if (newTabBtn) newTabBtn.addEventListener('click', hidePopover);
         box.style.visibility = 'hidden';
         box.classList.add('is-visible');
         positionPopover(anchorEl);
@@ -238,18 +286,29 @@ import Default from '@astrojs/starlight/components/Head.astro';
 
     function bindHoverPopovers() {
       const touchMode = isTouchLike();
-      // فقط ارجاع‌های درون متن اصلی (پاراگراف‌ها، تله‌ها، حل مسائل و کارت‌های شب امتحان)؛
-      // منوها، فهرست‌ها، کارت‌های نقشه راه، آکاردئون پیش‌نیازها و خود شماره معادله شلوغ نمی‌شوند
+      const onTablesSection = window.location.pathname.includes('/tables/');
+
+      // تمام لینک‌های جداول ترمودینامیکی خارج از بخش جداول در تب جدید باز شوند تا جای مطالعه گم نشود
+      if (!onTablesSection) {
+        document.querySelectorAll('main a[href*="/tables/"]').forEach((tLink) => {
+          if (!tLink.getAttribute('target')) {
+            tLink.setAttribute('target', '_blank');
+            tLink.setAttribute('rel', 'noopener noreferrer');
+          }
+        });
+      }
+
+      // ارجاع‌های درون متن اصلی و همچنین لینک‌های جداول در کارت‌های تمرین، مثال‌ها و برگه‌های شب امتحان
       const links = document.querySelectorAll(
-        '.sl-markdown-content > p a[href], .sl-markdown-content .jh-trap a[href], .sl-markdown-content .jh-prob-solution__body p a[href], .jh-exam-pane__body a[href]'
+        '.sl-markdown-content > p a[href], .sl-markdown-content .jh-trap a[href], .sl-markdown-content .jh-prob-solution__body p a[href], .jh-exam-pane__body a[href], main a[href*="/tables/"]'
       );
       links.forEach((link) => {
         if (link.dataset.jhBound) return;
-        if (link.closest('.eq-card, .dep-accordion, .roadmap-grid, .sl-link-card, h1, h2, h3, h4')) return;
+        if (link.closest('.eq-card, .dep-accordion, .roadmap-grid, .sl-link-card, .jh-table-pills, h1, h2, h3, h4')) return;
         const href = link.getAttribute('href') || '';
         if (!href || href.startsWith('http') || href.startsWith('mailto:')) return;
-        if (href.startsWith('#') && !href.startsWith('#eq-')) return;
-        if (link.classList.contains('jh-popover-go')) return;
+        if (href.startsWith('#') && !href.startsWith('#eq-') && !href.startsWith('#table-') && !href.startsWith('#fig-')) return;
+        if (link.classList.contains('jh-popover-go') || link.classList.contains('jh-popover-newtab')) return;
 
         link.dataset.jhBound = '1';
         link.dataset.popover = '1';

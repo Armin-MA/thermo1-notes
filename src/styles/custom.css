@@ -3305,3 +3305,51 @@ a.jh-badge--link:focus-visible {
   white-space: normal;
   min-width: 5.5rem;
 }
+
+
+/* Rich Hover Table Preview inside #jh-hover-popover */
+#jh-hover-popover.is-table-preview {
+  width: min(720px, calc(100vw - 24px));
+  max-height: min(500px, 76vh);
+}
+
+.jh-popover-newtab {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  font-size: 0.76rem;
+  font-weight: 700;
+  padding: 0.16rem 0.55rem;
+  border-radius: 999px;
+  text-decoration: none;
+  color: var(--sl-color-accent);
+  background: rgba(2, 132, 199, 0.12);
+  border: 1px solid rgba(2, 132, 199, 0.32);
+}
+
+.jh-popover-newtab:hover {
+  background: rgba(2, 132, 199, 0.2);
+}
+
+.jh-popover-table-title {
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--sl-color-white);
+  margin-bottom: 0.2rem;
+}
+
+.jh-popover-table-meta {
+  font-size: 0.8rem;
+  color: var(--sl-color-gray-2);
+  margin-bottom: 0.5rem;
+  line-height: 1.5;
+}
+
+.jh-popover-table-scroll .jh-thermo-table-wrap {
+  max-height: 310px;
+  margin-bottom: 0.35rem;
+}
+
+.jh-popover-table-scroll .jh-figure {
+  margin: 0.25rem 0;
+}
