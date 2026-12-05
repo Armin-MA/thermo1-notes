@@ -472,9 +472,12 @@ header.header {
   color: var(--sl-color-gray-3);
 }
 
-/* برجسته‌سازی لینک‌های ارجاع به فرمول یا مفهوم (دارای پیش‌نمایش هاور) */
+/* برجسته‌سازی لینک‌های ارجاع به فرمول یا مفهوم (دارای پیش‌نمایش هاور و لمس) */
 .sl-markdown-content a[href^="#eq-"],
-.sl-markdown-content a[data-popover] {
+.sl-markdown-content a[data-popover],
+.jh-prob-statement a[data-popover],
+.jh-example-statement a[data-popover],
+.jh-exam-pane__body a[data-popover] {
   display: inline-flex;
   align-items: center;
   gap: 0.25rem;
@@ -488,15 +491,24 @@ header.header {
 }
 
 .sl-markdown-content a[href^="#eq-"]:hover,
-.sl-markdown-content a[data-popover]:hover {
+.sl-markdown-content a[data-popover]:hover,
+.jh-prob-statement a[data-popover]:hover,
+.jh-example-statement a[data-popover]:hover,
+.jh-exam-pane__body a[data-popover]:hover {
   background: rgba(2, 132, 199, 0.22);
+}
+
+#jh-hover-popover .eq-card {
+  margin: 0.25rem 0;
 }
 
 /* پاپ‌آپ پیش‌نمایش بدون اسکرول (الهام از Quartz + MyST) */
 #jh-hover-popover {
   position: fixed;
   z-index: 9999;
+  box-sizing: border-box;
   width: min(460px, calc(100vw - 24px));
+  max-width: calc(100vw - 24px);
   max-height: min(400px, 68vh);
   overflow: auto;
   padding: 0.9rem 1.05rem;
@@ -2889,7 +2901,9 @@ body[data-graph-blur='true'] .jh-graph-col-resizer {
 
   .jh-exam-pane__body a,
   .sl-markdown-content a[href^='#eq-'],
-  .sl-markdown-content a[data-popover] {
+  .sl-markdown-content a[data-popover],
+  .jh-prob-statement a[data-popover],
+  .jh-example-statement a[data-popover] {
     color: #111827 !important;
     background: transparent !important;
     border-bottom: none !important;
